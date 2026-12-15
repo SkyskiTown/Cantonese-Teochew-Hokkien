@@ -1,15 +1,18 @@
-# 粤语 ng 与潮汕话 ng、gh、零声母的对应
+# 粤语 ng 与澄海话 ng、gh、零声母
 
-- 原始观察：2026-11-19
-- 状态：个人观察；具体字的音值及适用范围待核。
+原始观察：2026-11-19；复核：2026-12-15。
 
-用户发现广州话 ng 声母在潮汕话中可能对应 ng 或 gh，另有零声母对应的情况。
+## 对照
 
-| 例字 | 原始观察摘要 |
-| --- | --- |
-| 牙 | 澄海话 ghê；广州话 ngaa4 |
-| 我 | 澄海话 ua；广州话 ngo5；闽南话有 gua 等形式 |
+| 字 | 广州话常用粤拼 | 澄海话（潮州母语原记法） | 对应与限制 | 查询 |
+| --- | --- | --- | --- | --- |
+| 牙 | ngaa4 | ghê5（文） | ng ↔ gh；须核对具体义项 | [牙](https://jyut.net/query?q=%E7%89%99) / [牙](https://www.mogher.com/%E7%89%99) |
+| 我 | ngo5 | ua2（白）；ngo2（文） | 白读零声母，文读保留 ng | [我](https://jyut.net/query?q=%E6%88%91) / [我](https://www.mogher.com/%E6%88%91) |
 
-上表澄海读音保留个人原始拼写（未补声调）。gh 与 ng 是不同的声母；潮拼 gh 为浊软腭塞音一类，ng 为软腭鼻音，某些音系有鼻音与浊塞音的系统关联，但不能把所有粤语 ng 机械换成 gh。零声母和拼音中的介音也要区分。闽南话不同方言及拼音中的 ngua/gua 形式需核实，不统一指定。
+广州话列为常用音，正音字典书页未逐条复核。澄海“我”的 ua2 与 ngo2 是同一个字的不同读音层次，不能把粤语 ng 一律删除。
 
-资料：[澄海音拼音方案](https://kahaani.github.io/gatian/appendix1/tenghai.html)、[声母小结](https://kahaani.github.io/gatian/chapter2/section08.html)、[潮汕方言音系](https://pujdict.com/doc/puj.html)。
+## 音值与历史限制
+
+澄海音方案列 ng [ŋ]、gh [g]、g [k]，三者不能混淆；ua 的 u 属韵母起始成分，不等于独立声母。部分闽语鼻音和浊塞音的分布相关，但此规律不自动解释粤语 ng 的所有对应。泉厦闽南话 gua 等形式保留为待核研究方向，不补造调号或地区。
+
+资料：[澄海音方案](https://kahaani.github.io/gatian/appendix1/tenghai.html)、[声母小结](https://kahaani.github.io/gatian/chapter2/section08.html)。
