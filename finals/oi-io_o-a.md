@@ -26,10 +26,210 @@
 
 </details>
 
+<details>
+<summary><strong>挈</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | kit3 |
+| 澄海 | kiag4（文）；kiêh8（白） |
+| 汕头 | kiag4（文）；kioh8（白） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | kiêd4（文）；kiêh8（白） |
+| 厦门（辅助） | khiat |
+| 泉州（辅助） | khiat |
+| 漳州（辅助） | khiat |
+
+潮州母语明确将取物义的 kiêh8/kioh8 收在挈字下；揭阳地域栏为 kioh8，与你观察的 koih 不同，保留两种记录，不判定何者覆盖所有揭阳口音。潮拼 k=POJ kh=[kʰ]；-g/-t/-h 是不同塞尾。福建日常拿取义另有「提」等词，不能把 khiat 视作日常对应词。
+
+出处：[粤音资料集丛·挈](https://jyut.net/query?q=%E6%8C%88)（《广州话正音字典》p.424 #5859）；[潮州母语·挈](https://www.mogher.com/%E6%8C%88)；[维基词典·挈（辅助）](https://en.wiktionary.org/wiki/%E6%8C%88)。
+
+</details>
+
+<details>
+<summary><strong>拿</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | naa4 |
+| 澄海 | na2（文）；re5（白，乱义） |
+| 汕头 | na2（文）；re5（白，乱义） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | na2（文）；re5（白，乱义） |
+| 厦门（辅助） | ná；nâ |
+| 泉州（辅助） | ná；nâ |
+| 漳州（辅助） | ná；nâ |
+
+潮州母语 re5 白读用于乱义，潮阳另 ru5，不是取物义；取物常用词 kioh8 查见挈。福建 ná、nâ 见不同词源或用法栏，暂不统一标为文白；辅助字条另有厦门、漳州 the̍h（取物义），泉州相应记录待核。
+
+出处：[粤音资料集丛·拿](https://jyut.net/query?q=%E6%8B%BF)（《广州话正音字典》p.424 #5862）；[潮州母语·拿](https://www.mogher.com/%E6%8B%BF)；[维基词典·拿（辅助）](https://en.wiktionary.org/wiki/%E6%8B%BF)。
+
+</details>
+
+<details>
+<summary><strong>犁</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | lai4；lau4（犂然义，另见《粤语同音字典》增订本 p.202 #07075） |
+| 澄海 | loi5（文） |
+| 汕头 | loi5（文） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | loi5（文） |
+| 厦门（辅助） | lê（文）；lôe（白） |
+| 泉州（辅助） | lê（文）；lôe（白） |
+| 漳州（辅助） | lê |
+
+POJ lôe=台罗 luê，韵母 [ue]，与潮拼 loi 的 oi 不同；粤拼 lai 的韵母也不同。简中、繁中及犂异体入口未成功，日语入口成功。该字与頭、龍的单字资料不能证明外砂地名的历史改字或音变链。
+
+出处：[粤音资料集丛·犁](https://jyut.net/query?q=%E7%8A%81)（《广州话正音字典》p.423 #5843）；[潮州母语·犁](https://www.mogher.com/jpn/%E7%8A%81)；[维基词典·犁（辅助）](https://en.wiktionary.org/wiki/%E7%8A%81)。
+
+</details>
+
+<details>
+<summary><strong>頭</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | tau4 |
+| 澄海 | tao5（文；白，一边义） |
+| 汕头 | tao5（文；白，一边义） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | tao5（文；白，一边义） |
+| 厦门（辅助） | thô͘（文）；thâu（白） |
+| 泉州（辅助） | thiô（文）；thâu（白） |
+| 漳州（辅助） | thô͘（文）；thâu（白） |
+
+粤拼 t、潮拼 t、POJ th=[tʰ]；潮拼 ao=POJ au（[au]）。粤拼 au 为 [ɐu]。厦漳 thô͘ 与泉州 thiô 文读不同；潮州母语将普通头部义标文，而一边义标白，读音相同。
+
+出处：[粤音资料集丛·頭](https://jyut.net/query?q=%E9%A0%AD)（《广州话正音字典》p.1 #0006）；[潮州母语·頭](https://www.mogher.com/%E5%A4%B4)；[维基词典·頭（辅助）](https://en.wiktionary.org/wiki/%E9%A0%AD)。
+
+</details>
+
+<details>
+<summary><strong>龍</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | lung4 |
+| 澄海 | lêng5（文） |
+| 汕头 | lêng5（文） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | lêng5（文） |
+| 厦门（辅助） | liông（文）；lêng（白）；gêng（龙眼） |
+| 泉州（辅助） | liông（文）；lêng（白）；ngúi（龙眼） |
+| 漳州（辅助） | liông（文）；lêng（白） |
+
+POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [leŋ] 并非完全同音。另有汕头 [loŋ] 的辅助调查记录，尚未定位具体词项，不补造潮拼调号。福建 liông、lêng 分属文白；潮州母语将 lêng5 标文。外砂犁头／龙头历史关系仍为待查假说。
+
+出处：[粤音资料集丛·龍](https://jyut.net/query?q=%E9%BE%8D)（《广州话正音字典》p.483 #6664）；[潮州母语·龍](https://www.mogher.com/%E9%BE%99)；[维基词典·龍（辅助）](https://en.wiktionary.org/wiki/%E9%BE%8D)。
+
+</details>
+
+<details>
+<summary><strong>恭</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | gung1 |
+| 澄海 | giong1（未标层次） |
+| 汕头 | giong1（未标层次） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | giong1（未标层次） |
+| 厦门（辅助） | kiong |
+| 泉州（辅助） | kiong |
+| 漳州（辅助） | kiong |
+
+潮拼 g 与 POJ k、粤拼 g 为不送气 [k]；潮拼 giong 与 POJ kiong 存在相近的介音结构，实际韵腹仍有差异。原个人听音 kong 类保留为地方观察；不能以功字 gong1 自动替换恭字 giong1。
+
+出处：[粤音资料集丛·恭](https://jyut.net/query?q=%E6%81%AD)（《广州话正音字典》p.127 #1741）；[潮州母语·恭](https://www.mogher.com/%E6%81%AD)；[维基词典·恭（辅助）](https://en.wiktionary.org/wiki/%E6%81%AD)。
+
+</details>
+
+<details>
+<summary><strong>功</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | gung1 |
+| 澄海 | gong1（文） |
+| 汕头 | gong1（文） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | gong1（文） |
+| 厦门（辅助） | kong；kang |
+| 泉州（辅助） | kong；kang |
+| 漳州（辅助） | kong；kang |
+
+辅助汇编另列潮拼 gang1（白），但潮州母语新版未列具体地区 gang1，旧繁中版页尾另载 gang（未标调），暂不分配。福建 kong/kang 的 o/a 区别属真实韵腹差异；具体文白标签待原始地方辞书核实。
+
+出处：[粤音资料集丛·功](https://jyut.net/query?q=%E5%8A%9F)（《广州话正音字典》p.92 #1183）；[潮州母语·功](https://www.mogher.com/%E5%8A%9F)；[维基词典·功（辅助）](https://en.wiktionary.org/wiki/%E5%8A%9F)。
+
+</details>
+
+<details>
+<summary><strong>當</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | dong1；dong3 |
+| 澄海 | deng1、deng3（白）；dang1、dang3（文） |
+| 汕头 | deng1、deng3（白）；dang1、dang3（文） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | dng1、dng3（白）；dang1、dang3（文） |
+| 厦门（辅助） | tong、tòng（文）；tng、tǹg、tang（白） |
+| 泉州（辅助） | tong、tòng（文）；tng、tǹg（白） |
+| 漳州（辅助） | tong、tòng（文）；tng、tǹg、tàng（白） |
+
+原站白读 deng（不带 ê）应与 dêng 分开；历史府城 dng 与福建 tng 为成音节鼻音类，而现代潮拼 deng 的辅助音标为 [tɯŋ]。dang1 文读在原站列拟声义；dang3 用于恰当等义，deng3 用于当作等义。
+
+出处：[粤音资料集丛·當](https://jyut.net/query?q=%E7%95%B6)（《广州话正音字典》p.232 #3204）；[潮州母语·當](https://www.mogher.com/%E5%BD%93)；[维基词典·當（辅助）](https://en.wiktionary.org/wiki/%E7%95%B6)。
+
+</details>
+
+<details>
+<summary><strong>中</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | zung1；zung3 |
+| 澄海 | dong1、dong3（文）；dêng3（白）；dang1（未标） |
+| 汕头 | dong1、dong3（文）；dêng3（白）；dang1（未标） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | dong1、dong3（文）；dêng3（白）；dang1（未标） |
+| 厦门（辅助） | tiong；tiòng（文）；tèng（白） |
+| 泉州（辅助） | tiong、tiòng（文）；tng、teng、thang、tèng、thàng（白，部分限词） |
+| 漳州（辅助） | tiong；tiòng（文）；tèng（白） |
+
+潮阳另 diong1、diong3（文）；原站 dêng3 白读用于考取、被重物砸等义，dang1 用于范围内部或进行中，辅助汇编标白。泉州 tng、teng、thang 限词或地名，不泛化。POJ tèng=台罗 tìng，实际韵腹与潮拼 dêng 不一定相同。
+
+出处：[粤音资料集丛·中](https://jyut.net/query?q=%E4%B8%AD)（《广州话正音字典》p.10 #0094）；[潮州母语·中](https://www.mogher.com/%E4%B8%AD)；[维基词典·中（辅助）](https://en.wiktionary.org/wiki/%E4%B8%AD)。
+
+</details>
+
+<details>
+<summary><strong>風</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | fung1；fung3（通諷） |
+| 澄海 | hong1（文）；huang1（白） |
+| 汕头 | hong1（文）；huang1（白） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | hong1（文）；huang1（白） |
+| 厦门（辅助） | hong（文）；png（限词） |
+| 泉州（辅助） | hong（文）；hoang（白） |
+| 漳州（辅助） | hong（文）；puiⁿ（限词） |
+
+泉州 POJ hoang=台罗 huang，基本音段 [huaŋ]，与潮拼 huang 对应。POJ hong 韵腹 [ɔ] 与潮拼 hong [o] 有别；粤拼 f 与闽语 h 不同。厦门 png 为成音节鼻音、漳州 puiⁿ 为鼻化元音，限特定词。
+
+出处：[粤音资料集丛·風](https://jyut.net/query?q=%E9%A2%A8)（《广州话正音字典》p.450 #6200）；[潮州母语·風](https://www.mogher.com/%E9%A3%8E)；[维基词典·風（辅助）](https://en.wiktionary.org/wiki/%E9%A2%A8)。
+
+</details>
+
 [查看总字表](../references/reading-layers.md)
 
 ## 待重查例字
 
-挈、拿、犁、頭、龍、恭、功、當、中、風、送、從、松、鬆、該。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
+送、從、松、鬆、該。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)
