@@ -32,12 +32,14 @@
 ### 声母
 
 - [中古日母的现代声母对应](initials/ri-mu.md)：粤拼 j、潮汕 r、厦泉 l、漳州 j 等；增加人字多地比较。
-- [粤语 ng 与澄海话 ng、gh、零声母](initials/ng-gh-zero.md)：牙、我的读音层次。
+- [粤语 ng、零声母与潮汕话 ng、gh、零声母](initials/ng-gh-zero.md)：通过潮汕话辅助恢复广州零声母、区分 ng；牙、鹅、俄、我及爱、安、阿、奥、矮等逐字比较。
 - 粤语 g 与普通话 j：见声韵联合观察。
 
 ### 韵母
 
 #### 元音及复韵母
+
+- [粤语 eoi 与 ui、yu 的地域对应](finals/cantonese-eoi-ui-yu.md)：水、佢两类及对字类；19个粤语地方表和16字七地核心对照，历史解释与现代读音分开。
 
 - [潮汕话 o 与 ê 的地域对应](finals/teochew-o-e-fronting.md)：io/iê、ion/iên、ioh/iêh；历史方向待进一步核对。
 - [oi 与 io、o 与 a 等韵母对应](finals/oi-io_o-a.md)：字条资料与原始候选拼写分别记录。
@@ -49,7 +51,7 @@
 
 - [现代粤语 ik 与潮汕话 êh、iêh](finals/cantonese-teochew-ik-eh.md)：历、砾等及席的分义读音。
 - [粤语 ing、eng 与潮汕话 ian 及早期 iang 韵假说](finals/cantonese-teochew-ing-eng-ian.md)：澄海文白读、历史韵表及台山候选对照。
-- [用粤语辅助恢复其他潮汕口音的闭口韵](finals/closed-nasal-stop-codas.md)：鼻尾合流、塞尾合流、成音节鼻音分列。
+- [用粤语辅助恢复其他潮汕口音的闭口韵](finals/closed-nasal-stop-codas.md)：鼻尾合流、塞尾合流、成音节鼻音分列；补录本人 m 韵学习成果及十、入等 p 尾实例。
 - [普通话与闽语鼻音韵尾的对应](finals/mandarin-min-nasal-codas.md)：研究前后鼻音、合流与鼻化。
 
 ### 声调及变调
@@ -59,6 +61,12 @@
 ### 声韵联合观察
 
 - [粤潮 au 与 iu、粤普 g 与 j](observations/au-iu_g-j.md)：以纠正的纠为例，九的文白读及酒的声母反例。
+
+## 双向学习方法
+
+- 粤语 → 潮汕话：以粤语保留的 -m/-p 辅助恢复本人澄海口音中合流的闭口韵，目标口音须查汕头、潮州等地实际音；详见[闭口韵](finals/closed-nasal-stop-codas.md)。
+- 潮汕话 → 粤语：利用潮汕话 ng、gh 与零声母的区分，辅助掌握广州正音的 ng 与零声母，尤其防止给零声母字误加 ng；详见[零声母](initials/ng-gh-zero.md)。
+- [eoi 及双向学习七地字音补表](references/eoi-and-learning-readings.md)：44个不同字形的新增或复核资料（与此前79字总表有重叠，不直接相加）。共13份专题笔记；此前总表79字的统计仅表示当时覆盖范围。新增例字原表缺项仍明示，不推填。
 
 ## 统一记音及校订规则
 
