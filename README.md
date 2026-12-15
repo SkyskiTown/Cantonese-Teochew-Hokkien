@@ -30,6 +30,8 @@
 
 #### 鼻音及入声韵尾
 
+- [现代粤语 ik 与潮汕话 êh 的对应观察](finals/cantonese-teochew-ik-eh.md)（2026-12-15，部分例字已核实）
+
 - [粤语 ing、eng 与潮汕话 ian 的对应及早期 iang 韵假说](finals/cantonese-teochew-ing-eng-ian.md)（2026-11-19、12-15，现代例字与历史假说分别记录）
 
 - [用粤语辅助补全澄海话的闭口韵：-m/-ng、-p/-k 与成音节鼻音](finals/closed-nasal-stop-codas.md)（2026-11-19、12-05，音系层面有资料支持）
