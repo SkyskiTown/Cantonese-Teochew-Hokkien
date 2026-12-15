@@ -235,13 +235,13 @@
 | 汕头 | cig4（白） |
 | 潮州（现代府城） | 待独立核实 |
 | 19世纪府城 | cid4（白） |
-| 厦门（辅助） | 待核 |
-| 泉州（辅助） | 待核 |
-| 漳州（辅助） | 待核 |
+| 厦门（辅助） | chhit（文） |
+| 泉州（辅助） | chhit（文）；chhiak（白） |
+| 漳州（辅助） | chhit（文）；漳浦另 sit |
 
-潮州母语另列揭阳 cêg4。广州 -t 与现代潮拼 -g 不同；历史 cid4 原记法保留。福建辅助字条正文访问失败，暂不填。
+潮州母语另列揭阳 cêg4。广州 -t 与现代潮拼 -g 不同；历史 cid4 原记法保留。英文维基词典访问失败，改用中文词典成功。POJ chh = 台罗 tsh，潮拼 c，均为 [tsʰ] 类；泉州白读 chhiak / 台罗 tshiak 另有 -k 塞尾。惠安 chhet、漳浦 sit 不泛化至泉州、漳州城区。
 
-出处：[粤音资料集丛·七](https://jyut.net/query?q=%E4%B8%83)（《广州话正音字典》p.2 #0016，异读另见该字条所列辞书）；[潮州母语·七](https://www.mogher.com/%E4%B8%83)；[福建辅助字条（访问未成功）](https://en.wiktionary.org/wiki/七)。
+出处：[粤音资料集丛·七](https://jyut.net/query?q=%E4%B8%83)（《广州话正音字典》p.2 #0016，异读另见该字条所列辞书）；[潮州母语·七](https://www.mogher.com/%E4%B8%83)；[中文维基词典·七（辅助）](https://zh.wiktionary.org/zh-hans/%E4%B8%83)。
 
 </details>
 
@@ -365,10 +365,70 @@
 
 </details>
 
+<details>
+<summary><strong>批</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | pai1 |
+| 澄海 | poi1（文） |
+| 汕头 | poi1（文） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | poi1（文） |
+| 厦门（辅助） | phe（文）；phoe（白） |
+| 泉州（辅助） | phe（文）；phoe（白）；晋江另 phi（文） |
+| 漳州（辅助） | phe（原汇编未单列文白） |
+
+粤拼 p、潮拼 p、POJ ph 均表示送气唇塞音 [pʰ]；潮拼 oi 与 POJ oe（台罗 ue）并非同一韵母。此字不是闭口鼻尾或塞尾例字。
+
+出处：[粤音资料集丛·批](https://jyut.net/query?q=%E6%89%B9)（《广州话正音字典》p.205 #2872）；[潮州母语·批](https://www.mogher.com/%E6%89%B9)；[维基词典·批（辅助）](https://en.wiktionary.org/wiki/%E6%89%B9)。
+
+</details>
+
+<details>
+<summary><strong>園</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | jyun4 |
+| 澄海 | hng5（原站标文） |
+| 汕头 | hng5（原站标文） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | hng5（原站标文） |
+| 厦门（辅助） | oân（文）；hn̂g（白） |
+| 泉州（辅助） | oân（文）；hn̂g（白） |
+| 漳州（辅助） | oân（文）；hûiⁿ（白） |
+
+潮拼 hng 与 POJ hng 皆含成音节 [ŋ̍]，漳州 hûiⁿ 为鼻化元音，不是鼻尾。原站标文、福建汇编标白，保留来源差别。个人观察 hm 是待独立验证的变体，不当作字典澄海音。
+
+出处：[粤音资料集丛·園](https://jyut.net/query?q=%E5%9C%92)（《广州话正音字典》p.267 #3651）；[潮州母语·园](https://www.mogher.com/%E5%9B%AD)；[维基词典·園（辅助）](https://en.wiktionary.org/wiki/%E5%9C%92)。
+
+</details>
+
+<details>
+<summary><strong>黃</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | wong4 |
+| 澄海 | ng5（白） |
+| 汕头 | ng5（白） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | ng5（白） |
+| 厦门（辅助） | hông（文）；n̂g（白） |
+| 泉州（辅助） | hông（文）；n̂g（白） |
+| 漳州（辅助） | hông（文）；ûiⁿ（白） |
+
+潮拼 ng 与 POJ n̂g 含成音节 [ŋ̍]，漳州 ûiⁿ 为鼻化元音，文读 hông 有鼻尾 [ŋ]。个人观察 m 另记为待验证变体。
+
+出处：[粤音资料集丛·黃](https://jyut.net/query?q=%E9%BB%83)（《广州话正音字典》p.51 #0606）；[潮州母语·黄](https://www.mogher.com/%E9%BB%84)；[维基词典·黃（辅助）](https://en.wiktionary.org/wiki/%E9%BB%83)。
+
+</details>
+
 [查看总字表](../references/reading-layers.md)
 
-## 待重查例字
+## 待复核
 
-批、園、黃。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
+本专题原定例字均已逐字查阅，但尚有地区、义项及原始辞书缺项；不等于全部验收完成。
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)
