@@ -21,6 +21,8 @@
 
 #### 元音及复韵母
 
+- [潮汕话 o 与 ê 的地域对应及历史演变](finals/teochew-o-e-fronting.md)（2026-12-15，部分规律有资料支持）
+
 - [oi 与 io、o 与 a 等韵母对应](finals/oi-io_o-a.md)（2026-11-19，待逐字复核）
 - [oi 与 ai、ou 与 au 的对应规律观察](finals/oi-ai_ou-au.md)（2026-12-15，待验证）
 - [粤语与潮汕话 oi、ai 的交叉对应](finals/cantonese-teochew-oi-ai.md)（2026-12-15，部分例字已核实）
