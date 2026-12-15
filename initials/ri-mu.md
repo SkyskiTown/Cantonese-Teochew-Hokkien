@@ -101,6 +101,26 @@
 
 </details>
 
+<details>
+<summary><strong>入</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | jap6 |
+| 澄海 | rig8（文） |
+| 汕头 | rib8（文） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | rib8（文） |
+| 厦门（辅助） | li̍p |
+| 泉州（辅助） | li̍p |
+| 漳州（辅助） | ji̍p |
+
+潮拼 r 与漳州 POJ j 为 [dz] 类，厦泉 l 为 [l]，粤拼 j 为 [j]。潮拼 -b 对应 POJ -p [p̚]，澄海 -g 为 [k̚]。
+
+出处：[粤音资料集丛·入](https://jyut.net/query?q=%E5%85%A5)（《广州话正音字典》p.52 #0617）；[潮州母语·入](https://www.mogher.com/%E5%85%A5)；[维基词典·入（辅助）](https://en.wiktionary.org/wiki/%E5%85%A5)。
+
+</details>
+
 [查看总字表](../references/reading-layers.md)
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)
