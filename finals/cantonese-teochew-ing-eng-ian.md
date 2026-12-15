@@ -35,6 +35,35 @@
 - [余颂辉、江雪奇（2023），《清代珠三角粤语麻韵的音系格局》](https://www.scribd.com/document/811479353/清代珠三角粤语麻韵的音系格局-余颂辉)
 - [《也谈粤方言梗摄三四等韵文白异读的来由》（2013）](https://jnxb.jnu.edu.cn/skb/CN/Y2013/V35/I04/35)
 
+## 现代地方粤语 iang 的实际字音证据（2026-12-15）
+
+台山台城话仍有 [iaŋ] 韵。下表是现代比较，不是将台山读音当成古广州话记音。广州话列相关读法，不将文白异读全部视作推荐音；台山调号沿用维基词典台城拼音，星号为变调。澄海栏沿用此前字音调查，后续可继续逐字复核。
+
+| 字 | 广州话相关读法（粤拼） | 台山台城话相关读法 | 澄海话（潮拼） | 台山读音查询 |
+| --- | --- | --- | --- | --- |
+| 正 | zing3 / zeng3 | ziang1 / zen1 | zian3 | [正](https://en.wiktionary.org/wiki/正) |
+| 声 | sing1 / seng1 | siang1 / sen1 | sian1 | [聲](https://en.wiktionary.org/wiki/聲) |
+| 名 | ming4 / meng4 | miang3* / men3 | mian5 | [名](https://zh.wiktionary.org/wiki/名) |
+| 命 | ming6 | miang5 | mian7 | [命](https://en.wiktionary.org/wiki/命) |
+| 惊 | ging1 / geng1 | giang1 | gian1 | [驚](https://en.wiktionary.org/wiki/驚) |
+| 请 | cing2 / ceng2 | tiang2 / ten2 | cian2 | [請](https://en.wiktionary.org/wiki/請) |
+| 镜 | geng3 | giang1*（眼镜一词中） | gian3 | [眼鏡](https://en.wiktionary.org/wiki/眼鏡) |
+| 井 | zing2 / zeng2 | diang2 / den2 | zên2（例外） | [井](https://en.wiktionary.org/wiki/井) |
+
+其他候选例字：病、平、钉、顶、听，待进一步核对具体方言资料后补充完整字音。台山话 iang 并不总对应潮汕话 ian。
+
+### 历史调查资料的直接证据
+
+- 赵元任《台山语料》（1951）第34页第四表明确列出 iang 韵，例字有名（带变调标记）、精、张、颈等。原始调查材料与现代台城音不必完全一致；张属于宕摄，不能据此将所有 iang 归为梗摄。
+- 罗言发《澳门、中山、广州三地方音史比较》表6第12项记载1897年《香山或澳门方言》中的井字：澳门、香山石岐均为 [tsiɛŋ]，广州为 [tsɛŋ]。两地是 [iɛŋ] 而非严格的 [iaŋ]，须区别。
+
+因此，部分同源字可形成广州 ing/eng ↔ 台山 iang ↔ 潮汕 ian 的现代对应；早期粤语 [iaŋ] 的历史假说得到比较材料支持，但不能单凭现代地方音确定早期广州话的逐字音值或唯一演变路径。
+
+资料：
+- [赵元任《台山语料》原文，第34页](https://taishandict.com/Collections/TaiShanYuLiao.pdf#page=10)；[中研院史语所书目](https://www1.ihp.sinica.edu.tw/Publications/Bulletin/873/Article/1783)。
+- [罗言发《澳门、中山、广州三地方音史比较》](https://www.scribd.com/document/721510691/澳门-中山-广州三地方音史比较-罗言发-澳门大学中文系-修改定稿)（表6）。
+- [台山话拼音对照表](https://zh.wiktionary.org/wiki/Wiktionary:漢語發音表記)。
+
 ## 资料来源
 
 - 粤音资料集丛：[營](https://jyut.net/query?q=%E7%87%9F)、[庭](https://jyut.net/query?q=%E5%BA%AD)、[鏡](https://jyut.net/query?q=%E9%8F%A1)。
