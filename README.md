@@ -31,6 +31,7 @@
 - [逐字重新查证表（115个研究字形）](references/reading-layers.md)
 - [记音规则](references/phonetic-notation.md)
 - [字音来源](references/character-readings.md)
+- [第二轮校对及缺项清单](references/second-pass-audit.md)
 - [其他地方字表](references/eoi-and-learning-readings.md)
 
 广州、澄海、汕头、潮州、厦门、泉州、漳州逐字对照；其他地方音按专题列出。文白、训读与实际音值分开，缺项不推填。各专题已查阅字形可直接点击展开完整读音表、说明和出处，无需跳转；总字表另保留供集中校对。
