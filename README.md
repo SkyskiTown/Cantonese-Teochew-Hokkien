@@ -25,11 +25,11 @@
 
 ## 查字与资料
 
-- [114字七地字音](references/reading-layers.md)
+- [逐字重新查证表（114个研究字形）](references/reading-layers.md)
 - [记音规则](references/phonetic-notation.md)
 - [字音来源](references/character-readings.md)
 - [其他地方字表](references/eoi-and-learning-readings.md)
 
 广州、澄海、汕头、潮州、厦门、泉州、漳州逐字对照；其他地方音按专题列出。文白、训读与实际音值分开，缺项不推填。
 
-[资料完整度与旧版记录](references/character-readings.md)
+**字音重核中：** 已停用漢字音典 MCPDict，清除其批量记录。已逐字查阅14字，另100字保留为待查对象；不把待核读音当作已证实规律。 [资料来源与校对要求](references/character-readings.md)

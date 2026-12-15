@@ -1,38 +1,23 @@
 # 声调与变调
 
-**调号不等于调值，不直接互换。**
+区分调号、本调、调值、连读变调与历史调类。粤拼、潮拼、白话字调号不能机械互换。命的文白异调是比较对象，暂无转换公式。
 
-- 调号：拼音体系编号。
-- 本调：独立读音；调值：音高轮廓。
-- 变调：特定词组与位置。
-- 历史调类：平上去入、阴阳。
-
-## 例字
+## 已重新查证的字条
 
 ### 命
 
 | 地区 | 读音 |
 | --- | --- |
-| 广州 | **ming6**〔粤拼〕<br>`mɛŋ6-`〔白〕<br>`meŋ6=`〔文〕 |
-| 澄海 | `meŋ4`〔未标〕<br>`miã6`（白）〔白〕<br>待核：mêng6〔文〕；mian7〔白〕（[潮州母语](https://www.mogher.com/%E5%91%BD)） |
-| 汕头 | `miã7`〔未标〕<br>`meŋ6`（文）〔文〕<br>待核：mêng6〔文〕；mian7〔白〕（[潮州母语](https://www.mogher.com/%E5%91%BD)） |
-| 潮州 | `miã7`〔未标〕<br>`mɛŋ6`（文）〔文〕<br>待核：mêng6〔文〕；mian7〔白；府城参考〕（[潮州母语](https://www.mogher.com/%E5%91%BD)） |
-| 厦门 | `biŋ6`（~令）〔未标〕<br>`miã6`（性~）〔未标〕<br>待核：bēng〔文〕；miā〔白〕（[维基词典](https://en.wiktionary.org/wiki/%E5%91%BD)） |
-| 泉州 | `biŋ6=`（~題）〔文〕<br>`miã6-`（性~）〔白〕<br>待核：bēng〔文〕；miā〔白〕（[维基词典](https://en.wiktionary.org/wiki/%E5%91%BD)） |
-| 漳州 | `biŋ6`〔未标〕<br>`miã6`〔未标〕<br>待核：bēng〔文〕；miā〔白〕（[维基词典](https://en.wiktionary.org/wiki/%E5%91%BD)） |
+| 广州 | ming6 |
+| 澄海 | mêng6（文）；mian7（白） |
+| 汕头 | mêng6（文）；mian7（白） |
+| 潮州 | mêng6（文）；mian7（白）（19世纪府城记录；今府城待独立核实） |
+| 厦门 | bēng（文）；miā（白） |
+| 泉州 | bēng（文）；miā（白） |
+| 漳州 | bēng（文）；miā（白） |
 
-**表记 / 音值：**
+潮拼 mian 与 POJ miā 均为鼻化韵；POJ bēng=台罗 bīng，文读 b 与潮拼 m 是真实声母差别。文白调类分开。
 
-- 潮拼 mian 与 POJ miā 均为鼻化 [miã]；POJ 文读 b=[b]，潮拼 m=[m]，是真差异。文白的调类也不可机械互换。
-- POJ b → [b]；潮拼 n、POJ ⁿ/隐含鼻化、台罗 nn（部分鼻声母音节不另标） → 鼻化元音
+出处：[潮州母语·命](https://www.mogher.com/%E5%91%BD)；[维基词典·命（各地读音栏）](https://en.wiktionary.org/wiki/%E5%91%BD)。
 
-## 补充
-
-- 粤拼入声用1/3/6，潮拼用4/8。命的文白读调类不同；尚无经过核实的跨地转换公式。
-- 原始记录：2026-07-20、2026-11-20。
-
-## 资料
-
-[入声和塞尾韵](https://kahaani.github.io/gatian/chapter2/section14.html)、[命](https://www.mogher.com/命)。
-
-读音：粤拼／原表音标＋原编号；〔文〕文读、〔白〕白读、〔训〕训读、〔俗〕俗读、〔未标〕未注明层次、— 未收。待核为旧字条候选。原编号非统一调值。[记音规则](../references/phonetic-notation.md) · [字音来源](../references/character-readings.md)
+[字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)
