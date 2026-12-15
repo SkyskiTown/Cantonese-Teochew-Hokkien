@@ -84,3 +84,14 @@
 - 潮州母语：[营](https://www.mogher.com/%E8%90%A5)、[庭](https://www.mogher.com/%E5%BA%AD)、[镜](https://www.mogher.com/jpn/%E9%95%9C)（澄海方言点）。
 - [潮语拼音方案〔澄海音〕](https://kahaani.github.io/gatian/appendix1/tenghai.html)。
 - [潮州母语韵母表](https://www.mogher.com/docs/syllable)。
+
+## 多地对照补充（2026-12-15）
+
+潮汕列用来源的潮拼，厦门、泉州、漳州列用白话字（POJ）。文、白、训依来源标注；未核表示未找到可明确定位该现代方言点的记录，不是没有该读音。潮州母语的“19世纪府城”栏是历史资料，不能替代今潮州府城。维基词典属二手汇编，以下仅为其明确列出方言点的读音，仍可用地方志复核。
+
+| 字 | 广州相关音 | 澄海 | 汕头 | 今潮州府城 | 19世纪府城 | 厦门 | 泉州 | 漳州 | 来源 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 声 | sing1 / seng1 | sian1（白）、sêng1（文） | sian1（白）、sêng1（文） | 未核 | sian1（白）、sêng1（文） | siaⁿ（白）、seng（文） | siaⁿ（白）、seng（文） | siaⁿ（白）、seng（文） | [潮州母语·声](https://www.mogher.com/%E5%A3%B0)；[维基词典·聲](https://en.wiktionary.org/wiki/%E8%81%B2) |
+| 正（去声相关义） | zing3 / zeng3 | zian3（白）、zêng3（文） | zian3（白）、zêng3（文） | 未核 | zian3（白）、zêng3（文） | chiàⁿ（白）、chèng（文） | chiàⁿ（白）、chèng（文） | chiàⁿ（白）、chèng（文） | [潮州母语·正](https://www.mogher.com/%E6%AD%A3)；[维基词典·正](https://en.wiktionary.org/wiki/%E6%AD%A3) |
+
+这个证据支持把潮汕 ian 与泉漳 iaⁿ 一起比较，而不是仅研究澄海。白话字 seng、chèng 在上述三地来源标 IPA [siɪŋ]、[tsiɪŋ]；白读为 [siã]、[tsiã]，不同于台山保留的鼻尾韵。泉州阴平与厦漳阴平调值不同，不能因白话字相同便认定声调音值相同。古粤语历史假说与现代实际读音仍分开。其余例字及台山候选不因本表而升级为已核。
