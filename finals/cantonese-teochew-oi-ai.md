@@ -40,6 +40,8 @@
 
 粤拼 g、潮拼 g、POJ k=[k]。厦泉 POJ koe=台罗 kue，韵母 [ue]；漳州 ke=[ke]；潮拼 oi 与 oe 不是同音。潮汕字条未标文白，不自判。
 
+另查[吳瑞文（2017），《從比較閩語的觀點論南朝江東方言蟹攝二等開口字的擬測》](https://www.ling.sinica.edu.tw/upload/researcher_manager_result/97e7ea5f3a7ab6c7e655cfcfd1449f1f.pdf#page=10)，《聲韻論叢》第19輯，p.72 表1、註12：论文表1列泉州 kue1、漳州 ke1、汕头 koi1，支持原表白话字 koe / ke 及潮拼 goi1 的音段对应；论文使用 k 表不送气，等同此处潮拼 g。
+
 出处：[潮州母语·街](https://www.mogher.com/%E8%A1%97)；[维基词典·街（各地读音栏）](https://en.wiktionary.org/wiki/%E8%A1%97)。
 
 </details>
@@ -53,13 +55,15 @@
 | 澄海 | oi2（白） |
 | 汕头 | oi2（白） |
 | 潮州 | oi2（白）（19世纪府城记录；今府城待独立核实） |
-| 厦门 | 待核 |
-| 泉州 | 待核 |
-| 漳州 | 待核 |
+| 厦门 | óe（白）；ái（文，辅助） |
+| 泉州 | óe（白）；ái（文，辅助） |
+| 漳州 | é（白）；ái（文，辅助） |
 
 粤拼 ai=[ɐi]，潮拼 oi 为另一韵母；广州推荐零声母，不添 ng。
 
-出处：[潮州母语·矮](https://www.mogher.com/%E7%9F%AE)；[粤音资料集丛·矮](https://jyut.net/query?q=%E7%9F%AE)（《广州话正音字典》p.517 #7138）。
+[吳瑞文（2017），《從比較閩語的觀點論南朝江東方言蟹攝二等開口字的擬測》](https://www.ling.sinica.edu.tw/upload/researcher_manager_result/97e7ea5f3a7ab6c7e655cfcfd1449f1f.pdf#page=10)，《聲韻論叢》第19輯，p.72 表1、註12明确列泉州 ue3、漳州 e3、汕头 oi3，数字保留论文原调号，不是潮拼调号。泉州依据林连通（1993），漳州依据林宝卿（1992）、马重奇（2008）。辅助字条明确列厦泉 óe（台罗 ué，[ue]）、漳州 é（[e]）为白读，三地 ái 为文读；论文亦说明矮的文读在口语中罕见，不把辅助文读当成已获地方原始辞书验证的常用读音。厦门白读及三地文读仍待原始辞书复核。
+
+出处：[吳瑞文（2017），《從比較閩語的觀點論南朝江東方言蟹攝二等開口字的擬測》](https://www.ling.sinica.edu.tw/upload/researcher_manager_result/97e7ea5f3a7ab6c7e655cfcfd1449f1f.pdf#page=10)，《聲韻論叢》第19輯，p.72 表1、註12；[维基词典·矮（辅助）](https://en.wiktionary.org/wiki/%E7%9F%AE#Pronunciation)；[潮州母语·矮](https://www.mogher.com/%E7%9F%AE)；[粤音资料集丛·矮](https://jyut.net/query?q=%E7%9F%AE)（《广州话正音字典》p.517 #7138）。
 
 </details>
 
@@ -178,6 +182,8 @@
 | 漳州（辅助） | hâi（文）；ê（白） |
 
 粤拼 haai4 有 [h]，潮拼 oi5 无声母；厦泉 POJ ôe=台罗 uê [ue]，漳州 ê [e]。辅助汇编另列雷州 hai5，不当作潮汕文读。街与鞋均可支持广州 aai 对潮拼 oi 的对应观察，但不能推广至全部佳韵字。
+
+另查[吳瑞文（2017），《從比較閩語的觀點論南朝江東方言蟹攝二等開口字的擬測》](https://www.ling.sinica.edu.tw/upload/researcher_manager_result/97e7ea5f3a7ab6c7e655cfcfd1449f1f.pdf#page=10)，《聲韻論叢》第19輯，p.72 表1、註12：论文表1列泉州 ue2、漳州 e2、汕头 oi2，支持原表白话字 ôe / ê 及潮拼 oi5 的音段对应。原表论文调号不直接转换为潮拼。
 
 出处：[粤音资料集丛·鞋](https://jyut.net/query?q=%E9%9E%8B)（《广州话正音字典》p.628 #8618）；[潮州母语·鞋](https://www.mogher.com/%E9%9E%8B)；[维基词典·鞋（辅助）](https://en.wiktionary.org/wiki/%E9%9E%8B)。
 

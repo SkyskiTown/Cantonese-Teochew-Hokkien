@@ -38,13 +38,15 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 澄海 | oi2（白） |
 | 汕头 | oi2（白） |
 | 潮州 | oi2（白）（19世纪府城记录；今府城待独立核实） |
-| 厦门 | 待核 |
-| 泉州 | 待核 |
-| 漳州 | 待核 |
+| 厦门 | óe（白）；ái（文，辅助） |
+| 泉州 | óe（白）；ái（文，辅助） |
+| 漳州 | é（白）；ái（文，辅助） |
 
 粤拼 ai=[ɐi]，潮拼 oi 为另一韵母；广州推荐零声母，不添 ng。
 
-出处：[潮州母语·矮](https://www.mogher.com/%E7%9F%AE)；[粤音资料集丛·矮](https://jyut.net/query?q=%E7%9F%AE)（《广州话正音字典》p.517 #7138）。
+[吳瑞文（2017），《從比較閩語的觀點論南朝江東方言蟹攝二等開口字的擬測》](https://www.ling.sinica.edu.tw/upload/researcher_manager_result/97e7ea5f3a7ab6c7e655cfcfd1449f1f.pdf#page=10)，《聲韻論叢》第19輯，p.72 表1、註12明确列泉州 ue3、漳州 e3、汕头 oi3，数字保留论文原调号，不是潮拼调号。泉州依据林连通（1993），漳州依据林宝卿（1992）、马重奇（2008）。辅助字条明确列厦泉 óe（台罗 ué，[ue]）、漳州 é（[e]）为白读，三地 ái 为文读；论文亦说明矮的文读在口语中罕见，不把辅助文读当成已获地方原始辞书验证的常用读音。厦门白读及三地文读仍待原始辞书复核。
+
+出处：[吳瑞文（2017），《從比較閩語的觀點論南朝江東方言蟹攝二等開口字的擬測》](https://www.ling.sinica.edu.tw/upload/researcher_manager_result/97e7ea5f3a7ab6c7e655cfcfd1449f1f.pdf#page=10)，《聲韻論叢》第19輯，p.72 表1、註12；[维基词典·矮（辅助）](https://en.wiktionary.org/wiki/%E7%9F%AE#Pronunciation)；[潮州母语·矮](https://www.mogher.com/%E7%9F%AE)；[粤音资料集丛·矮](https://jyut.net/query?q=%E7%9F%AE)（《广州话正音字典》p.517 #7138）。
 
 </details>
 
