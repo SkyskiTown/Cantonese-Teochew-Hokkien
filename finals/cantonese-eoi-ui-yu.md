@@ -4,10 +4,10 @@
 
 ## 逐字查阅记录（集中维护）
 
-[水](../references/reading-layers.md#水)、[吹](../references/reading-layers.md#吹)、[追](../references/reading-layers.md#追)、[誰](../references/reading-layers.md#誰)。仅表示已查阅，不表示全部地方与文白读验收完成。
+[水](../references/reading-layers.md#水)、[吹](../references/reading-layers.md#吹)、[追](../references/reading-layers.md#追)、[誰](../references/reading-layers.md#誰)、[垂](../references/reading-layers.md#垂)、[雖](../references/reading-layers.md#雖)。仅表示已查阅，不表示全部地方与文白读验收完成。
 
 ## 待重查例字
 
-垂、雖、佢、渠、居、去、區、舉、對、退、碎、罪。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
+佢、渠、居、去、區、舉、對、退、碎、罪。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)
