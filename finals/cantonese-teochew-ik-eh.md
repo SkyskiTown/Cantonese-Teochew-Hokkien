@@ -20,6 +20,12 @@
 
 潮拼 êh [eʔ] 与 iêh [ieʔ] 是不同韵母；如惜（广州 sik1，澄海 siêh4，汕头 sioh4）属于另一种现代对应。席的广州推荐音 zik6，草席义另有口语音 zek6；澄海 ciêh8（席子等）、siah8（酒席）。不同义项及文白读须分别核对。
 
+## 潮汕内部地域差异
+
+比较时需要把韵头 i 与韵腹 o、ê 分开。用户提出：部分地区偏用 o，另一些地区在相应韵类中使用 ê，这可能解释为何同一粤语 ik 韵在潮汕各地呈现不同的对应形式。
+
+例如，惜的汕头 ioh 与澄海 iêh 属于已知地域对应；历的 êh 则是另一组，不能仅据前者推断两组曾经同韵。参见 [潮汕话 o 与 ê 的地域对应及历史演变](teochew-o-e-fronting.md) 及 [潮语拼音教程：复元音格局](https://kahaani.github.io/gatian/chapter2/section11.html)。此处仅收录现代地域对应及个人解释，不补充未经核实的历史韵母推测。
+
 ## 资料来源
 
 - 粤音资料集丛：[歷](https://jyut.net/query?q=歷)、[瀝](https://jyut.net/query?q=瀝)、[礫](https://jyut.net/query?q=礫)、[惜](https://jyut.net/query?q=惜)、[席](https://jyut.net/query?q=席)，采用《广州话正音字典》及《常用字广州话读音表》所列相关读音。
