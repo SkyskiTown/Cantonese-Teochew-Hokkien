@@ -4,6 +4,7 @@
 
 - [日母：j、r、l](initials/ri-mu.md)
 - [ng 与零声母](initials/ng-gh-zero.md)
+- [h 与零声母（口语观察）](initials/h-zero.md)
 
 ## 韵母
 
