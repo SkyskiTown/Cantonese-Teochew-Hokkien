@@ -11,7 +11,7 @@
 
 汕头的部分原始调查记 [dʑ]，为具体语音变体，不能据此把潮拼 r 和漳州 j 拆成不同声母类型。
 
-- 例字：人、日、热、而；肉含异读和训读。
+- 同源字音：人、日、热、肉、而；训读另外比较：人 nang ↔ lâng，肉 bhah = bah [baʔ]。
 
 ## 例字
 
@@ -37,18 +37,17 @@
 
 | 地区 | 读音 |
 | --- | --- |
-| 广州 | **jat6**〔粤拼〕<br>`jɐt8`〔未标〕 |
-| 澄海 | `dzik8`〔未标〕<br>待核：rig8〔文〕（[潮州母语](https://www.mogher.com/%E6%97%A5)） |
-| 汕头 | `dʑik8`〔未标〕<br>待核：rig8〔文〕（[潮州母语](https://www.mogher.com/%E6%97%A5)） |
-| 潮州 | `dzik8`〔未标〕<br>待核：rig8〔文；府城参考〕（[潮州母语](https://www.mogher.com/%E6%97%A5)） |
-| 厦门 | `lit8`〔未标〕 |
-| 泉州 | `lit8`〔未标〕 |
-| 漳州 | `dzit8`〔未标〕 |
+| 广州 | jat6 [jɐt̚] |
+| 澄海 | rig8 [dzik̚]（文） |
+| 汕头 | rig8 [dzik̚] 类（文；音典 [dʑik]） |
+| 潮州 | rig8 [dzik̚]（府城参考） |
+| 厦门 | li̍t [lit̚] |
+| 泉州 | li̍t [lit̚] |
+| 漳州 | ji̍t [dzit̚] |
 
-**表记 / 音值：**
+**表记：** 潮拼 rig 的 r 与漳州白话字 ji̍t 的 j 均为 [dz] 类；粤拼 j 为 [j]，厦泉 l 为 [l]。潮拼尾 g=[k̚]，与粤拼、白话字 t=[t̚] 不同。揭阳另有 rêg8；19世纪府城 rid8 是历史表记。未见另列的白读或训读，不补造。
 
-- 粤拼 jat6 的 j=[j]；潮拼 r=[dz] 类、尾 g=[k̚]；漳州 POJ j（如 ji̍t）=[dz]，其尾 t=[t̚]，与潮汕 k 尾确有差异。
-- 潮拼 r → [dʑ]；粤拼 -t、POJ -t → [t̚]；潮拼 -g → [k̚]
+资料：[潮州母语·日](https://www.mogher.com/%E6%97%A5)、[泉厦漳及潮汕读音](https://en.wiktionary.org/wiki/%E6%97%A5)。
 
 ### 熱
 
@@ -72,36 +71,39 @@
 
 ### 肉
 
-| 地区 | 读音 |
-| --- | --- |
-| 广州 | **juk6**〔粤拼〕<br>`jok8`〔未标〕 |
-| 澄海 | `nek8`〔未标〕<br>`baʔ7`（俗）〔俗〕<br>待核：nêg8〔文〕；bhah4〔训〕（[潮州母语](https://www.mogher.com/%E8%82%89)） |
-| 汕头 | `nek8`〔未标〕<br>`ᵐbaʔ4`（訓）〔训〕<br>待核：nêg8〔文〕；bhah4〔训〕（[潮州母语](https://www.mogher.com/%E8%82%89)） |
-| 潮州 | `nɛk8`〔未标〕<br>`ᵐbaʔ4`（訓）〔训〕<br>待核：nêg8〔文〕；bhah4〔训；府城参考〕（[潮州母语](https://www.mogher.com/%E8%82%89)） |
-| 厦门 | `liɔk8`（~体）〔未标〕<br>`hik8`（买~）〔未标〕<br>待核：lio̍k〔文〕；he̍k〔白〕（[维基词典](https://en.wiktionary.org/wiki/%E8%82%89)） |
-| 泉州 | `hiak8-`（~皮）〔白〕<br>`liɔk8=`（~搏）〔文〕<br>待核：lio̍k〔文〕；hia̍k〔白〕（[维基词典](https://en.wiktionary.org/wiki/%E8%82%89)） |
-| 漳州 | `dziɔk8`〔未标〕<br>待核：jio̍k〔文〕（[维基词典](https://en.wiktionary.org/wiki/%E8%82%89)） |
+| 地区 | 文读 / 同源字音 | 白读 | 训读 |
+| --- | --- | --- | --- |
+| 广州 | juk6 [jʊk̚] | — | — |
+| 澄海 | nêg8 [nek̚] | 未另列 | bhah4 [baʔ] |
+| 汕头 | nêg8 [nek̚] | 未另列 | bhah4 [baʔ] |
+| 潮州 | nêg8（音典 [nɛk̚]） | 未另列 | bhah4（音典 [ᵐbaʔ]） |
+| 厦门 | lio̍k [liɔk̚] | he̍k（台罗 hi̍k）[hiɪk̚] | bah [baʔ] |
+| 泉州 | lio̍k [liɔk̚] | hia̍k [hiak̚] | bah [baʔ]、mah [mãʔ] |
+| 漳州 | jio̍k [dziɔk̚] | 未另列 | bah [baʔ] |
 
-**表记 / 音值：**
+**训读对应：潮拼 bhah4 = 白话字 bah = 台罗 bah = [baʔ]（此处等号仅指音段，不指调值）。** 潮拼 bh 与白话字 b 都表示 [b]；潮拼 b 则为 [p]，不可混写。两种方案的 h 均标喉塞韵尾 [ʔ]。泉州 mah 是另有记录的鼻音变体，不与 bah 混为同音。
 
-- 粤拼 juk6 的 j=[j]，漳州 jio̍k 的 j=[dz]，不能混同。潮拼 bh=[b]（可能鼻冠），尾 g=[k̚]，POJ 尾 k=[k̚]；潮汕 bhah 是训读，不是同源文读的机械音变。
-- 潮拼 bh → [ᵐb]；POJ j → [dz]；粤拼 -k、潮拼 -g、POJ -k → [k̚]；潮拼 -h → [ʔ]
+**同源字音：** 粤拼 juk 的 j=[j]，漳州 jio̍k 的 j=[dz]；厦泉 lio̍k 的 l=[l]。潮拼 nêg 的 g 与白话字 lio̍k、jio̍k、hia̍k 的 k 均为 [k̚]。潮汕 n- 与泉厦白读 h- 有实际声母区别。bah/bhah 的词源未定，不能作为中古日母变成 b 的证据。
+
+**用法及校勘：** 潮州母语将 nêg8 标为文、bhah4 标为训，并说明 bhah4 曾用于一般肉义，现仍见于肉蕉、肉骨茶、肉干等。其府城栏为19世纪资料；现代潮州 bhah 另有音典鼻冠音记录。澄海音典 baʔ7 与潮拼 bhah4 的原编号不直接互换。泉州沿海、市区常用 hia̍k，厦门及漳州常用 bah；泉州也有 bah/mah 记录，不宣称三地使用频率相同。泉州文读另见中文维基词典闽南方言拼音 liák，与 lio̍k 来源不同，保留待核而不擅自换算成白话字。未另列表示本次来源未单列，非断言不存在。
+
+资料：[潮州母语·肉](https://www.mogher.com/jpn/%E8%82%89)、[七地读音与异读](https://en.wiktionary.org/wiki/%E8%82%89)、[另一拼音方案](https://zh.wiktionary.org/zh-hant/%E8%82%89)、[闽南方言“肉”义词的分布与演变](https://www.researchgate.net/publication/363275912_minnanfangyanrouyicidefenbuyuyanbianSouthern_Min_words_for_flesh_Distribution_and_evolution)（§2.1–2.3，区分 bah 训读及 h-/n- 同源形式）。
 
 ### 而
 
 | 地区 | 读音 |
 | --- | --- |
-| 广州 | **ji4**〔粤拼〕<br>`ji2`〔未标〕 |
-| 澄海 | `dzɯ2`〔未标〕 |
-| 汕头 | `dzɯ5`〔未标〕 |
-| 潮州 | `dzə5`〔未标〕 |
-| 厦门 | — |
-| 泉州 | `li2`〔未标〕 |
-| 漳州 | `dzi2`〔未标〕 |
+| 广州 | ji4 [jiː] |
+| 澄海 | [dzɯ]（原表 dzɯ2） |
+| 汕头 | [dzɯ]（原表 dzɯ5；另一来源记 [zɯ]） |
+| 潮州 | re5（潮汕字典通行记法；潮州音典 [dzə]） |
+| 厦门 | lî [li] |
+| 泉州 | lî [li] |
+| 漳州 | jî [dzi] |
 
-**表记 / 音值：**
+**表记：** 粤拼 j=[j]；潮拼 r 与漳州白话字 j 为 [dz] 类；厦泉 l=[l]。潮拼 re5 是字典所列潮汕音，未将其调号机械套到澄海原表。厦门 lî 由独立字条补入；此前原表缺项不等于没有该读音。未确认另有文白异读，不自行分类。
 
-- 粤拼 j → [j]（英语 y 音）；潮拼 r、POJ j → [dz]
+资料：[而·各地方音](https://en.wiktionary.org/wiki/%E8%80%8C)、[原始音典与调查来源](../references/character-readings.md)。
 
 ## 补充
 
