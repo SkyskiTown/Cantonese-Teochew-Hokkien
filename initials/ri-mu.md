@@ -1,28 +1,37 @@
 # 日母
 
-粤语 **j [j]** ↔ 潮汕 **r [dz]/[dʑ]** ↔ 厦泉 **l [l]** ↔ 漳州 **j [dz]**。
+**潮拼 r = 漳州白话字 j = [dz]**（同一声母类型）。
 
-- 粤拼 j 类似汉语拼音 y；潮拼 r 与漳州白话字 j 属同一声母类型。
+| 方言 | 声母 |
+| --- | --- |
+| 广州 | 粤拼 j = [j]（类似 y） |
+| 潮汕 | 潮拼 r = [dz] |
+| 厦门、泉州 | 白话字 l = [l] |
+| 漳州 | 白话字 j = [dz] |
+
+汕头的部分原始调查记 [dʑ]，为具体语音变体，不能据此把潮拼 r 和漳州 j 拆成不同声母类型。
+
 - 例字：人、日、热、而；肉含异读和训读。
 
 ## 例字
 
 ### 人
 
-| 地区 | 读音 |
-| --- | --- |
-| 广州 | **jan4**〔粤拼〕<br>`jɐn2`〔未标〕 |
-| 澄海 | `dziŋ2`（文）〔文〕<br>待核：ring5〔文〕；nang5、nang7〔训〕（[潮州母语](https://www.mogher.com/%E4%BA%BA)） |
-| 汕头 | `dʑiŋ5`〔未标〕<br>`naŋ5`（訓“儂”）〔训〕<br>待核：ring5〔文〕；nang5、nang7〔训〕（[潮州母语](https://www.mogher.com/%E4%BA%BA)） |
-| 潮州 | `dziŋ5`〔未标〕<br>`naŋ5`（訓“儂”）〔训〕<br>待核：ring5〔文〕；nang5、nang7〔训；府城参考字条〕（[潮州母语](https://www.mogher.com/%E4%BA%BA)） |
-| 厦门 | `lin2`〔未标〕<br>待核：lîn〔文层比较〕（[维基词典](https://en.wiktionary.org/wiki/%E4%BA%BA)） |
-| 泉州 | `lin2`〔未标〕<br>待核：lîn〔文层比较〕（[维基词典](https://en.wiktionary.org/wiki/%E4%BA%BA)） |
-| 漳州 | `dzin2`〔未标〕<br>待核：jîn〔文层比较〕（[维基词典](https://en.wiktionary.org/wiki/%E4%BA%BA)） |
+| 地区 | 文读 / 同源字音 | 口语训读（侬） |
+| --- | --- | --- |
+| 广州 | jan4 [jɐn] | — |
+| 澄海 | ring5 [dziŋ] | nang5 [naŋ]；nang7（人家） |
+| 汕头 | ring5 [dziŋ]（音档记 [dʑiŋ]） | nang5；nang7（人家） |
+| 潮州 | ring5 [dziŋ]（字典府城参考音） | nang5；nang7（人家） |
+| 厦门 | lîn [lin] | lâng [laŋ]；lāng（人家） |
+| 泉州 | lîn [lin] | lâng [laŋ]；lǎng（人家，来源记法） |
+| 漳州 | jîn [dzin] | lâng [laŋ]；lāng（人家） |
 
-**表记 / 音值：**
+**声母对应：** 潮拼 ring 的 r = 漳州白话字 jin 的 j = [dz]。两者只是拼写方案不同；韵尾 [ŋ] 与 [n] 才是此处另有的差别。广州 jan 的 j = [j]（类似拼音 y）；厦泉 lîn 的 l = [l]。
 
-- 粤拼 jan4 的 j=[j]（如英语 y）；潮拼 ring5 的 r=[dz] 类；漳州 POJ jîn 的 j=[dz]；汕头原表 [dʑ] 有腭化，厦泉 l=[l]。nang5/nang7 是“侬”的训读，不作为同源白读。
-- 潮拼 r → [dʑ]
+**训读对应：** 潮汕 nang ↔ 厦泉漳 lâng（侬），声母 [n] ↔ [l]。不能只收录文读而遗漏这些日常读法。nang7、lāng/lǎng 是另一个义项，不混入普通“人”的调类。
+
+资料：[潮州母语·人](https://www.mogher.com/%E4%BA%BA)、[泉厦漳读音及义项](https://en.wiktionary.org/wiki/%E4%BA%BA)、[潮拼 r 与白话字 j 的音值对照](https://pujdict.com/doc/puj.html)。19世纪府城 rind5 为历史记法，不替代现代读音。
 
 ### 日
 
@@ -43,20 +52,23 @@
 
 ### 熱
 
-| 地区 | 读音 |
-| --- | --- |
-| 广州 | **jit6**〔粤拼〕<br>`jit8`〔未标〕 |
-| 澄海 | `dziak8`（文）〔文〕<br>`dzuaʔ8`（白）〔白〕<br>待核：riag8〔文〕；ruah8〔白〕（[潮州母语](https://www.mogher.com/%E7%83%AD)） |
-| 汕头 | `dzuaʔ8`〔未标〕<br>`dʑiak8`（文）〔文〕<br>待核：riag8〔文〕；ruah8〔白〕（[潮州母语](https://www.mogher.com/%E7%83%AD)） |
-| 潮州 | `dzuaʔ8`〔未标〕<br>`dziek8`（文）〔文〕<br>待核：riêg8〔文，府城参考〕；ruah8〔白〕（[潮州母语](https://www.mogher.com/%E7%83%AD)） |
-| 厦门 | `luaʔ8`（~天）〔未标〕<br>待核：lia̍t〔文〕；loa̍h〔白〕（[维基词典](https://en.wiktionary.org/wiki/%E7%86%B1)） |
-| 泉州 | `luaʔ8-`（~天）〔白〕<br>`liat8`（~情）〔未标〕<br>待核：lia̍t〔文〕；loa̍h〔白〕（[维基词典](https://en.wiktionary.org/wiki/%E7%86%B1)） |
-| 漳州 | `lian3`〔未标〕<br>`dzuaʔ8`〔未标〕<br>`dziat8=`〔文〕<br>待核：jia̍t〔文〕；joa̍h〔白〕（[维基词典](https://en.wiktionary.org/wiki/%E7%86%B1)） |
+| 地区 | 文读 / 同源字音 | 白读 |
+| --- | --- | --- |
+| 广州 | jit6 [jit̚] | — |
+| 澄海 | riag8 [dziak̚] | ruah8 [dzuaʔ] |
+| 汕头 | riag8 [dziak̚]（音档记 [dʑiak]） | ruah8 [dzuaʔ] |
+| 潮州 | riêg8 [dziek̚]（府城参考音） | ruah8 [dzuaʔ] |
+| 厦门 | lia̍t [liat̚] 类 | loa̍h（台罗 lua̍h）[luaʔ] |
+| 泉州 | lia̍t [liat̚] 类 | loa̍h（台罗 lua̍h）[luaʔ] |
+| 漳州 | **jia̍t [dziat̚]** | **joa̍h（台罗 jua̍h）[dzuaʔ]** |
 
-**表记 / 音值：**
+**声母对应：** 潮拼 riag/ruah 的 r = 漳州 jia̍t/joa̍h 的 j = [dz] 类。粤拼 jit 的 j = [j]，厦泉 l = [l]。
 
-- 粤拼 jit6 的 j=[j]；潮拼 riag/ruah 的 r 与漳州 POJ jia̍t/joa̍h 的 j 都是 [dz] 类，汕头文读原记 [dʑ]；POJ oa 与台罗 ua 在此均表示 [ua]。文读韵尾 k 与 t 确有区别；白读 h=[ʔ]。
-- 潮拼 r → [dʑ]；粤拼 -t、POJ -t → [t̚]；潮拼 -g → [k̚]；潮拼 -h、POJ -h → [ʔ]
+**韵母对应：** 漳州文读 dziat、白读 dzuaʔ；潮汕文读的 g 是 [k̚]，与漳州 t [t̚] 有真实韵尾差异。白话字 oa 与台罗 ua 在本字均为 [ua]，h 表示 [ʔ]，不是独立的 h 声母。部分资料把漳州文读韵腹记作 [ɛ]（[dziɛt̚]），与 [dziat̚] 的调查记法分别保留，不另造读音。
+
+资料：[潮州母语·热](https://www.mogher.com/%E7%83%AD)、[泉厦漳文白读](https://en.wiktionary.org/wiki/%E7%86%B1)、[漳州字音原表](https://github.com/osfans/MCPDict/blob/master/tools/tables/data/漳州2026-11-13.tsv)、[漳州字音研究（《闽台文化研究》2018年第3期）](https://files.core.ac.uk/download/323959417.pdf)。
+
+校勘：漳州数字化原表还出现 lian3，但本轮未找到与温度义相符的独立旁证，暂不列入正式字音；原始条目留在来源及 Git 历史中，不能断言原书一定印错。
 
 ### 肉
 
