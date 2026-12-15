@@ -85,10 +85,110 @@
 
 </details>
 
+<details>
+<summary><strong>來</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | loi4；loi6（劳来，《广州话标准音字汇》p.5） |
+| 澄海 | lai5（文）；lai7（文，曾经、列举等助词）；lai2（白，表示将去等） |
+| 汕头 | lai5（文）；lai7（文，曾经、列举等助词）；lai2（白，表示将去等） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | lai5（文）；lai7（文，曾经、列举等助词）；lai2（白，表示将去等） |
+| 厦门（辅助） | lâi |
+| 泉州（辅助） | lâi |
+| 漳州（辅助） | lâi |
+
+潮州母语 lai2 用于即将前往等义，与普通来往 lai5 分开；潮阳另 ka3、来去合音 lai3，属特定语境。粤拼 oi 与潮拼、POJ ai 实际不同；调号不可机械换算。
+
+出处：[粤音资料集丛·來](https://jyut.net/query?q=%E4%BE%86)（《广州话正音字典》p.7 #0065）；[潮州母语·來](https://www.mogher.com/%E6%9D%A5)；[维基词典·來（辅助）](https://en.wiktionary.org/wiki/%E4%BE%86)。
+
+</details>
+
+<details>
+<summary><strong>海</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | hoi2 |
+| 澄海 | hai2（未标层次） |
+| 汕头 | hai2（未标层次） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | hai2（未标层次） |
+| 厦门（辅助） | hái |
+| 泉州（辅助） | hái |
+| 漳州（辅助） | hái |
+
+粤拼 oi [ɔi] 与潮拼、POJ ai [ai] 不同；三个闽语栏的声调各按本地记录，不因同一拼写判为同调值。
+
+出处：[粤音资料集丛·海](https://jyut.net/query?q=%E6%B5%B7)（《广州话正音字典》p.108 #1424）；[潮州母语·海](https://www.mogher.com/%E6%B5%B7)；[维基词典·海（辅助）](https://en.wiktionary.org/wiki/%E6%B5%B7)。
+
+</details>
+
+<details>
+<summary><strong>改</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | goi2 |
+| 澄海 | goi2（未标层次） |
+| 汕头 | goi2（未标层次） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | goi2（未标层次） |
+| 厦门（辅助） | kái（文，改变）；kóe（白，改正、戒除） |
+| 泉州（辅助） | kái（文）；kóe（白） |
+| 漳州（辅助） | kái（文）；ké（白） |
+
+日语入口成功，简中、繁中失败。潮拼 g=POJ k=[k]；粤拼 oi 与潮拼 oi 的实际韵腹不应仅按拼写判断；厦泉 POJ kóe=台罗 kué [kue]，漳州 ké [ke]，不同于潮拼 goi2。
+
+出处：[粤音资料集丛·改](https://jyut.net/query?q=%E6%94%B9)（《广州话正音字典》p.429 #5919）；[潮州母语·改](https://www.mogher.com/jpn/%E6%94%B9)；[维基词典·改（辅助）](https://en.wiktionary.org/wiki/%E6%94%B9)。
+
+</details>
+
+<details>
+<summary><strong>代</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | doi6 |
+| 澄海 | do7（白，时代、辈分）；dai3（文，交代）；toi3（训，替代）；toih4（白，轮替） |
+| 汕头 | do7（白，时代、辈分）；dai3（文，交代）；toi3（训，替代）；toih4（白，轮替） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | do7（白，时代、辈分）；dai3（文，交代）；toi3（训，替代）；toih4（白，轮替） |
+| 厦门（辅助） | tē（白）；tāi（文）；tài（文，限词如交代） |
+| 泉州（辅助） | tēr（白）；tāi（文）；tài（文，限词） |
+| 漳州（辅助） | tē（白）；tāi（文）；tài（文，限词） |
+
+潮拼 d=[t]、t=[tʰ]；POJ t=[t]。toi3 为原站训读，不能与 dai3 同列为文读。潮拼 toih4 的 -h 表喉塞尾 [ʔ]，泉州 tēr 的 er 为元音 [ə]，并非 r 韵尾。
+
+出处：[粤音资料集丛·代](https://jyut.net/query?q=%E4%BB%A3)（《广州话正音字典》p.56 #0661）；[潮州母语·代](https://www.mogher.com/%E4%BB%A3)；[维基词典·代（辅助）](https://en.wiktionary.org/wiki/%E4%BB%A3)。
+
+</details>
+
+<details>
+<summary><strong>高</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | gou1 |
+| 澄海 | gao1（文）；go1（姓） |
+| 汕头 | gao1（文）；go1（姓） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | gao1（文）；go1（姓） |
+| 厦门（辅助） | kau（白）；ko（文，含姓） |
+| 泉州（辅助） | kau（白）；ko、ko͘（文，含姓） |
+| 漳州（辅助） | kau（白）；ko（文，含姓） |
+
+潮拼 g=POJ k=[k]，潮拼 ao 与 POJ au 表 [au]；粤拼 ou 与之不同。泉州 POJ ko͘=台罗 koo，[ɔ] 与 ko [o] 有别。原站 gao1 标文，福建 kau 标白；保留各来源标签。另有高写作悬的方言词，属于不同词源，暂不纳入此条同源文白对照。
+
+出处：[粤音资料集丛·高](https://jyut.net/query?q=%E9%AB%98)（《广州话正音字典》p.20 #0209）；[潮州母语·高](https://www.mogher.com/%E9%AB%98)；[维基词典·高（辅助）](https://en.wiktionary.org/wiki/%E9%AB%98)。
+
+</details>
+
 [查看总字表](../references/reading-layers.md)
 
 ## 待重查例字
 
-來、海、改、代、高、毛、刀、到。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
+毛、刀、到。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)

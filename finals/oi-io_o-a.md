@@ -226,10 +226,110 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 
 </details>
 
+<details>
+<summary><strong>送</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | sung3 |
+| 澄海 | sang3（原站标文） |
+| 汕头 | sang3（原站标文） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | sang3（原站标文） |
+| 厦门（辅助） | sòng（文）；sàng（白） |
+| 泉州（辅助） | sòng（文）；sàng（白） |
+| 漳州（辅助） | sòng（文）；sàng（白） |
+
+潮州母语法语入口明确列六地 sang3；简中、繁中、日语入口失败。福建 sòng [sɔŋ] 与 sàng [saŋ] 分属文白；潮汕原站将 sang3 标文，辅助汇编标白，保留来源分歧。该辅助汇编另有 song3 文读说明，但未明确潮汕地域，且邻接雷州栏，不据此补入潮汕地区栏。粤拼 sung3 与上述韵母并非同一音值。
+
+出处：[粤音资料集丛·送](https://jyut.net/query?q=%E9%80%81)（《广州话正音字典》p.150 #2069）；[潮州母语·送](https://www.mogher.com/fre/%E9%80%81)；[维基词典·送（辅助）](https://en.wiktionary.org/wiki/%E9%80%81)。
+
+</details>
+
+<details>
+<summary><strong>從</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | cung4（跟随、依从、自）；sung1（从容）；zung6（古通纵）；zung1（同踪） |
+| 澄海 | cong5（未标层次） |
+| 汕头 | cong5（未标层次） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | cong5（未标层次） |
+| 厦门（辅助） | chiông（文）；chêng、chn̂g（白） |
+| 泉州（辅助） | chiông（文）；chn̂g（白） |
+| 漳州（辅助） | chiông（文）；chêng、chn̂g（白） |
+
+潮拼 c=[tsʰ]，POJ ch=台罗 ts=[ts]，属实际送气差异。POJ chêng=台罗 tsîng；chn̂g=tsn̂g，后者为成音节鼻音。潮州母语仅列 cong5；用户记录的 cung、ciong、zang 保留为待独立查证的地方观察，不以相邻字音补填。广州义项异读按所引正音字典。
+
+出处：[粤音资料集丛·從](https://jyut.net/query?q=%E5%BE%9E)（《广州话正音字典》p.52 #0620）；[潮州母语·從](https://www.mogher.com/%E4%BB%8E)；[维基词典·從（辅助）](https://en.wiktionary.org/wiki/%E5%BE%9E)。
+
+</details>
+
+<details>
+<summary><strong>松</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | cung4 |
+| 澄海 | song5（文）；sêng5（白） |
+| 汕头 | song5（文）；sêng5（白） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | song5（文）；sêng5（白） |
+| 厦门（辅助） | siông（文）；chêng、chhêng（白） |
+| 泉州（辅助） | siông（文）；chêng、chhêng（白） |
+| 漳州（辅助） | siông（文）；chhêng（白） |
+
+此条限松树等树木义。潮州母语简体松合收松与鬆，按义项拆分。福建 chêng=台罗 tsîng、chhêng=tshîng，两者送气不同；辅助汇编称厦泉 chêng 较常见。潮拼 sêng5 与 POJ chêng/chhêng 的声母、韵腹须区分，不因字母相似视为同音。
+
+出处：[粤音资料集丛·松](https://jyut.net/query?q=%E6%9D%BE)（《广州话正音字典》p.370 #5131）；[潮州母语·松](https://www.mogher.com/%E6%9D%BE)；[维基词典·松（辅助）](https://en.wiktionary.org/wiki/%E6%9D%BE)。
+
+</details>
+
+<details>
+<summary><strong>鬆</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | sung1 |
+| 澄海 | song1（文）；sang1（白，松脆、粉面等义） |
+| 汕头 | song1（文）；sang1（白，松脆、粉面等义） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | song1（文）；sang1（白，松脆、粉面等义） |
+| 厦门（辅助） | song（文）；sang（白） |
+| 泉州（辅助） | song（文）；sang（白） |
+| 漳州（辅助） | song（文）；sang（白） |
+
+简体松合收鬆义，独立繁体入口未打开，采用简体字条中松散及松脆义项，不把树木义 song5/sêng5 混入。潮拼 song [soŋ] 与 POJ song [sɔŋ] 记录有韵腹差别；sang 均为 [saŋ] 类。原站 sang1 白读限松脆、芋薯粉面等义，不能泛化至所有鬆字词。
+
+出处：[粤音资料集丛·鬆](https://jyut.net/query?q=%E9%AC%86)（《广州话正音字典》p.370 #5131）；[潮州母语·松（合并字条）](https://www.mogher.com/%E6%9D%BE)；[维基词典·鬆（辅助）](https://en.wiktionary.org/wiki/%E9%AC%86)。
+
+</details>
+
+<details>
+<summary><strong>該</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | goi1 |
+| 澄海 | gai1（未标层次） |
+| 汕头 | gai1（未标层次） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | gai1（未标层次） |
+| 厦门（辅助） | kai |
+| 泉州（辅助） | kai |
+| 漳州（辅助） | 待核（汇编有通行 kai，未直接确认漳州点） |
+
+粤拼 g、潮拼 g 与 POJ k 均为 [k]；粤拼 oi [ɔi] 与潮拼 ai [ai] 为韵母差异。原站六地均记 gai1，未标文白；用户记录的 goi 另待地方资料核验。
+
+出处：[粤音资料集丛·該](https://jyut.net/query?q=%E8%A9%B2)（《广州话正音字典》p.29 #0321）；[潮州母语·該](https://www.mogher.com/%E8%AF%A5)；[维基词典·該（辅助）](https://en.wiktionary.org/wiki/%E8%A9%B2)。
+
+</details>
+
 [查看总字表](../references/reading-layers.md)
 
-## 待重查例字
+## 待复核
 
-送、從、松、鬆、該。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
+本专题原定例字均已逐字查阅；地方原始辞书与个人观察仍需进一步验证。
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)
