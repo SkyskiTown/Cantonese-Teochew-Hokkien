@@ -165,10 +165,210 @@
 
 </details>
 
+<details>
+<summary><strong>身</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | san1；gyun1（古地名身毒，见《常用字广州话读音表》） |
+| 澄海 | sing1（文） |
+| 汕头 | sing1（文） |
+| 潮州（现代府城） | sing1（辅助资料列潮州） |
+| 19世纪府城 | sind1（文） |
+| 厦门（辅助） | sin（文）；sian（白，量词） |
+| 泉州（辅助） | sin（文）；sian（白，量词） |
+| 漳州（辅助） | sin（文） |
+
+普通话 shēn、粤拼 san1 与福建 sin 的鼻尾为 -n；现代澄海、汕头 sing1 为 -ng。历史 sind1 保留原记法，不当作现代潮拼。
+
+出处：[粤音资料集丛·身](https://jyut.net/query?q=%E8%BA%AB)（《广州话正音字典》p.606 #8346，异读另见该字条所列辞书）；[潮州母语·身](https://www.mogher.com/%E8%BA%AB)；[维基词典·身（辅助）](https://en.wiktionary.org/wiki/%E8%BA%AB)。
+
+</details>
+
+<details>
+<summary><strong>新</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | san1 |
+| 澄海 | sing1（文、白） |
+| 汕头 | sing1（文）；sim1（白，新妇） |
+| 潮州（现代府城） | sing1（辅助资料，白读待核） |
+| 19世纪府城 | sind1（文）；sim1（白） |
+| 厦门（辅助） | sin |
+| 泉州（辅助） | sin |
+| 漳州（辅助） | sin |
+
+潮州母语白读栏限新妇义：澄海 sing1 与汕头 sim1 不同；不能以此白读替换所有新字词。普通话 xīn 不区分这两个闽语韵尾。
+
+出处：[粤音资料集丛·新](https://jyut.net/query?q=%E6%96%B0)（《广州话正音字典》p.433 #5965，异读另见该字条所列辞书）；[潮州母语·新](https://www.mogher.com/%E6%96%B0)；[维基词典·新（辅助）](https://en.wiktionary.org/wiki/%E6%96%B0)。
+
+</details>
+
+<details>
+<summary><strong>一</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | jat1 |
+| 澄海 | ig4（文）；zêg8（训）；iou1（俗，号码） |
+| 汕头 | ig4（文）；zêg8（训）；iao1（俗，号码） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | id4（文）；zêg8（训）；iao1（俗） |
+| 厦门（辅助） | it（文）；chi̍t（训，数词） |
+| 泉州（辅助） | it（文）；chi̍t（训，数词） |
+| 漳州（辅助） | it（文）；chi̍t（训，数词） |
+
+原站明确指出 zêg8 本字为蜀，号码读音本字为幺；福建 chi̍t 亦属另一词源，不当作一的同源白读。潮拼 -g 与 POJ -t 为不同塞尾。
+
+出处：[粤音资料集丛·一](https://jyut.net/query?q=%E4%B8%80)（《广州话正音字典》p.2 #0015，异读另见该字条所列辞书）；[潮州母语·一](https://www.mogher.com/%E4%B8%80)；[维基词典·一（辅助）](https://en.wiktionary.org/wiki/%E4%B8%80)。
+
+</details>
+
+<details>
+<summary><strong>七</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | cat1 |
+| 澄海 | cig4（白） |
+| 汕头 | cig4（白） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | cid4（白） |
+| 厦门（辅助） | 待核 |
+| 泉州（辅助） | 待核 |
+| 漳州（辅助） | 待核 |
+
+潮州母语另列揭阳 cêg4。广州 -t 与现代潮拼 -g 不同；历史 cid4 原记法保留。福建辅助字条正文访问失败，暂不填。
+
+出处：[粤音资料集丛·七](https://jyut.net/query?q=%E4%B8%83)（《广州话正音字典》p.2 #0016，异读另见该字条所列辞书）；[潮州母语·七](https://www.mogher.com/%E4%B8%83)；[福建辅助字条（访问未成功）](https://en.wiktionary.org/wiki/七)。
+
+</details>
+
+<details>
+<summary><strong>山</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | saan1 |
+| 澄海 | sang1（文）；suan1（白） |
+| 汕头 | sang1（文）；suan1（白） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | sand1（文）；suan1（白） |
+| 厦门（辅助） | san（文）；soaⁿ（白） |
+| 泉州（辅助） | san（文）；soaⁿ（白） |
+| 漳州（辅助） | san（文）；soaⁿ（白） |
+
+潮拼 suan 的 n 为鼻化标记，对应 POJ soaⁿ、台罗 suann；文读 sang 与 san 则分别为 -ng、-n 鼻尾。
+
+出处：[粤音资料集丛·山](https://jyut.net/query?q=%E5%B1%B1)（《广州话正音字典》p.273 #3730，异读另见该字条所列辞书）；[潮州母语·山](https://www.mogher.com/%E5%B1%B1)；[维基词典·山（辅助）](https://en.wiktionary.org/wiki/%E5%B1%B1)。
+
+</details>
+
+<details>
+<summary><strong>膽</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | daam2 |
+| 澄海 | 待核 |
+| 汕头 | 待核 |
+| 潮州（现代府城） | 待核 |
+| 19世纪府城 | 待核 |
+| 厦门（辅助） | tám（文）；táⁿ（白） |
+| 泉州（辅助） | tám（文）；táⁿ（白） |
+| 漳州（辅助） | tám（文）；táⁿ（白） |
+
+辅助汇编列潮汕通行 dan2，但未定位澄海、汕头或府城，暂不分配。dan2 与 táⁿ 都标鼻化；广州 daam2 与福建 tám 为 -m 鼻尾。潮州母语简繁及三种语言路径均访问失败。
+
+出处：[粤音资料集丛·膽](https://jyut.net/query?q=%E8%86%BD)（《广州话正音字典》p.438 #6025，异读另见该字条所列辞书）；[维基词典·膽（辅助）](https://en.wiktionary.org/wiki/%E8%86%BD)。
+
+</details>
+
+<details>
+<summary><strong>百</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | baak3（数词常用音） |
+| 澄海 | bêh4（白） |
+| 汕头 | bêh4（白） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | bêh4（白） |
+| 厦门（辅助） | pek（文）；pah、peh（白） |
+| 泉州（辅助） | piak（文）；pah、peh（白） |
+| 漳州（辅助） | pek（文）；peeh（白） |
+
+辅助汇编区分 pah/peeh 数词白读、peh/peeh 部分词如百姓。潮拼 -h 为喉塞尾，不等于广州 -k；潮拼 b 与 POJ p 均为不送气清塞音。
+
+出处：[粤音资料集丛·百](https://jyut.net/query?q=%E7%99%BE)（《广州话正音字典》p.522 #7211，异读另见该字条所列辞书）；[潮州母语·百](https://www.mogher.com/%E7%99%BE)；[维基词典·百（辅助）](https://en.wiktionary.org/wiki/%E7%99%BE)。
+
+</details>
+
+<details>
+<summary><strong>柏</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | paak3（树名、姓、柏林） |
+| 澄海 | bêg4（文）；bêh4（白） |
+| 汕头 | bêg4（文）；bêh4（白） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | bêg4（文）；bêh4（白） |
+| 厦门（辅助） | pek（文）；peh（白） |
+| 泉州（辅助） | piak（文）；peh（白） |
+| 漳州（辅助） | pek（文）；peeh（白） |
+
+潮拼 -g 和 -h 分别为软腭塞尾、喉塞尾，不能合并。福建文读厦漳 pek 与泉州 piak 有韵腹差别。
+
+出处：[粤音资料集丛·柏](https://jyut.net/query?q=%E6%9F%8F)（《广州话正音字典》p.373 #5179，异读另见该字条所列辞书）；[潮州母语·柏](https://www.mogher.com/%E6%9F%8F)；[维基词典·柏（辅助）](https://en.wiktionary.org/wiki/%E6%9F%8F)。
+
+</details>
+
+<details>
+<summary><strong>伯</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | baak3（伯父、伯爵）；baa3（通霸等异读） |
+| 澄海 | bêh4（亲属义，原站未标层次）；bêg4（文）、bêh4（白，通霸栏） |
+| 汕头 | bêh4（亲属义，原站未标层次）；bêg4（文）、bêh4（白，通霸栏） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | bêh4（亲属义）；bêg4（文）、bêh4（白，通霸栏） |
+| 厦门（辅助） | pek（文、姓）；peh（白）；pit（伯勞） |
+| 泉州（辅助） | piak（文、姓）；peh（白） |
+| 漳州（辅助） | pek（文、姓）；peeh（白） |
+
+原站将通霸义与亲属义分栏，不把 bêg4 自动分配给伯父；日语版成功打开。
+
+出处：[粤音资料集丛·伯](https://jyut.net/query?q=%E4%BC%AF)（《广州话正音字典》p.61 #0730，异读另见该字条所列辞书）；[潮州母语·伯](https://www.mogher.com/jpn/%E4%BC%AF)；[维基词典·伯（辅助）](https://en.wiktionary.org/wiki/%E4%BC%AF)。
+
+</details>
+
+<details>
+<summary><strong>八</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | baat3 |
+| 澄海 | boih4（白） |
+| 汕头 | boih4（白） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | boih4（白） |
+| 厦门（辅助） | pat（文）；poeh（白） |
+| 泉州（辅助） | pat（文）；poeh（白） |
+| 漳州（辅助） | pat（文）；peh（白） |
+
+潮拼 boih4 与 POJ poeh 虽都以喉塞收尾，但双元音不同；广州 baat3 与福建 pat 为 -t 塞尾。繁中版成功打开。
+
+出处：[粤音资料集丛·八](https://jyut.net/query?q=%E5%85%AB)（《广州话正音字典》p.49 #0589，异读另见该字条所列辞书）；[潮州母语·八](https://www.mogher.com/hk/%E5%85%AB)；[维基词典·八（辅助）](https://en.wiktionary.org/wiki/%E5%85%AB)。
+
+</details>
+
 [查看总字表](../references/reading-layers.md)
 
 ## 待重查例字
 
-身、新、一、七、山、膽、百、柏、伯、八、批、園、黃。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
+批、園、黃。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)

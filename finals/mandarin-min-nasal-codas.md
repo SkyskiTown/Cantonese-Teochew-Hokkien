@@ -65,6 +65,86 @@
 
 </details>
 
+<details>
+<summary><strong>身</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | san1；gyun1（古地名身毒，见《常用字广州话读音表》） |
+| 澄海 | sing1（文） |
+| 汕头 | sing1（文） |
+| 潮州（现代府城） | sing1（辅助资料列潮州） |
+| 19世纪府城 | sind1（文） |
+| 厦门（辅助） | sin（文）；sian（白，量词） |
+| 泉州（辅助） | sin（文）；sian（白，量词） |
+| 漳州（辅助） | sin（文） |
+
+普通话 shēn、粤拼 san1 与福建 sin 的鼻尾为 -n；现代澄海、汕头 sing1 为 -ng。历史 sind1 保留原记法，不当作现代潮拼。
+
+出处：[粤音资料集丛·身](https://jyut.net/query?q=%E8%BA%AB)（《广州话正音字典》p.606 #8346，异读另见该字条所列辞书）；[潮州母语·身](https://www.mogher.com/%E8%BA%AB)；[维基词典·身（辅助）](https://en.wiktionary.org/wiki/%E8%BA%AB)。
+
+</details>
+
+<details>
+<summary><strong>新</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | san1 |
+| 澄海 | sing1（文、白） |
+| 汕头 | sing1（文）；sim1（白，新妇） |
+| 潮州（现代府城） | sing1（辅助资料，白读待核） |
+| 19世纪府城 | sind1（文）；sim1（白） |
+| 厦门（辅助） | sin |
+| 泉州（辅助） | sin |
+| 漳州（辅助） | sin |
+
+潮州母语白读栏限新妇义：澄海 sing1 与汕头 sim1 不同；不能以此白读替换所有新字词。普通话 xīn 不区分这两个闽语韵尾。
+
+出处：[粤音资料集丛·新](https://jyut.net/query?q=%E6%96%B0)（《广州话正音字典》p.433 #5965，异读另见该字条所列辞书）；[潮州母语·新](https://www.mogher.com/%E6%96%B0)；[维基词典·新（辅助）](https://en.wiktionary.org/wiki/%E6%96%B0)。
+
+</details>
+
+<details>
+<summary><strong>山</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | saan1 |
+| 澄海 | sang1（文）；suan1（白） |
+| 汕头 | sang1（文）；suan1（白） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | sand1（文）；suan1（白） |
+| 厦门（辅助） | san（文）；soaⁿ（白） |
+| 泉州（辅助） | san（文）；soaⁿ（白） |
+| 漳州（辅助） | san（文）；soaⁿ（白） |
+
+潮拼 suan 的 n 为鼻化标记，对应 POJ soaⁿ、台罗 suann；文读 sang 与 san 则分别为 -ng、-n 鼻尾。
+
+出处：[粤音资料集丛·山](https://jyut.net/query?q=%E5%B1%B1)（《广州话正音字典》p.273 #3730，异读另见该字条所列辞书）；[潮州母语·山](https://www.mogher.com/%E5%B1%B1)；[维基词典·山（辅助）](https://en.wiktionary.org/wiki/%E5%B1%B1)。
+
+</details>
+
+<details>
+<summary><strong>膽</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | daam2 |
+| 澄海 | 待核 |
+| 汕头 | 待核 |
+| 潮州（现代府城） | 待核 |
+| 19世纪府城 | 待核 |
+| 厦门（辅助） | tám（文）；táⁿ（白） |
+| 泉州（辅助） | tám（文）；táⁿ（白） |
+| 漳州（辅助） | tám（文）；táⁿ（白） |
+
+辅助汇编列潮汕通行 dan2，但未定位澄海、汕头或府城，暂不分配。dan2 与 táⁿ 都标鼻化；广州 daam2 与福建 tám 为 -m 鼻尾。潮州母语简繁及三种语言路径均访问失败。
+
+出处：[粤音资料集丛·膽](https://jyut.net/query?q=%E8%86%BD)（《广州话正音字典》p.438 #6025，异读另见该字条所列辞书）；[维基词典·膽（辅助）](https://en.wiktionary.org/wiki/%E8%86%BD)。
+
+</details>
+
 [查看总字表](../references/reading-layers.md)
 
 ## 待复核
