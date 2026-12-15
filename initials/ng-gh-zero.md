@@ -64,6 +64,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 
 潮拼 gh = POJ g [ɡ]，非粤拼 ng [ŋ]。漳州 gêe [ɡɛ] 与厦泉 gê [ɡe] 有韵腹差别；潮汕来源的文读标签不自动套用福建。
 
+另查[《汕头话同音字表》印刷页63](https://www.mogher.com/docs/%E6%B1%95%E5%A4%B4%E8%AF%9D%E5%90%8C%E9%9F%B3%E5%AD%97%E8%A1%A8.pdf#page=1)，a 韵、ŋ 声母、原表②（阳平55）列牙，转潮拼为 nga5。与现有 ghê5 不同，原表未注明该读音义项，扫描件的作者及采音年代暂未确定，先作独立汕头异音记录，不替换现有读音。
+
 出处：[粤音资料集丛·牙](https://jyut.net/query?q=%E7%89%99)（《广州话正音字典》p.6 #0046）；[潮州母语·牙](https://www.mogher.com/%E7%89%99)；[维基词典·牙（辅助）](https://en.wiktionary.org/wiki/%E7%89%99)。
 
 </details>
@@ -143,6 +145,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 漳州（辅助） | a；o |
 
 两地记音 a/aa/o 不代表声调相同。泉州 o 与 o͘ 韵腹有别；不同义项不并成文白对应。
+
+另查[《汕头话同音字表》印刷页63](https://www.mogher.com/docs/%E6%B1%95%E5%A4%B4%E8%AF%9D%E5%90%8C%E9%9F%B3%E5%AD%97%E8%A1%A8.pdf#page=1)，a 韵、零声母、原表①（阴平33）列阿，支持汕头 a1；该页不支持 o1 的义项，仍以原字条为据。
 
 出处：[粤音资料集丛·阿](https://jyut.net/query?q=%E9%98%BF)（《广州话正音字典》p.81 #1013）；[潮州母语·阿](https://www.mogher.com/%E9%98%BF)；[维基词典·阿（辅助）](https://en.wiktionary.org/wiki/%E9%98%BF)。
 

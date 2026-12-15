@@ -299,6 +299,8 @@
 
 潮州母语简繁、港日及法语简体入口未能读取。辅助汇编列潮汕通行 tian1（白）、têng3（文），但未列具体地区，不代填。潮拼 t 与 POJ th 同为送气；ian 为鼻化韵。
 
+另查[潮州母语·造](https://www.mogher.com/%E9%80%A0)的「听造化」词例，原注 têng3 zao6 huê3，支持 têng3 的记音及任凭义；未明确该词的地区，仍不填具体地区栏。
+
 出处：[粤音资料集丛·聽](https://jyut.net/query?q=%E8%81%BD)（《广州话正音字典》p.240 #3290）；[维基词典·聽（辅助）](https://en.wiktionary.org/wiki/%E8%81%BD)。
 
 </details>

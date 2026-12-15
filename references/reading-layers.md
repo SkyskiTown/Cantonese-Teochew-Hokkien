@@ -316,6 +316,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 
 潮拼 gh = POJ g [ɡ]，非粤拼 ng [ŋ]。漳州 gêe [ɡɛ] 与厦泉 gê [ɡe] 有韵腹差别；潮汕来源的文读标签不自动套用福建。
 
+另查[《汕头话同音字表》印刷页63](https://www.mogher.com/docs/%E6%B1%95%E5%A4%B4%E8%AF%9D%E5%90%8C%E9%9F%B3%E5%AD%97%E8%A1%A8.pdf#page=1)，a 韵、ŋ 声母、原表②（阳平55）列牙，转潮拼为 nga5。与现有 ghê5 不同，原表未注明该读音义项，扫描件的作者及采音年代暂未确定，先作独立汕头异音记录，不替换现有读音。
+
 出处：[粤音资料集丛·牙](https://jyut.net/query?q=%E7%89%99)（《广州话正音字典》p.6 #0046）；[潮州母语·牙](https://www.mogher.com/%E7%89%99)；[维基词典·牙（辅助）](https://en.wiktionary.org/wiki/%E7%89%99)。
 
 ### 俄
@@ -383,6 +385,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 漳州（辅助） | a；o |
 
 两地记音 a/aa/o 不代表声调相同。泉州 o 与 o͘ 韵腹有别；不同义项不并成文白对应。
+
+另查[《汕头话同音字表》印刷页63](https://www.mogher.com/docs/%E6%B1%95%E5%A4%B4%E8%AF%9D%E5%90%8C%E9%9F%B3%E5%AD%97%E8%A1%A8.pdf#page=1)，a 韵、零声母、原表①（阴平33）列阿，支持汕头 a1；该页不支持 o1 的义项，仍以原字条为据。
 
 出处：[粤音资料集丛·阿](https://jyut.net/query?q=%E9%98%BF)（《广州话正音字典》p.81 #1013）；[潮州母语·阿](https://www.mogher.com/%E9%98%BF)；[维基词典·阿（辅助）](https://en.wiktionary.org/wiki/%E9%98%BF)。
 
@@ -1088,6 +1092,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 
 潮州母语 re5 白读用于乱义，潮阳另 ru5，不是取物义；取物常用词 kioh8 查见挈。福建 ná、nâ 见不同词源或用法栏，暂不统一标为文白；辅助字条另有厦门、漳州 the̍h（取物义），泉州相应记录待核。
 
+另查[《汕头话同音字表》印刷页63](https://www.mogher.com/docs/%E6%B1%95%E5%A4%B4%E8%AF%9D%E5%90%8C%E9%9F%B3%E5%AD%97%E8%A1%A8.pdf#page=1)，a 韵、n 声母、原表③（阴上53）列拿，对应潮拼 na2；该表不注明文白或义项，不能据此认定取物义。
+
 出处：[粤音资料集丛·拿](https://jyut.net/query?q=%E6%8B%BF)（《广州话正音字典》p.424 #5862）；[潮州母语·拿](https://www.mogher.com/%E6%8B%BF)；[维基词典·拿（辅助）](https://en.wiktionary.org/wiki/%E6%8B%BF)。
 
 ### 犁
@@ -1768,6 +1774,8 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 | 漳州（辅助） | thiaⁿ（白）；theng、thèng（文） |
 
 潮州母语简繁、港日及法语简体入口未能读取。辅助汇编列潮汕通行 tian1（白）、têng3（文），但未列具体地区，不代填。潮拼 t 与 POJ th 同为送气；ian 为鼻化韵。
+
+另查[潮州母语·造](https://www.mogher.com/%E9%80%A0)的「听造化」词例，原注 têng3 zao6 huê3，支持 têng3 的记音及任凭义；未明确该词的地区，仍不填具体地区栏。
 
 出处：[粤音资料集丛·聽](https://jyut.net/query?q=%E8%81%BD)（《广州话正音字典》p.240 #3290）；[维基词典·聽（辅助）](https://en.wiktionary.org/wiki/%E8%81%BD)。
 

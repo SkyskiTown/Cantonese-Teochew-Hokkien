@@ -62,6 +62,8 @@
 
 潮州母语 re5 白读用于乱义，潮阳另 ru5，不是取物义；取物常用词 kioh8 查见挈。福建 ná、nâ 见不同词源或用法栏，暂不统一标为文白；辅助字条另有厦门、漳州 the̍h（取物义），泉州相应记录待核。
 
+另查[《汕头话同音字表》印刷页63](https://www.mogher.com/docs/%E6%B1%95%E5%A4%B4%E8%AF%9D%E5%90%8C%E9%9F%B3%E5%AD%97%E8%A1%A8.pdf#page=1)，a 韵、n 声母、原表③（阴上53）列拿，对应潮拼 na2；该表不注明文白或义项，不能据此认定取物义。
+
 出处：[粤音资料集丛·拿](https://jyut.net/query?q=%E6%8B%BF)（《广州话正音字典》p.424 #5862）；[潮州母语·拿](https://www.mogher.com/%E6%8B%BF)；[维基词典·拿（辅助）](https://en.wiktionary.org/wiki/%E6%8B%BF)。
 
 </details>
