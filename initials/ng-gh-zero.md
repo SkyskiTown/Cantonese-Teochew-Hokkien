@@ -2,42 +2,13 @@
 
 **潮汕话 → 粤语：** 辅助恢复广州零声母。原观察：牙 ngaa ↔ ghê、鹅 ngo ↔ gho、俄 ngo ↔ ngo、我 ngo ↔ ua。矮推荐 ai2，不添 ng；我白读 ua 不能反推广州也零声母。
 
-## 已重新查证的字条
 
-### 我
+## 逐字查阅记录（集中维护）
 
-| 地区 | 读音 |
-| --- | --- |
-| 广州 | ngo5 |
-| 澄海 | ngo2（文）；ua2（白） |
-| 汕头 | ngo2（文）；ua2（白） |
-| 潮州 | ngo2（文）；ua2（白）（19世纪府城记录；今府城待独立核实） |
-| 厦门 | ngó͘（文）；góa（白） |
-| 泉州 | ngó͘（文）；góa（白） |
-| 漳州 | ngó͘（文）；góa（白） |
-
-POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=[k]。潮汕 ua 零声母与泉漳有浊声母是真实差别；文读均有 ng=[ŋ]，韵腹和鼻化各查来源。
-
-出处：[潮州母语·我](https://www.mogher.com/%E6%88%91)；[维基词典·我（各地读音栏）](https://en.wiktionary.org/wiki/%E6%88%91)。
-
-### 矮
-
-| 地区 | 读音 |
-| --- | --- |
-| 广州 | ai2（推荐；零声母） |
-| 澄海 | oi2（白） |
-| 汕头 | oi2（白） |
-| 潮州 | oi2（白）（19世纪府城记录；今府城待独立核实） |
-| 厦门 | 待核 |
-| 泉州 | 待核 |
-| 漳州 | 待核 |
-
-粤拼 ai=[ɐi]，潮拼 oi 为另一韵母；广州推荐零声母，不添 ng。
-
-出处：[潮州母语·矮](https://www.mogher.com/%E7%9F%AE)；[粤音资料集丛·矮](https://jyut.net/query?q=%E7%9F%AE)（《广州话正音字典》p.517 #7138）。
+[我](../references/reading-layers.md#我)、[矮](../references/reading-layers.md#矮)、[牙](../references/reading-layers.md#牙)、[俄](../references/reading-layers.md#俄)、[愛](../references/reading-layers.md#愛)、[安](../references/reading-layers.md#安)、[阿](../references/reading-layers.md#阿)、[澳](../references/reading-layers.md#澳)。仅表示已查阅，不表示全部地方与文白读验收完成。
 
 ## 待重查例字
 
-牙、鵝、俄、愛、安、阿、奧、澳。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
+鵝、奧。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)

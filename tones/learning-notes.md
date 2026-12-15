@@ -2,22 +2,9 @@
 
 区分调号、本调、调值、连读变调与历史调类。粤拼、潮拼、白话字调号不能机械互换。命的文白异调是比较对象，暂无转换公式。
 
-## 已重新查证的字条
 
-### 命
+## 逐字查阅记录（集中维护）
 
-| 地区 | 读音 |
-| --- | --- |
-| 广州 | ming6 |
-| 澄海 | mêng6（文）；mian7（白） |
-| 汕头 | mêng6（文）；mian7（白） |
-| 潮州 | mêng6（文）；mian7（白）（19世纪府城记录；今府城待独立核实） |
-| 厦门 | bēng（文）；miā（白） |
-| 泉州 | bēng（文）；miā（白） |
-| 漳州 | bēng（文）；miā（白） |
-
-潮拼 mian 与 POJ miā 均为鼻化韵；POJ bēng=台罗 bīng，文读 b 与潮拼 m 是真实声母差别。文白调类分开。
-
-出处：[潮州母语·命](https://www.mogher.com/%E5%91%BD)；[维基词典·命（各地读音栏）](https://en.wiktionary.org/wiki/%E5%91%BD)。
+[命](../references/reading-layers.md#命)。仅表示已查阅，不表示全部地方与文白读验收完成。
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)

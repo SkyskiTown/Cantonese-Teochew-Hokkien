@@ -2,86 +2,9 @@
 
 **潮拼 r = 漳州白话字 j = [dz] 类声母；粤拼 j=[j]；厦泉 l=[l]。** 另比较训读：人 nang ↔ lâng；肉 bhah = bah（音段）。
 
-## 已重新查证的字条
 
-### 人
+## 逐字查阅记录（集中维护）
 
-| 地区 | 读音 |
-| --- | --- |
-| 广州 | jan4（[jɐn]） |
-| 澄海 | ring5（文）；nang5、nang7（训） |
-| 汕头 | ring5（文）；nang5、nang7（训） |
-| 潮州 | rind5（文）；nang5、nang7（训）（19世纪府城记录；今府城待独立核实） |
-| 厦门 | lîn（同源）；lâng、lāng（训） |
-| 泉州 | lîn（同源）；lâng、lǎng（训） |
-| 漳州 | jîn（同源）；lâng、lāng（训） |
-
-**ring 的 r = jîn 的 j = [dz] 类声母。** 广州 jan 的 j = [j]，厦泉 l = [l]。潮汕 -ng 与泉漳 -n 是实际韵尾差异。训读来自「儂」：潮汕 nang ↔ 泉厦漳 lâng；nang7 与 lāng/lǎng 用于人家等义项。
-
-出处：[潮州母语·人](https://www.mogher.com/%E4%BA%BA)；[维基词典·人（各地读音栏）](https://en.wiktionary.org/wiki/%E4%BA%BA)。
-
-### 日
-
-| 地区 | 读音 |
-| --- | --- |
-| 广州 | jat6 |
-| 澄海 | rig8（文） |
-| 汕头 | rig8（文） |
-| 潮州 | rig8（现代潮州，维基词典明确列点）；rid8（19世纪府城） |
-| 厦门 | li̍t |
-| 泉州 | li̍t |
-| 漳州 | ji̍t |
-
-潮拼 r = 漳州 POJ j = [dz]；粤拼 j=[j]。潮拼 -g=[k̚]，POJ -t=[t̚]，是实际差异。揭阳另有 rêg8。
-
-出处：[潮州母语·日](https://www.mogher.com/%E6%97%A5)；[维基词典·日（各地读音栏）](https://en.wiktionary.org/wiki/%E6%97%A5)。
-
-### 熱
-
-| 地区 | 读音 |
-| --- | --- |
-| 广州 | jit6 |
-| 澄海 | riag8（文）；ruah8（白） |
-| 汕头 | riag8（文）；ruah8（白） |
-| 潮州 | riêg8（字典通行音）；riêd8（文，19世纪府城）；ruah8（白，19世纪府城）；今府城待独立核实 |
-| 厦门 | lia̍t（文）；loa̍h（白） |
-| 泉州 | lia̍t（文）；loa̍h（白） |
-| 漳州 | jia̍t（文）；joa̍h（白） |
-
-潮拼 r = 漳州白话字 j = [dz] 类。漳州文读 dziat（字条音标 [dziɛt̚]）；白读 dzuaʔ。POJ oa 与台罗 ua 在此同为 [ua]；尾 h=[ʔ]。潮拼 -g 与 POJ -t 分别是 [k̚]、[t̚]。汕头字条另有 [z] 记音，不把不同调查音强行统一。
-
-出处：[潮州母语·热](https://www.mogher.com/%E7%83%AD)；[维基词典·熱（各地读音栏）](https://en.wiktionary.org/wiki/%E7%86%B1)。
-
-### 肉
-
-| 地区 | 读音 |
-| --- | --- |
-| 广州 | juk6（推荐） |
-| 澄海 | nêg8（文）；bhah4（训） |
-| 汕头 | nêg8（文）；bhah4（训） |
-| 潮州 | nêg8（文）；bhah4（训）（19世纪府城记录；今府城待独立核实） |
-| 厦门 | lio̍k（文）；he̍k（白）；bah（训） |
-| 泉州 | lio̍k（文）；hia̍k（白）；bah（训，使用地域须区分） |
-| 漳州 | jio̍k（文）；bah（训） |
-
-**潮拼 bhah 与 POJ bah、台罗 bah 的基本音段均为 [baʔ]，调值另论。** 潮拼 bh=POJ b=[b]；潮拼 b=[p]；h=[ʔ]。粤拼 j=[j]，漳州 j=[dz]；潮拼尾 g=POJ k=[k̚]。潮州母语将 bhah 标为训读，旧时可指一般肉类，现保留于若干词汇。泉州城区、沿海及内陆的口语肉义词不同，不以 bah 代表整个泉州。
-
-出处：[潮州母语·肉](https://www.mogher.com/%E8%82%89)；[粤音资料集丛·肉](https://jyut.net/query?q=%E8%82%89)（《广州话正音字典》p.49 #0585）；[维基词典·肉（各地读音栏）](https://en.wiktionary.org/wiki/%E8%82%89)；[曾志超：闽南方言“肉”义词的分布与演变](https://www.researchgate.net/publication/363275912_minnanfangyanrouyicidefenbuyuyanbianSouthern_Min_words_for_flesh_Distribution_and_evolution)。
-
-### 而
-
-| 地区 | 读音 |
-| --- | --- |
-| 广州 | ji4 |
-| 澄海 | 待核 |
-| 汕头 | 待核（另有 [zɯ] 的字条记录） |
-| 潮州 | re5（潮汕通行字条，具体府城未核） |
-| 厦门 | lî |
-| 泉州 | lî |
-| 漳州 | jî |
-
-潮拼 r=漳州 POJ j=[dz] 类；粤拼 j=[j]。字条通行潮汕音不能代填澄海或现代府城。
-
-出处：[维基词典·而（各地读音栏）](https://en.wiktionary.org/wiki/%E8%80%8C)。
+[人](../references/reading-layers.md#人)、[日](../references/reading-layers.md#日)、[熱](../references/reading-layers.md#熱)、[肉](../references/reading-layers.md#肉)、[而](../references/reading-layers.md#而)。仅表示已查阅，不表示全部地方与文白读验收完成。
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)
