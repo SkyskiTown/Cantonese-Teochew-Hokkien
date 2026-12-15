@@ -28,6 +28,8 @@
 
 #### 鼻音及入声韵尾
 
+- [粤语 ing、eng 与潮汕话 ian 的对应](finals/cantonese-teochew-ing-eng-ian.md)（2026-11-19，部分例字已核实）
+
 - [用粤语辅助补全澄海话的闭口韵：-m/-ng、-p/-k 与成音节鼻音](finals/closed-nasal-stop-codas.md)（2026-11-19、12-05，音系层面有资料支持）
 - [普通话与闽南语前后鼻音的对应](finals/mandarin-min-nasal-codas.md)（2026-12-10，研究方向）
 
