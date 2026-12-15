@@ -166,6 +166,26 @@
 
 </details>
 
+<details>
+<summary><strong>張</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | zoeng1；zoeng3（古音或通脹，另见《常用字广州话读音表》p.75 #1235、《广州话标准音字汇》p.51） |
+| 澄海 | ziang1（文）；diên1（白、姓）；diên3（白，眼嘴开合） |
+| 汕头 | ziang1（文）；dion1（白、姓）；dion3（白，眼嘴开合） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | ziang1（文）；diên1（白、姓）；diên3（白） |
+| 厦门（辅助） | tiong（文）；tiuⁿ（白） |
+| 泉州（辅助） | tiong（文）；tiuⁿ（白） |
+| 漳州（辅助） | tiang（文）；tioⁿ（白） |
+
+澄海 diên 与汕头 dion 的鼻化韵有明确地域栏支持；ziang 为 -ng 鼻尾，声母也不同。厦泉 tiuⁿ 与漳州 tioⁿ 有韵腹差别。姓氏和量词用 diên1/dion1，开眼开嘴义另列第三声。
+
+出处：[粤音资料集丛·張](https://jyut.net/query?q=%E5%BC%B5)（《广州话正音字典》p.300 #4138）；[潮州母语·張](https://www.mogher.com/%E5%BC%A0)；[维基词典·張（辅助）](https://en.wiktionary.org/wiki/%E5%BC%B5)。
+
+</details>
+
 [查看总字表](../references/reading-layers.md)
 
 ## 待复核

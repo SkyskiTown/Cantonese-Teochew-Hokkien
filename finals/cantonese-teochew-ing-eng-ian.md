@@ -223,10 +223,150 @@
 
 </details>
 
+<details>
+<summary><strong>平</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | ping4（平坦、平等）；peng4（价廉） |
+| 澄海 | pêng5（文）；bên5（白，平整、相同等）；pên5（白，使平）；bing5（白，到同一高度） |
+| 汕头 | pêng5（文）；bên5、pên5、bing5（白，义项同澄海） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | pêng5（文）；bên5、pên5、bind5（白） |
+| 厦门（辅助） | pêng（文）；pîⁿ、piâⁿ（白） |
+| 泉州（辅助） | pêng（文）；pîⁿ、piâⁿ（白） |
+| 漳州（辅助） | pêng（文）；pêⁿ、piâⁿ（白） |
+
+潮拼 p 为送气、b 为不送气；POJ p 不送气。bên/pên 的 n 表鼻化，bing 有鼻尾；历史 bind 原记法保留。广州 peng4 的价廉义不等于潮汕白读的所有义项。
+
+出处：[粤音资料集丛·平](https://jyut.net/query?q=%E5%B9%B3)（《广州话正音字典》p.6 #0047）；[潮州母语·平](https://www.mogher.com/%E5%B9%B3)；[维基词典·平（辅助）](https://en.wiktionary.org/wiki/%E5%B9%B3)。
+
+</details>
+
+<details>
+<summary><strong>釘</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | deng1（口语、建议音）；ding1（读书音）；ding3（钉物，另见《粤语同音字典》增订本 p.67 #02314）；deng3（钉物，《部身字典》p.20 #1200） |
+| 澄海 | dêng1（文，名词等）；dêng3（文，钉物、缝纫） |
+| 汕头 | dêng1（文）；dêng3（文） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | dêng1（文）；dêng3（文） |
+| 厦门（辅助） | teng、tèng（文）；tan、tàn（白） |
+| 泉州（辅助） | teng、tèng（文）；tan、tàn（白） |
+| 漳州（辅助） | teng、tèng（文）；tàn（白） |
+
+潮州母语简体入口失败、繁中成功；POJ tan/tàn 为 -n 鼻尾，不是鼻化韵。辅助汇编注明 tàn 主要见泉州；漳州 tan 未直接列点，不补填。
+
+出处：[粤音资料集丛·釘](https://jyut.net/query?q=%E9%87%98)（《广州话正音字典》p.498 #6874）；[潮州母语·釘](https://www.mogher.com/hk/%E9%87%98)；[维基词典·釘（辅助）](https://en.wiktionary.org/wiki/%E9%87%98)。
+
+</details>
+
+<details>
+<summary><strong>頂</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | ding2（读书音及其他义）；deng2（顶部口语音） |
+| 澄海 | dêng2（文） |
+| 汕头 | dêng2（文） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | dêng2（文） |
+| 厦门（辅助） | téng |
+| 泉州（辅助） | téng |
+| 漳州（辅助） | téng |
+
+潮拼 d 与 POJ t 为不送气清塞音；POJ téng=台罗 tíng，辅助音标韵腹与潮拼 dêng 不完全相同。
+
+出处：[粤音资料集丛·頂](https://jyut.net/query?q=%E9%A0%82)（《广州话正音字典》p.546 #7518）；[潮州母语·頂](https://www.mogher.com/%E9%A1%B6)；[维基词典·頂（辅助）](https://en.wiktionary.org/wiki/%E9%A0%82)。
+
+</details>
+
+<details>
+<summary><strong>聽</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | teng1（口语）；ting1（读书音）；ting3（听政、任凭等） |
+| 澄海 | 待核 |
+| 汕头 | 待核 |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | 待核 |
+| 厦门（辅助） | thiaⁿ（白）；theng、thèng（文） |
+| 泉州（辅助） | thiaⁿ（白）；theng、thèng（文） |
+| 漳州（辅助） | thiaⁿ（白）；theng、thèng（文） |
+
+潮州母语简繁、港日及法语简体入口未能读取。辅助汇编列潮汕通行 tian1（白）、têng3（文），但未列具体地区，不代填。潮拼 t 与 POJ th 同为送气；ian 为鼻化韵。
+
+出处：[粤音资料集丛·聽](https://jyut.net/query?q=%E8%81%BD)（《广州话正音字典》p.240 #3290）；[维基词典·聽（辅助）](https://en.wiktionary.org/wiki/%E8%81%BD)。
+
+</details>
+
+<details>
+<summary><strong>精</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | zing1（精密等）；zeng1（机灵、取巧义） |
+| 澄海 | zêng1（文）；zian1（白，瘦肉等） |
+| 汕头 | zêng1（文）；zian1（白） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | zêng1（文）；zian1（白） |
+| 厦门（辅助） | cheng（文）；chiⁿ、chiaⁿ（白） |
+| 泉州（辅助） | cheng（文）；chiⁿ、chiaⁿ（白） |
+| 漳州（辅助） | cheng（文）；chiⁿ、chiaⁿ（白） |
+
+辅助汇编区分白读词义：厦泉 chiⁿ 可用于精怪、机灵，漳州 chiaⁿ 可用于相应义项，另有瘦肉义。各点音值栏均列 chiⁿ 与 chiaⁿ，不把义项泛化。
+
+出处：[粤音资料集丛·精](https://jyut.net/query?q=%E7%B2%BE)（《广州话正音字典》p.540 #7442）；[潮州母语·精](https://www.mogher.com/%E7%B2%BE)；[维基词典·精（辅助）](https://en.wiktionary.org/wiki/%E7%B2%BE)。
+
+</details>
+
+<details>
+<summary><strong>張</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | zoeng1；zoeng3（古音或通脹，另见《常用字广州话读音表》p.75 #1235、《广州话标准音字汇》p.51） |
+| 澄海 | ziang1（文）；diên1（白、姓）；diên3（白，眼嘴开合） |
+| 汕头 | ziang1（文）；dion1（白、姓）；dion3（白，眼嘴开合） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | ziang1（文）；diên1（白、姓）；diên3（白） |
+| 厦门（辅助） | tiong（文）；tiuⁿ（白） |
+| 泉州（辅助） | tiong（文）；tiuⁿ（白） |
+| 漳州（辅助） | tiang（文）；tioⁿ（白） |
+
+澄海 diên 与汕头 dion 的鼻化韵有明确地域栏支持；ziang 为 -ng 鼻尾，声母也不同。厦泉 tiuⁿ 与漳州 tioⁿ 有韵腹差别。姓氏和量词用 diên1/dion1，开眼开嘴义另列第三声。
+
+出处：[粤音资料集丛·張](https://jyut.net/query?q=%E5%BC%B5)（《广州话正音字典》p.300 #4138）；[潮州母语·張](https://www.mogher.com/%E5%BC%A0)；[维基词典·張（辅助）](https://en.wiktionary.org/wiki/%E5%BC%B5)。
+
+</details>
+
+<details>
+<summary><strong>頸</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | geng2（建议音）；ging2（原读，另见《粤语同音字典》增订本 p.106 #03643） |
+| 澄海 | gên3（未标层次） |
+| 汕头 | gên3（未标层次） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | gên3（未标层次） |
+| 厦门（辅助） | kéng；kèng |
+| 泉州（辅助） | kéng；kèng |
+| 漳州（辅助） | kèng |
+
+简体及繁中、日语入口失败，直接繁体字形入口成功。潮拼 gên 的 n 表鼻化；POJ kéng/kèng 为 -ng 鼻尾。福建辅助汇编未明确文白，暂不分类。
+
+出处：[粤音资料集丛·頸](https://jyut.net/query?q=%E9%A0%B8)（《广州话正音字典》p.548 #7535）；[潮州母语·頸](https://www.mogher.com/%E9%A0%B8)；[维基词典·頸（辅助）](https://en.wiktionary.org/wiki/%E9%A0%B8)。
+
+</details>
+
 [查看总字表](../references/reading-layers.md)
 
-## 待重查例字
+## 待复核
 
-平、釘、頂、聽、精、張、頸。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
+本专题原定例字均已逐字查阅；聽的潮汕具体地区音及地方原始辞书仍待验收。
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)
