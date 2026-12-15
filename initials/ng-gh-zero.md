@@ -30,23 +30,11 @@
 
 ## 七地逐字音标对照（2026-12-15）
 
-本节为本篇全部研究例字及候选字的实际多地方音摘录，统一采用字表的原始音标而非不同罗马字拼写。代码中的数字与后缀是各原表编号及附记，不是统一调值或粤拼／潮拼调号；括号为原表义项／文白标签。此表收录所有匹配读音，不主张每个异读在同一语境中等价。原表未收／未匹配不是无读音，不推填。前文旧拼写、个人观察、文献或正音字典记录与本表并列，来源冲突须区分，不能当成新确认的历史规律。统一规则见 [跨方言记音校正](../references/phonetic-notation.md)。
+本节覆盖本篇的研究例字及候选字。音标、编号、义项附记来自各地独立字表；编号与后缀保留原记法，不是统一的粤拼、潮拼、白话字调号或实测调值。旧拼音表及原始观察保留为独立来源；如有不同，不将其误合并为一个读音。未匹配的字音不据邻近地区推填。统一规则与来源见[跨方言记音校正](../references/phonetic-notation.md)及[七地总表](../references/character-readings.md)。
 
 | 字 | 广州（音档） | 澄海 | 汕头 | 潮州（音典） | 厦门 | 泉州 | 漳州 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 牙 | `ŋa2` | `ŋa2`（文,牙痕）<br>`ɡe2`（白） | `ᵑɡe5` | `ᵑɡɛ5` | `ɡa2`（脱~）<br>`ɡe2`（象~） | `ɡa2=`（~關）<br>`ɡe2-`（象~） | `ɡɛ2`<br>`ɡa2`（敗~:螺絲的螺紋勩損） |
 | 我 | `ŋɔ4` | `ua3`<br>`ŋo3`（文） | `ua2`<br>`ŋo2`（文） | `ua2`<br>`ŋo2`（文） | `ɡua3`<br>`ŋɔ̃3` | `ɡua3-`<br>`ŋɔ̃3`（忘~） | `ɡua3-`<br>`ŋɔ̃3=` |
 
-### 比较注意事项
-
-牙在澄海原表另列 ŋa（牙痕，文）、ɡe（白），与潮州母语 ghê（标文）标签不同；原样并列，不把来源间不同标签改为用户观点。我字的泉漳白话字 g 与潮拼 gh 音类对应。
-
-### 本次直接读取的字表
-
-- 广州（音档）：[字音表](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E5%BB%A3%E5%B7%9E.tsv)；blob SHA `39e7436cdce05c97b9730d26cbb1b72b9ccb06c7`。《广州话音档》；整理者 syami
-- 澄海：[字音表](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E6%BE%84%E6%B5%B7.tsv)；blob SHA `815198510841e6333132886d462a7a0a3719e1e8`。《广东省澄海方言同音字汇》；整理者 syami
-- 汕头：[字音表](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E6%B1%95%E9%A0%AD.tsv)；blob SHA `2ec68ca91b41d06e214e0d90945862c54281221b`。母语者制表；参考潮州音字典网站；录入 Kiattan
-- 潮州（音典）：[字音表](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E6%BD%AE%E5%B7%9E.tsv)；blob SHA `2aa503364102f317147cc9099cf86b304d746201`。参考潮州音字典网站；录入 Kiattan；音典地点仅标广东/潮州，不据此冒称每条均为特定府城街道实测
-- 厦门：[字音表](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E5%8E%A6%E9%96%80.tsv)；blob SHA `0844fe32140cb7e62566b9a966616f0c039c8f8e`。《厦门方言同音字汇》；参考《厦门话音档》；录入 前锋、syami
-- 泉州：[字音表](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E6%B3%89%E5%B7%9E.tsv)；blob SHA `312ef1267aa2e3f8e6cedfd41967f41aaf1f694b`。《泉州方言与文化》；参考《泉州市方言志》；录入 syami
-- 漳州：[字音表](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E6%BC%B3%E5%B7%9E.tsv)；blob SHA `171b997a314f26ef483e3e06c4849595d3cab447`。《漳州市志·方言》；参考《闽南话漳腔辞典》；录入 syami
+牙在澄海同音字汇分列 ŋa（文，牙痕）及 ɡe（白），与潮州母语对 ghê 的文白标注有差异；并列保留，不覆盖用户的原始用字。我在泉漳的 ɡ 与潮拼 gh 同音类，不能把拼写 g 当成清音 [k]。
