@@ -163,10 +163,30 @@
 
 </details>
 
+<details>
+<summary><strong>鞋</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | haai4 |
+| 澄海 | oi5（未标层次） |
+| 汕头 | oi5（未标层次） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | oi5（未标层次） |
+| 厦门（辅助） | hâi（文）；ôe（白） |
+| 泉州（辅助） | hâi（文）；ôe（白） |
+| 漳州（辅助） | hâi（文）；ê（白） |
+
+粤拼 haai4 有 [h]，潮拼 oi5 无声母；厦泉 POJ ôe=台罗 uê [ue]，漳州 ê [e]。辅助汇编另列雷州 hai5，不当作潮汕文读。街与鞋均可支持广州 aai 对潮拼 oi 的对应观察，但不能推广至全部佳韵字。
+
+出处：[粤音资料集丛·鞋](https://jyut.net/query?q=%E9%9E%8B)（《广州话正音字典》p.628 #8618）；[潮州母语·鞋](https://www.mogher.com/%E9%9E%8B)；[维基词典·鞋（辅助）](https://en.wiktionary.org/wiki/%E9%9E%8B)。
+
+</details>
+
 [查看总字表](../references/reading-layers.md)
 
-## 待重查例字
+## 待复核
 
-鞋。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
+本专题原定例字均已逐字查阅；地方原始辞书与个人观察仍需进一步验证。
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)

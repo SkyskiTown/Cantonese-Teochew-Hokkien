@@ -185,10 +185,70 @@
 
 </details>
 
+<details>
+<summary><strong>毛</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | mou4 |
+| 澄海 | mo5；mao5（原站未标文白） |
+| 汕头 | mo5；mao5（原站未标文白） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | mo5；mao5（原站未标文白） |
+| 厦门（辅助） | mn̂g（白）；mô͘（文）；mâu（白，毛病等） |
+| 泉州（辅助） | mn̂g（白）；mô͘（文）；mâu（白，毛病等） |
+| 漳州（辅助） | mô͘（文、白）；mâu（白，毛病等） |
+
+潮州母语六地均列 mo5、mao5，不区分文白；辅助汇编标 mo5 白、mao5 文，暂不替各地区添加标签。POJ mô͘=台罗 môo，辅助音标 [mɔ̃]；mâu 为鼻化双元音；mn̂g 为成音节鼻音类。漳浦另有 mn̂g，不据此补写漳州城区。粤拼 ou 与潮拼 o、ao 为不同韵母。
+
+出处：[粤音资料集丛·毛](https://jyut.net/query?q=%E6%AF%9B)（《广州话正音字典》p.426 #5877）；[潮州母语·毛](https://www.mogher.com/%E6%AF%9B)；[维基词典·毛（辅助）](https://en.wiktionary.org/wiki/%E6%AF%9B)。
+
+</details>
+
+<details>
+<summary><strong>刀</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | dou1 |
+| 澄海 | do1（文） |
+| 汕头 | do1（文） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | do1（文） |
+| 厦门（辅助） | to |
+| 泉州（辅助） | to |
+| 漳州（辅助） | to |
+
+粤拼 d、潮拼 d 与 POJ t 均为不送气 [t]；粤拼 ou 与潮拼 o、POJ o 不同。潮州母语标文，福建汇编未标层次。辅助汇编所列 dao1 属雷州栏，不纳入潮汕地域。简中入口失败，繁中及日语入口成功。
+
+出处：[粤音资料集丛·刀](https://jyut.net/query?q=%E5%88%80)（《广州话正音字典》p.90 #1163）；[潮州母语·刀](https://www.mogher.com/hk/%E5%88%80)；[维基词典·刀（辅助）](https://en.wiktionary.org/wiki/%E5%88%80)。
+
+</details>
+
+<details>
+<summary><strong>到</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | dou3 |
+| 澄海 | gao3（未标层次） |
+| 汕头 | gao3（未标层次） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | gao3（未标层次） |
+| 厦门（辅助） | tò、tò͘（文，后者少用）；tàu（白，限词） |
+| 泉州（辅助） | tò͘（文）；tàu（白，限词） |
+| 漳州（辅助） | tò（未单列层次） |
+
+潮州母语明确六地 gao3，辅助汇编另列通行 dao3，但未给对应地区；保留来源分歧，不用 dao3 替换具体地域记录。gao3 的 [k] 与粤拼 d、POJ t 的 [t] 不同；是否同源须另作词源考证。POJ tò͘=台罗 tòo，tàu 白读限特定词（如到底）。
+
+出处：[粤音资料集丛·到](https://jyut.net/query?q=%E5%88%B0)（《广州话正音字典》p.45 #0534）；[潮州母语·到](https://www.mogher.com/%E5%88%B0)；[维基词典·到（辅助）](https://en.wiktionary.org/wiki/%E5%88%B0)。
+
+</details>
+
 [查看总字表](../references/reading-layers.md)
 
-## 待重查例字
+## 待复核
 
-毛、刀、到。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
+本专题原定例字均已逐字查阅；地方原始辞书与个人观察仍需进一步验证。
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)

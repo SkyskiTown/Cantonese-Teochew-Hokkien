@@ -46,10 +46,90 @@
 
 </details>
 
+<details>
+<summary><strong>歷</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | lik6 |
+| 澄海 | lêh8（經歷、歷史等；原站未标层次） |
+| 汕头 | lêh8（經歷、歷史等；原站未标层次） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | lêh8（經歷、歷史等；原站未标层次） |
+| 厦门（辅助） | le̍k |
+| 泉州（辅助） | lia̍k |
+| 漳州（辅助） | le̍k |
+
+日语入口的简体历合收歷与曆，按义项区分。广州粤拼 -k 与福建 POJ -k 为软腭塞尾 [k̚]，潮拼 -h 为喉塞尾 [ʔ]；POJ le̍k=台罗 li̍k，辅助音标 [liɪk̚]，泉州 lia̍k 为 [liak̚]。不把曆日 lah8 写入歷史义。
+
+出处：[粤音资料集丛·歷](https://jyut.net/query?q=%E6%AD%B7)（《广州话正音字典》p.38 #0458）；[潮州母语·历（合并字条）](https://www.mogher.com/jpn/%E5%8E%86)；[维基词典·歷（辅助）](https://en.wiktionary.org/wiki/%E6%AD%B7)。
+
+</details>
+
+<details>
+<summary><strong>曆</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | lik6 |
+| 澄海 | lêh8（曆法、曆书）；lah8（曆日，尤指农历日历；未标层次） |
+| 汕头 | lêh8（曆法、曆书）；lah8（曆日，尤指农历日历；未标层次） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | lêh8（曆法、曆书）；lah8（曆日，尤指农历日历；未标层次） |
+| 厦门（辅助） | le̍k（文）；la̍h（白） |
+| 泉州（辅助） | lia̍k（文）；la̍h（白） |
+| 漳州（辅助） | le̍k（文）；la̍h（白） |
+
+原站合并字条分别列曆法义 lêh8 与曆日义 lah8，未标文白；福建汇编把 la̍h 标白、le̍k/lia̍k 标文。潮拼 lah8 与 POJ la̍h 基本音段均为 [laʔ]，调值另行比较。
+
+出处：[粤音资料集丛·曆](https://jyut.net/query?q=%E6%9B%86)（《广州话正音字典》p.38 #0458）；[潮州母语·历（合并字条）](https://www.mogher.com/jpn/%E5%8E%86)；[维基词典·曆（辅助）](https://en.wiktionary.org/wiki/%E6%9B%86)。
+
+</details>
+
+<details>
+<summary><strong>瀝</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | lik6（滴瀝、瀝血等）；lek6（南海大瀝地名）；lik1（另见《新時代中文字典》p.22 等） |
+| 澄海 | lêh8（未标层次） |
+| 汕头 | lêh8（未标层次） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | lêh8（未标层次） |
+| 厦门（辅助） | le̍k |
+| 泉州（辅助） | 待核 |
+| 漳州（辅助） | le̍k |
+
+繁体繁中入口成功，简体及日语简体入口失败。广州正音字典将 lik6 与地名 lek6 分列；其他辞书有 lik1，不混写为该书正音。潮拼 lêh8 的 -h 与 POJ le̍k 的 -k 不同；泉州辅助字条未直接列点，不从歷、曆类推。
+
+出处：[粤音资料集丛·瀝](https://jyut.net/query?q=%E7%80%9D)（《广州话正音字典》p.97 #1260）；[潮州母语·瀝](https://www.mogher.com/hk/%E7%80%9D)；[维基词典·瀝（辅助）](https://en.wiktionary.org/wiki/%E7%80%9D)。
+
+</details>
+
+<details>
+<summary><strong>礫</strong></summary>
+
+| 地区 | 读音 |
+| --- | --- |
+| 广州 | lik1（砂礫、瓦礫）；lok6（卓礫）；lik6（《廣話國語一貫未定稿》p.43） |
+| 澄海 | lêh8（碎石及地方碎瓦义；未标层次） |
+| 汕头 | lêh8（碎石及地方碎瓦义；未标层次） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | lêh8（碎石及地方碎瓦义；未标层次） |
+| 厦门（辅助） | le̍k |
+| 泉州（辅助） | 待核 |
+| 漳州（辅助） | le̍k |
+
+潮州母语繁中页两项释义均列 lêh8，按同音不同义处理，不添文白标签。广州正音字典砂礫用 lik1 而非 lik6；历史辞书另列 lik6，卓礫 lok6 另义。泉州未直接取得对应地域记录，留待核。
+
+出处：[粤音资料集丛·礫](https://jyut.net/query?q=%E7%A4%AB)（《广州话正音字典》p.477 #6570）；[潮州母语·礫](https://www.mogher.com/hk/%E7%A4%AB)；[维基词典·礫（辅助）](https://en.wiktionary.org/wiki/%E7%A4%AB)。
+
+</details>
+
 [查看总字表](../references/reading-layers.md)
 
-## 待重查例字
+## 待复核
 
-歷、曆、瀝、礫。七地读音及文白训读须重新核对；旧批量数据已撤下，不以待查字作为已证实例证。
+本专题原定例字均已逐字查阅；地方原始辞书与个人观察仍需进一步验证。
 
 [字音来源及校对要求](../references/character-readings.md) · [记音规则](../references/phonetic-notation.md)
