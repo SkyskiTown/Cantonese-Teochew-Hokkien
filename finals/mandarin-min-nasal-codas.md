@@ -1,12 +1,19 @@
-# 普通话与闽南语前后鼻音的对应
+# 普通话与闽语鼻音韵尾的对应
 
-- 原始讨论：2026-12-10（当地日期）
-- 状态：一般历史背景有资料支持；具体互转表待整理。
+原始讨论：2026-12-10；复核：2026-12-15。
 
-用户曾提出普通话前后鼻音和闽南语前后鼻音是否对应的问题。作为研究方向收录，不将问题冒充用户已经确认的定律。
+## 问题
 
-普通话有 -n、-ng 两类鼻音韵尾，历史上的 -m 多已并入 -n；泉漳闽南话有 -m、-n、-ng，并有鼻化元音。澄海话的鼻韵尾合流又是不同的演变过程。
+普通话的前鼻音 -n、后鼻音 -ng 是否与潮汕话、泉漳闽南话一一对应？答案是否定的：各地存在独立的韵尾合流和元音鼻化。普通话的 -m 历史上多并入 -n，澄海话的 -m 则在若干韵类中并入 -ng。
 
-因此可以寻找同源字的对应，但普通话 -n 不能无条件反推为闽南 -n，-ng 也不必然对应 -ng。潮拼末尾 n 常表示鼻化，并非普通话的前鼻音韵尾。
+## 例字
 
-参考：[鼻尾韵](https://kahaani.github.io/gatian/chapter2/section12.html)、[潮汕方言拼音方案简表](https://pujdict.sourceforge.io/doc/pinyin.html)、[闭口韵补全](closed-nasal-stop-codas.md)。
+| 字 | 普通话 | 汕头 | 澄海 | 查询 |
+| --- | --- | --- | --- | --- |
+| 心 | xīn | sim1 | sing1 | [心](https://www.mogher.com/%E5%BF%83) |
+| 音 | yīn | im1 | ing1 | [音](https://www.mogher.com/%E9%9F%B3) |
+| 三 | sān | san1（白） | san1（白） | [三](https://www.mogher.com/%E4%B8%89) |
+
+“三”的潮拼 n 是鼻化标记，不是 [n] 韵尾。三个普通话前鼻音字在潮汕并不都具有前鼻音韵尾。泉厦漳各地方言的 -m、-n、-ng 与鼻化韵须分别比较；本表暂未核实其逐地字音，不假填。
+
+参见[鼻尾韵](https://kahaani.github.io/gatian/chapter2/section12.html)、[鼻化韵](https://kahaani.github.io/gatian/chapter2/section15.html)、[闭口韵学习方法](closed-nasal-stop-codas.md)。
