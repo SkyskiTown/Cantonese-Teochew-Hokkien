@@ -61,7 +61,7 @@
 
 广州栏为常用粤拼（除具体已核标准字外，不声称已逐项重查《广州话正音字典》）。区的姓氏音不纳入。粤拼“推”等其他候选可按中古韵类另行增加，避免无限外推。
 
-## 四、七地核心对照（实际音标）
+## 四、七地核心对照（实际音标）（旧原表，层次见下方校订版）
 
 每个例字均有七地格子；佢为粤语第三人称代词，其他语言的同义代词未必同源，字表未收不能直接写其他代词替代。渠另列为比较对象。数字为原表编号，不是统一调值。
 
@@ -97,3 +97,26 @@
 - [香港语言学学会粤拼方案](https://jyutping.org/jyutping/)；[佢字音查询](https://jyut.net/query?q=%E4%BD%A2)。
 - MCPDict 地方表：[廣州](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E5%BB%A3%E5%B7%9E.tsv)、[澳門](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E6%BE%B3%E9%96%80.tsv)、[佛山](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E4%BD%9B%E5%B1%B1.tsv)、[順德](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E9%A0%86%E5%BE%B7.tsv)、[中山](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E4%B8%AD%E5%B1%B1.tsv)、[中山小欖](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E4%B8%AD%E5%B1%B1%E5%B0%8F%E6%AC%96.tsv)、[珠海前山](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E7%8F%A0%E6%B5%B7%E5%89%8D%E5%B1%B1.tsv)、[中山古鎮](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E4%B8%AD%E5%B1%B1%E5%8F%A4%E9%8E%AE.tsv)、[台山](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E5%8F%B0%E5%B1%B1.tsv)、[台山大江](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E5%8F%B0%E5%B1%B1%E5%A4%A7%E6%B1%9F.tsv)、[新會](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E6%96%B0%E6%9C%83.tsv)、[恩平](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E6%81%A9%E5%B9%B3.tsv)、[台山海宴](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E5%8F%B0%E5%B1%B1%E6%B5%B7%E5%AE%B4.tsv)、[新興](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E6%96%B0%E8%88%88.tsv)、[雲浮富林](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E9%9B%B2%E6%B5%AE%E5%AF%8C%E6%9E%97.tsv)、[南寧](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E5%8D%97%E5%AF%A7.tsv)、[梧州](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E6%A2%A7%E5%B7%9E.tsv)、[陽江](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E9%99%BD%E6%B1%9F.tsv)、[吳川梅菉](https://github.com/osfans/MCPDict/blob/master/tools/tables/output/%E5%90%B3%E5%B7%9D%E6%A2%85%E8%8F%89.tsv)。
 - [跨方案记音校正](../references/phonetic-notation.md)。
+
+## 七地逐字文白及表记校订（2026-12-15）
+
+此表为本篇逐字校订版，优先于前面的历史整理、旧拼音表及原始音标表。原表附注与明确的文、白、训、俗标签全部保留；广州、泉州、漳州原表明确用 = 标文、- 标白，已展开。其他未标层次的音项不推定为文或白。补证 M、W 分别为潮州母语与维基词典具体字条；同一音值不同拼写在本字最右列注明。音标后的数字为原资料编号，不作跨地调号互换。详见[校订总表与来源](../references/reading-layers.md)。
+
+| 字 | 广州（音档） | 澄海 | 汕头 | 潮州（音典） | 厦门 | 泉州 | 漳州 | 本字表记校正 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 水 | `søy3`〔层次未标〕 | `tsui3`〔层次未标〕<br>补证：zui2〔字典标文〕（[M·水](https://www.mogher.com/%E6%B0%B4)） | `tsui2`〔层次未标〕<br>`sui2`（文）〔文〕<br>补证：zui2〔字典标文〕（[M·水](https://www.mogher.com/%E6%B0%B4)） | `tsui2`〔层次未标〕<br>`sui2`（文）〔文〕<br>补证：zui2〔字典标文，府城参考〕（[M·水](https://www.mogher.com/%E6%B0%B4)） | `tsui3`（大~）〔层次未标〕<br>`sui3`（风~）〔层次未标〕<br>补证：chúi〔白〕；súi〔文〕（[W·水](https://en.wiktionary.org/wiki/%E6%B0%B4)） | `tsui3`（~庫）〔层次未标〕<br>`sui3`（雨~）〔层次未标〕<br>补证：chúi〔白〕；súi〔文〕（[W·水](https://en.wiktionary.org/wiki/%E6%B0%B4)） | `tsui3`〔层次未标〕<br>`suĩ3=`（~牛、~銀）〔文（=）〕<br>`sui3=`（風~）〔文（=）〕<br>补证：chúi〔白〕；súi〔文〕（[W·水](https://en.wiktionary.org/wiki/%E6%B0%B4)） | 潮拼 z、POJ ch 是 [ts]；潮拼 zui 与 POJ chúi 音段相同（[tsui]），但来源文白标签不同，不强制统一。汕头、潮州原表 sui2 标文，M 仅收 zui2 且标文；这是来源差异，不删除。<br>澄海潮拼 z、汕头潮拼 z、潮州潮拼 z、厦门POJ ch（台罗 ts）、泉州POJ ch（台罗 ts）、漳州POJ ch（台罗 ts） → [ts]；漳州POJ ⁿ/隐含鼻化、台罗 nn（部分鼻声母音节不另标） → 鼻化元音 |
+| 吹 | `tsʰøy1`〔层次未标〕 | `tsʰue1`〔层次未标〕 | `tsʰue1`〔层次未标〕 | `tsʰue1`〔层次未标〕 | `tsʰui1`（~牛）〔层次未标〕<br>`tsʰe1`（鼓~:吹喇叭）〔层次未标〕 | `tsʰə1-`（~風）〔白（-）〕<br>`tsʰui1=`（~捧）〔文（=）〕 | `tsʰue1-`〔白（-）〕<br>`tsʰui1`〔层次未标〕 | 广州粤拼 c、澄海潮拼 c、汕头潮拼 c、潮州潮拼 c、厦门POJ chh（台罗 tsh）、泉州POJ chh（台罗 tsh）、漳州POJ chh（台罗 tsh） → [tsʰ] |
+| 追 | `tsøy1`〔层次未标〕 | `tui1`〔层次未标〕 | `tui1`〔层次未标〕 | `tui1`〔层次未标〕 | `tui1`〔层次未标〕 | `tui1`〔层次未标〕 | `tui1`〔层次未标〕 | 澄海潮拼 d、汕头潮拼 d、潮州潮拼 d、厦门POJ t、泉州POJ t、漳州POJ t → [t] |
+| 垂 | `søy2`〔层次未标〕<br>`sœ2`（滑下去）〔层次未标〕 | `sui2`〔层次未标〕 | `sui5`〔层次未标〕 | `sui5`〔层次未标〕 | `sui2`〔层次未标〕<br>`se2`（~落下来）〔层次未标〕 | `sui2`（~直）〔层次未标〕<br>`se2`（又,瀾~:圍嘴兒）〔层次未标〕<br>`sə2`（消~:消痩）〔层次未标〕 | `sue2`〔层次未标〕<br>`sui2`〔层次未标〕 | 按本行原表 IPA 比较；未检测到需额外解释的表记差异。 |
+| 誰 | `søy2`〔层次未标〕 | `sui2`〔层次未标〕 | `sui5`〔层次未标〕 | `sui5`〔层次未标〕 | `sui2`〔层次未标〕 | `tsui2`〔层次未标〕<br>`sui2`〔层次未标〕 | `tsua2`〔层次未标〕<br>`sui2`〔层次未标〕 | 泉州POJ ch（台罗 ts）、漳州POJ ch（台罗 ts） → [ts] |
+| 雖 | `søy1`〔层次未标〕 | `sui1`〔层次未标〕 | `sui1`〔层次未标〕 | `sui1`〔层次未标〕 | `sui1`〔层次未标〕 | `sui1=`〔文（=）〕 | `sui1`〔层次未标〕 | 按本行原表 IPA 比较；未检测到需额外解释的表记差异。 |
+| 佢 | 原表未收／未匹配 | 原表未收／未匹配 | 原表未收／未匹配 | 原表未收／未匹配 | 原表未收／未匹配 | 原表未收／未匹配 | 原表未收／未匹配 | 按本行原表 IPA 比较；未检测到需额外解释的表记差异。 |
+| 居 | `køy1`〔层次未标〕 | `kɯ1`〔层次未标〕 | `kɯ1`〔层次未标〕 | `kə1`〔层次未标〕 | `ku1`〔层次未标〕 | `kɯ1`〔层次未标〕 | `ki1`〔层次未标〕 | 广州粤拼 g、澄海潮拼 g、汕头潮拼 g、潮州潮拼 g、厦门POJ k、泉州POJ k、漳州POJ k → [k] |
+| 去 | `høy5`〔层次未标〕 | `kʰɯ5`〔层次未标〕<br>补证：ke3〔文、白同音〕（[M·去](https://www.mogher.com/%E5%8E%BB)） | `kʰɯ3`〔层次未标〕<br>补证：ke3〔文、白同音〕（[M·去](https://www.mogher.com/%E5%8E%BB)） | `kʰə3`〔层次未标〕<br>补证：ke3〔文、白同音；府城参考〕（[M·去](https://www.mogher.com/%E5%8E%BB)） | `kʰi5`〔层次未标〕 | `kʰɯ5`〔层次未标〕 | `kʰi5`〔层次未标〕 | 潮拼 k=[kʰ]，POJ kh=[kʰ]。潮拼此处 e 是 [ɯ]/[ə] 类而非粤拼 e 或 POJ e 的必然同音。M 的文、白同音标签分列保留。<br>澄海潮拼 k、汕头潮拼 k、潮州潮拼 k、厦门POJ kh、泉州POJ kh、漳州POJ kh → [kʰ] |
+| 渠 | `kʰøy2`〔层次未标〕 | `kʰɯ2`〔层次未标〕 | `kʰɯ5`〔层次未标〕 | `kʰə5`〔层次未标〕 | `ku2`〔层次未标〕 | `kɯ2`〔层次未标〕 | `ki2`〔层次未标〕 | 广州粤拼 k、澄海潮拼 k、汕头潮拼 k、潮州潮拼 k → [kʰ]；厦门POJ k、泉州POJ k、漳州POJ k → [k] |
+| 區 | `kʰøy1`（~域）〔层次未标〕<br>`ɐu1`（姓）〔层次未标〕 | `kʰu1`〔层次未标〕<br>`au1`（姓）〔层次未标〕 | `kʰu1`〔层次未标〕<br>`au1`〔层次未标〕 | `kʰu1`〔层次未标〕<br>`au1`〔层次未标〕 | `kʰu1`〔层次未标〕<br>`ɔ1`（姓氏）〔层次未标〕 | `kʰu1`〔层次未标〕<br>`io1`（又）〔层次未标〕<br>`au1`（姓）〔层次未标〕 | `kʰi1`〔层次未标〕<br>`au1`（姓）〔层次未标〕 | 广州粤拼 k、澄海潮拼 k、汕头潮拼 k、潮州潮拼 k、厦门POJ kh、泉州POJ kh、漳州POJ kh → [kʰ] |
+| 舉 | `køy3`〔层次未标〕 | `kɯ3`〔层次未标〕 | `kɯ2`〔层次未标〕 | `kə2`〔层次未标〕 | `ku3`〔层次未标〕 | `kɯ3`〔层次未标〕 | `ki3`〔层次未标〕 | 广州粤拼 g、澄海潮拼 g、汕头潮拼 g、潮州潮拼 g、厦门POJ k、泉州POJ k、漳州POJ k → [k] |
+| 對 | `tøy5`〔层次未标〕 | `tui5`〔层次未标〕 | `tui3`〔层次未标〕 | `tui3`〔层次未标〕 | `tui5`〔层次未标〕 | `tui5`〔层次未标〕 | `tui5`〔层次未标〕<br>`tue5`（動詞,聯~:對對子）〔层次未标〕 | 广州粤拼 d、澄海潮拼 d、汕头潮拼 d、潮州潮拼 d、厦门POJ t、泉州POJ t、漳州POJ t → [t] |
+| 退 | `tʰøy5`〔层次未标〕 | `tʰo5`〔层次未标〕 | `tʰo3`〔层次未标〕 | `tʰo3`〔层次未标〕 | `tʰe5`（进~）〔层次未标〕<br>`tʰue5`（进~两难）〔层次未标〕 | `tʰə5`（~步）〔层次未标〕<br>`tʰue5`（後~）〔层次未标〕 | `tʰe5`〔层次未标〕<br>`tʰue5`〔层次未标〕 | 广州粤拼 t、澄海潮拼 t、汕头潮拼 t、潮州潮拼 t、厦门POJ th、泉州POJ th、漳州POJ th → [tʰ] |
+| 碎 | `søy5`〔层次未标〕 | `tsʰui5`〔层次未标〕 | `tsʰui3`〔层次未标〕 | `tsʰui3`〔层次未标〕 | `tsʰui5`（米~）〔层次未标〕<br>`sui5`（粉身~骨）〔层次未标〕 | `sui5`〔层次未标〕<br>`tsʰui5`（粉~）〔层次未标〕 | `tsʰui5`〔层次未标〕<br>`sui5`〔层次未标〕 | 澄海潮拼 c、汕头潮拼 c、潮州潮拼 c、厦门POJ chh（台罗 tsh）、泉州POJ chh（台罗 tsh）、漳州POJ chh（台罗 tsh） → [tsʰ] |
+| 罪 | `tsøy6`〔层次未标〕 | `tsue4`〔层次未标〕 | `tsue6`〔层次未标〕 | `tsue6`〔层次未标〕 | `tsue6`〔层次未标〕<br>`tse6`（过~）〔层次未标〕 | `tsə4`（~過）〔层次未标〕<br>`tsue4`（~惡）〔层次未标〕 | `tsue6`〔层次未标〕<br>`tse6`（~過）〔层次未标〕 | 广州粤拼 z、澄海潮拼 z、汕头潮拼 z、潮州潮拼 z、厦门POJ ch（台罗 ts）、泉州POJ ch（台罗 ts）、漳州POJ ch（台罗 ts） → [ts] |
