@@ -1,6 +1,6 @@
-# 七地字音资料来源与证据范围
+# 字音来源
 
-本文件仅记录资料版本，不再重复列字音。全部114字的统一数据见[逐字对照总表](reading-layers.md)。专题使用同一数据版本，便于交叉查找。
+[114字字表](reading-layers.md) · [记音规则](phonetic-notation.md)
 
 ## 核心资料
 
@@ -29,6 +29,8 @@
 - [小學堂](https://xiaoxue.iis.sinica.edu.tw/ccrdata/)：此前未成功下载，不作为已经使用的逐字证据。
 - [福建省方言志](https://data.fjdsfzw.org.cn/upload/Annals/2011/%E6%96%B9%E8%A8%80%E5%BF%97/epub/ops/44.htm)：参考资料，待进一步核查。
 
-## 旧版追溯
+## 完整度与旧版
+
+13个专题，114字，1178项原表记录；906项原表未明确标注文白层次，旧29字补录待复核。尚未穷尽各地文白异读。此前暂缓的古粤语入声假说不收录。
 
 重整前的原始摘录、补录、旧统计和历史表可在[原快照](https://github.com/SkyskiTown/Cantonese-Teochew-Hokkien/tree/ac52c3b2343329a9747164649d7f49c8e43ea89c)查阅。原文件名保留，Git 历史不改写。
