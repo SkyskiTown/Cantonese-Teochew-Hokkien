@@ -37,7 +37,7 @@
 
 漳州的 j [dz] 类声母是关键对照，不可把泉漳片都写成 l。潮州母语另列澄海、汕头及19世纪府城 nang5（训）；日常词汇训读不可与上述文读机械互换。现代潮州府城的具体声韵调仍待查，不能把历史 rind5（原记法）改写成现代 ring5。原表其余日母字仍需补全各地读音。
 
-## 七地逐字音标对照（2026-12-15）
+## 七地逐字音标对照（2026-12-15）（旧原表，层次见下方校订版）
 
 本节覆盖本篇的研究例字及候选字。音标、编号、义项附记来自各地独立字表；编号与后缀保留原记法，不是统一的粤拼、潮拼、白话字调号或实测调值。旧拼音表及原始观察保留为独立来源；如有不同，不将其误合并为一个读音。未匹配的字音不据邻近地区推填。统一规则与来源见[跨方言记音校正](../references/phonetic-notation.md)及[七地总表](../references/character-readings.md)。
 
@@ -50,3 +50,15 @@
 | 而 | `ji2` | `dzɯ2` | `dzɯ5` | `dzə5` | 原表未收／未匹配 | `li2` | `dzi2` |
 
 潮拼 r、漳州白话字 j 的基本音值均为 [d͡z]；人、日、热等实录支持这一点。汕头部分记录用 [dʑ]，保留实际腭化差异；粤拼 j 为 [j]，厦泉相关字为 [l]。肉字仍为限制例。
+
+## 七地逐字文白及表记校订（2026-12-15）
+
+此表为本篇逐字校订版，优先于前面的历史整理、旧拼音表及原始音标表。原表附注与明确的文、白、训、俗标签全部保留；广州、泉州、漳州原表明确用 = 标文、- 标白，已展开。其他未标层次的音项不推定为文或白。补证 M、W 分别为潮州母语与维基词典具体字条；同一音值不同拼写在本字最右列注明。音标后的数字为原资料编号，不作跨地调号互换。详见[校订总表与来源](../references/reading-layers.md)。
+
+| 字 | 广州（音档） | 澄海 | 汕头 | 潮州（音典） | 厦门 | 泉州 | 漳州 | 本字表记校正 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 人 | `jɐn2`〔层次未标〕 | `dziŋ2`（文）〔文〕<br>补证：ring5〔文〕；nang5、nang7〔训〕（[M·人](https://www.mogher.com/%E4%BA%BA)） | `dʑiŋ5`〔层次未标〕<br>`naŋ5`（訓“儂”）〔训〕<br>补证：ring5〔文〕；nang5、nang7〔训〕（[M·人](https://www.mogher.com/%E4%BA%BA)） | `dziŋ5`〔层次未标〕<br>`naŋ5`（訓“儂”）〔训〕<br>补证：ring5〔文〕；nang5、nang7〔训；府城参考字条〕（[M·人](https://www.mogher.com/%E4%BA%BA)） | `lin2`〔层次未标〕<br>补证：lîn〔文层比较〕（[W·人](https://en.wiktionary.org/wiki/%E4%BA%BA)） | `lin2`〔层次未标〕<br>补证：lîn〔文层比较〕（[W·人](https://en.wiktionary.org/wiki/%E4%BA%BA)） | `dzin2`〔层次未标〕<br>补证：jîn〔文层比较〕（[W·人](https://en.wiktionary.org/wiki/%E4%BA%BA)） | 粤拼 jan4 的 j=[j]（如英语 y）；潮拼 ring5 的 r=[dz] 类；漳州 POJ jîn 的 j=[dz]；汕头原表 [dʑ] 有腭化，厦泉 l=[l]。nang5/nang7 是“侬”的训读，不作为同源白读。<br>广州粤拼 j → [j]（类似英语 y 音；非 IPA [y]）；澄海潮拼 r、潮州潮拼 r、漳州POJ j → [dz]；汕头潮拼 r → [dʑ] |
+| 日 | `jɐt8`〔层次未标〕 | `dzik8`〔层次未标〕<br>补证：rig8〔文〕（[M·日](https://www.mogher.com/%E6%97%A5)） | `dʑik8`〔层次未标〕<br>补证：rig8〔文〕（[M·日](https://www.mogher.com/%E6%97%A5)） | `dzik8`〔层次未标〕<br>补证：rig8〔文；府城参考〕（[M·日](https://www.mogher.com/%E6%97%A5)） | `lit8`〔层次未标〕 | `lit8`〔层次未标〕 | `dzit8`〔层次未标〕 | 粤拼 jat6 的 j=[j]；潮拼 r=[dz] 类、尾 g=[k̚]；漳州 POJ j（如 ji̍t）=[dz]，其尾 t=[t̚]，与潮汕 k 尾确有差异。<br>广州粤拼 j → [j]（类似英语 y 音；非 IPA [y]）；澄海潮拼 r、潮州潮拼 r、漳州POJ j → [dz]；汕头潮拼 r → [dʑ]；广州粤拼 -t、厦门POJ -t、泉州POJ -t、漳州POJ -t → [t̚]；澄海潮拼 -g、汕头潮拼 -g、潮州潮拼 -g → [k̚] |
+| 熱 | `jit8`〔层次未标〕 | `dziak8`（文）〔文〕<br>`dzuaʔ8`（白）〔白〕<br>补证：riag8〔文〕；ruah8〔白〕（[M·热](https://www.mogher.com/%E7%83%AD)） | `dzuaʔ8`〔层次未标〕<br>`dʑiak8`（文）〔文〕<br>补证：riag8〔文〕；ruah8〔白〕（[M·热](https://www.mogher.com/%E7%83%AD)） | `dzuaʔ8`〔层次未标〕<br>`dziek8`（文）〔文〕<br>补证：riêg8〔文，府城参考〕；ruah8〔白〕（[M·热](https://www.mogher.com/%E7%83%AD)） | `luaʔ8`（~天）〔层次未标〕<br>补证：lia̍t〔文〕；loa̍h〔白〕（[W·熱](https://en.wiktionary.org/wiki/%E7%86%B1)） | `luaʔ8-`（~天）〔白（-）〕<br>`liat8`（~情）〔层次未标〕<br>补证：lia̍t〔文〕；loa̍h〔白〕（[W·熱](https://en.wiktionary.org/wiki/%E7%86%B1)） | `lian3`〔层次未标〕<br>`dzuaʔ8`〔层次未标〕<br>`dziat8=`〔文（=）〕<br>补证：jia̍t〔文〕；joa̍h〔白〕（[W·熱](https://en.wiktionary.org/wiki/%E7%86%B1)） | 粤拼 jit6 的 j=[j]；潮拼 riag/ruah 的 r 与漳州 POJ jia̍t/joa̍h 的 j 都是 [dz] 类，汕头文读原记 [dʑ]；POJ oa 与台罗 ua 在此均表示 [ua]。文读韵尾 k 与 t 确有区别；白读 h=[ʔ]。<br>广州粤拼 j → [j]（类似英语 y 音；非 IPA [y]）；澄海潮拼 r、汕头潮拼 r、潮州潮拼 r、漳州POJ j → [dz]；汕头潮拼 r → [dʑ]；广州粤拼 -t、泉州POJ -t、漳州POJ -t → [t̚]；澄海潮拼 -g、汕头潮拼 -g、潮州潮拼 -g → [k̚]；澄海潮拼 -h、汕头潮拼 -h、潮州潮拼 -h、厦门POJ -h、泉州POJ -h、漳州POJ -h → [ʔ] |
+| 肉 | `jok8`〔层次未标〕 | `nek8`〔层次未标〕<br>`baʔ7`（俗）〔俗〕<br>补证：nêg8〔文〕；bhah4〔训〕（[M·肉](https://www.mogher.com/%E8%82%89)） | `nek8`〔层次未标〕<br>`ᵐbaʔ4`（訓）〔训〕<br>补证：nêg8〔文〕；bhah4〔训〕（[M·肉](https://www.mogher.com/%E8%82%89)） | `nɛk8`〔层次未标〕<br>`ᵐbaʔ4`（訓）〔训〕<br>补证：nêg8〔文〕；bhah4〔训；府城参考〕（[M·肉](https://www.mogher.com/%E8%82%89)） | `liɔk8`（~体）〔层次未标〕<br>`hik8`（买~）〔层次未标〕<br>补证：lio̍k〔文〕；he̍k〔白〕（[W·肉](https://en.wiktionary.org/wiki/%E8%82%89)） | `hiak8-`（~皮）〔白（-）〕<br>`liɔk8=`（~搏）〔文（=）〕<br>补证：lio̍k〔文〕；hia̍k〔白〕（[W·肉](https://en.wiktionary.org/wiki/%E8%82%89)） | `dziɔk8`〔层次未标〕<br>补证：jio̍k〔文〕（[W·肉](https://en.wiktionary.org/wiki/%E8%82%89)） | 粤拼 juk6 的 j=[j]，漳州 jio̍k 的 j=[dz]，不能混同。潮拼 bh=[b]（可能鼻冠），尾 g=[k̚]，POJ 尾 k=[k̚]；潮汕 bhah 是训读，不是同源文读的机械音变。<br>广州粤拼 j → [j]（类似英语 y 音；非 IPA [y]）；汕头潮拼 bh、潮州潮拼 bh → [ᵐb]；漳州POJ j → [dz]；广州粤拼 -k、澄海潮拼 -g、汕头潮拼 -g、潮州潮拼 -g、厦门POJ -k、泉州POJ -k、漳州POJ -k → [k̚]；澄海潮拼 -h、汕头潮拼 -h、潮州潮拼 -h → [ʔ] |
+| 而 | `ji2`〔层次未标〕 | `dzɯ2`〔层次未标〕 | `dzɯ5`〔层次未标〕 | `dzə5`〔层次未标〕 | 原表未收／未匹配 | `li2`〔层次未标〕 | `dzi2`〔层次未标〕 | 广州粤拼 j → [j]（类似英语 y 音；非 IPA [y]）；澄海潮拼 r、汕头潮拼 r、潮州潮拼 r、漳州POJ j → [dz] |
