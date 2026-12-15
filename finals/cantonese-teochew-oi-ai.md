@@ -1,32 +1,24 @@
-# 粤语与潮汕话 oi、ai 的交叉对应
+# 广州话与澄海话 oi、ai、aai 的交叉对应
 
-记录日期：2026-12-15
+记录日期：2026-12-15；同日复核。
 
-状态：部分例字已核实，规律适用范围待调查。
+## 对应分组
 
-## 个人发现
+| 字 | 广州话粤拼 | 澄海话（潮州母语原记法） | 关系 | 字音出处 |
+| --- | --- | --- | --- | --- |
+| 来 | loi4 | lai5（文） | oi ↔ ai | [來](https://jyut.net/query?q=%E4%BE%86) / [来](https://www.mogher.com/%E6%9D%A5) |
+| 开 | hoi1 | kai1（文）、kui1（白） | oi ↔ ai；白读为例外 | [開](https://jyut.net/query?q=%E9%96%8B) / [开](https://www.mogher.com/%E5%BC%80) |
+| 街 | gaai1 | goi1 | aai ↔ oi | [街](https://jyut.net/query?q=%E8%A1%97) / [街](https://www.mogher.com/%E8%A1%97) |
+| 鞋 | haai4 | oi5 | aai ↔ oi；声母也有差别 | [鞋](https://jyut.net/query?q=%E9%9E%8B) / [鞋](https://www.mogher.com/%E9%9E%8B) |
+| 矮 | ai2 | oi2（白） | ai ↔ oi | [矮](https://jyut.net/query?q=%E7%9F%AE) / [矮](https://www.mogher.com/%E7%9F%AE) |
+| 爱 | oi3 | ain3（白） | oi ↔ ain；鼻化，不算普通 ai | [愛](https://jyut.net/query?q=%E6%84%9B) / [爱](https://www.mogher.com/%E7%88%B1) |
 
-在比较粤语与潮汕话时，注意到 oi 和 ai 类韵母在部分同源字中呈交叉对应：广州话 oi 对应澄海话 ai，而广州话 ai 或 aai 对应澄海话 oi。
+澄海读音以字条各地读音为准；“爱”的鼻化读法另作对照，不纳入 ai 组。除“矮”的推荐音已重核外，其他广州列为常用粤拼，正音字典逐页核查尚未完成。
 
-## 例字
+## 正音说明
 
-| 汉字 | 广州话（粤拼） | 澄海话（潮拼） | 对应 |
-| --- | --- | --- | --- |
-| 来 | loi4 | lai5（文读） | oi → ai |
-| 开 | hoi1 | kai1（文读） | oi → ai |
-| 街 | gaai1 | goi1 | aai → oi |
-| 鞋 | haai4 | oi5 | aai → oi |
-| 矮 | ai2 | oi2（白读） | ai → oi |
+矮：《广州话正音字典》（2007版）p.517 #7138 及《常用字广州话读音表》（1992）p.148 #2776 推荐 ai2（零声母）；其他字典收有 ngai2、aai2，不列为本表推荐音。来在现代粤语口语可用“嚟”表示相应词；此处比较“來”字，不能把所有口语义项一概套入 loi4。
 
-## 限制与例外
+## 结论
 
-- 矮的广州话标准推荐读音为 ai2（零声母），依据《广州话正音字典》（第517页）及《常用字广州话读音表》（第148页）；ngai2 为部分字典收录的异读，不作为本表的标准音。
-
-- 开的澄海话白读为 kui1，故不能仅凭广州话 oi 自动推断潮汕话 ai。
-- 广州话粤拼 ai 和 aai 是不同韵母，须分别记录；此处的交叉对应不是两个韵母全面互换。
-- 字音资料支持上述例字，不代表全部潮汕方言点或所有汉字均遵循该规律。
-
-## 参考资料
-
-- 潮州母语：[来](https://www.mogher.com/来)、[开](https://www.mogher.com/开)、[街](https://www.mogher.com/街)、[鞋](https://www.mogher.com/鞋)、[矮](https://www.mogher.com/矮)。
-- 粤音资料集丛：[來](https://jyut.net/query?q=來)、[開](https://jyut.net/query?q=開)、[街](https://jyut.net/query?q=街)、[鞋](https://jyut.net/query?q=鞋)、[矮](https://jyut.net/query?q=矮)。
+用户提出的交叉对应至少包含三种：粤拼 oi ↔ 潮拼 ai、粤拼 aai ↔ 潮拼 oi、粤拼 ai ↔ 潮拼 oi。粤拼 ai [ɐi] 与 aai [aːi] 不同，不能合并成单一的 ai。开、爱等说明文白层次及鼻化需要独立处理。不能机械互换，也不是历史上两组韵母整体交换的证明。
