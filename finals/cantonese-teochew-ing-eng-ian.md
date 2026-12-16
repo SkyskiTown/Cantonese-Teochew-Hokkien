@@ -306,6 +306,8 @@
 
 Fielde 1883 原著转录在 thiaⁿ 音节页列聽 thiaⁿ（听闻义），在 theng 音节页列聽 thèng（任凭、等待义），音段及调类支持通行潮拼 tian1、têng3。原书未为这些字条分列现代澄海或汕头，也未明确标注文白；保留原记法与义项，不直接填现代或19世纪府城栏。
 
+另核[闽南语书写·潮州话同音字表（beta，2025-06-22）](https://hokkien-writing.github.io/teochew_homophone_list/)的 iaⁿ 韵列① thiaⁿ 聽，eng 韵列③ thèng 聽，支持通行 tian1、têng3 两音。该表未明确具体调查点或文白层次，仍不填澄海、汕头、现代府城栏。
+
 出处：[Fielde 1883·thiaⁿ](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/thia%E2%81%BF)；[Fielde 1883·theng](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/theng)；[粤音资料集丛·聽](https://jyut.net/query?q=%E8%81%BD)（《广州话正音字典》p.240 #3290）；[维基词典·聽（辅助）](https://en.wiktionary.org/wiki/%E8%81%BD)。
 
 </details>

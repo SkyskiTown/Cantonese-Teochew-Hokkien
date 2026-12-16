@@ -102,6 +102,8 @@
 
 潮汕辅助汇编列 sui5、suê5，后者用于萎蔫、无精打采等义，未明确分配至澄海、汕头或府城，不能直接填入各地。潮州母语字条仍未成功取得；另据林贝珊（2023）表3（p.15），汕头、潮州均列 sui2（阳平），换成潮拼调类为 sui5。论文发表年不等于采音年，潮州点的具体年代和地点仍需核实。该论文p.16另列厦门 sui2/se2，表3列泉州 sui2/sə2、se2（部分词义）、漳州 sui2/sue2；支持现有福建韵母差异。论文调号体系见p.11脚注1，不可直接当潮拼或白话字调号。POJ sôe = 台罗 suê，韵母 [ue]；sêr 为 [sə] 音节，sê 为 [se]，是真实地区差异。注意维基词典的 tui2 属莆仙语栏，不是潮拼。
 
+另核[Fielde 1883·sui 在线转录](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/sui)，列垂 sûi（悬垂、滴落义），支持历史潮语 sui5 的音段与调类；[闽南语书写·潮州话同音字表（beta，2025-06-22）](https://hokkien-writing.github.io/teochew_homophone_list/)的 ui 韵亦列⑤ sûi 垂。两者均未给出本项目所需的澄城镇或府城单点证据，不补这两地格子。
+
 出处：[粤音资料集丛·垂](https://jyut.net/query?q=%E5%9E%82)（《广州话正音字典》p.15 #0146）；[维基词典·垂（辅助）](https://en.wiktionary.org/wiki/%E5%9E%82)；[林贝珊（2023），《论〈切韵〉支之脂微在闽南方言中的音韵层次》](https://cl.site.nthu.edu.tw/var/file/401/1401/img/637137521.pdf)，第11、15–16页。
 
 </details>
@@ -121,6 +123,8 @@
 | 漳州（辅助） | sui |
 
 潮州母语繁体入口列 sui1（文），未列各地分栏；不据通行读音补写澄海或历史府城。潮拼 sui 与 POJ/台罗 sui 基本音段对应 [sui]，声调独立比较。
+
+另核[Fielde 1883·sui 在线转录](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/sui)，列雖 sui（让步连词），支持历史潮语 sui1；[闽南语书写·潮州话同音字表（beta，2025-06-22）](https://hokkien-writing.github.io/teochew_homophone_list/)的 ui 韵亦列① sui 雖。历史辞书具体取音点及当代字表的数据来源仍待核，不分配至澄海或府城栏。
 
 出处：[粤音资料集丛·雖](https://jyut.net/query?q=%E9%9B%96)（《广州话正音字典》p.246 #3365）；[潮州母语·雖](https://www.mogher.com/雖)；[维基词典·雖（辅助）](https://en.wiktionary.org/wiki/%E9%9B%96)。
 

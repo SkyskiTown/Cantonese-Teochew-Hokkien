@@ -122,6 +122,8 @@
 
 潮州母语简繁及港日入口未成功；辅助汇编列潮拼 giu6（通行音），另列汕头 IPA /kiu⁵³/，不强行将两者等同或分配到澄海。广州 gau2、dau2 的规范标签仅按《广州话正音字典》，并非所有字典的共同结论。普通话 jiū 与粤拼 g 的对应仅为个例，不能机械换算。
 
+另核[闽南语书写·潮州话同音字表（beta，2025-06-22）](https://hokkien-writing.github.io/teochew_homophone_list/)的 iu 韵列⑥ kiũ 糾，支持通行 giu6（k 是不送气音，此处波浪号标第六声而非鼻化）。[Fielde 1883·kiu 在线转录](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/kiu)列的是「紏」kíu（结党、牵缠等语境），字形及调类均与通行糾 giu6 记录不同；在原书字形和异体关系复核前，仅作为比较线索，不能把紏直接改成糾，也不据此给汕头补潮拼调号。
+
 出处：[粤音资料集丛·糾](https://jyut.net/query?q=%E7%B3%BE)（《广州话正音字典》p.314 #4339）；[维基词典·糾（辅助）](https://en.wiktionary.org/wiki/%E7%B3%BE)。
 
 </details>

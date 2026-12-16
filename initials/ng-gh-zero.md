@@ -212,6 +212,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 
 潮州母语港版简体字形入口列 o3（文），未给各地分栏；辅助汇编列潮州 o3，但具体府城调查点未确认，不填入现代府城栏。辅助汇编另列揭阳 on3，n 表鼻化 [õ]，不是鼻尾。厦门及晋江的 àu=[au]，与 ò=[o] 有实际韵母差别；广州 ou3 不等于 POJ o 或潮拼 o。
 
+另核[闽南语书写·潮州话同音字表（beta，2025-06-22）](https://hokkien-writing.github.io/teochew_homophone_list/)，o/oh 韵列③ ò 奧，支持通行 o3；该表为 beta 版，未说明该字具体调查点，不能据此补写澄海或现代府城。
+
 出处：[粤音资料集丛·奧](https://jyut.net/query?q=%E5%A5%A7)（《广州话正音字典》p.199 #2801）；[潮州母语·奧](https://www.mogher.com/hk/奥)；[维基词典·奧（辅助）](https://en.wiktionary.org/wiki/%E5%A5%A7)。
 
 </details>

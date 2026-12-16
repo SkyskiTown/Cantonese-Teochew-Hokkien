@@ -61,6 +61,14 @@
 - Fielde (1883) 辞书的[taⁿ](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/ta%E2%81%BF)、[thiaⁿ](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/thia%E2%81%BF)、[theng](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/theng) 转录页分别确认膽 táⁿ、聽 thiaⁿ 和 thèng 及其释义。未检查原书扫描图，亦未确定每条具体历史取音点，不填府城栏。
 - 潮州母语膽、聽、糾直接入口本轮仍无法访问。不将失败解释为没有字条。未使用 MCPDict。
 
+## 第七批处理记录（2026-12-16）
+
+- 实际重试《潮语十五音》电子字典的索引和检索目标字，查询界面可打开，但搜索未取得六个目标字的专页；潮州母语的垂、纠、听、佢及日语聽直达均返回访问错误。不将访问失败解释为未收录。
+- Fielde 1883 的 sui 转录页确认雖 sui、垂 sûi 及各自的义项。kiu 转录页见「紏」kíu，不是页面所写的糾；字形关系及调类需原书图像复核，不归并为同字异音。
+- [闽南语书写·潮州话同音字表（beta，2025-06-22）](https://hokkien-writing.github.io/teochew_homophone_list/)逐项核对垂 sûi、雖 sui、奧 ò、糾 kiũ、聽 thiaⁿ/thèng，作为未明确单点的辅助音，非澄海或府城直接证据；未验证其底层数据来源独立于其他汇编，不据此增加已验收格子。
+- [林伦伦（1994）《广东省澄海方言同音字汇》，《方言》1994年第2期，128–142页](https://www.51wendang.com/doc/36cd899dfd856337a90ffa1a)已读到正文第1页，作者明确以澄城镇为调查点；第2页说明同音字汇区分文、白、俗及训读。已读取前3页在线文字，但文字识别破坏部分音标，第4–7页和[论坛原PDF附件](https://www.ispeakmin.com/bbs/thread-8223-1.html)未能打开。尚未取得目标字清晰原页，不从识别错乱的文字推定音值。该论文优先于不定位单点的汇编继续复核。
+- 佢仍缺地方字音证据。正式待核格子数本批不变，保留所有既有资料，不采用 MCPDict。
+
 ## 来源
 
 - [林贝珊（2023），《论〈切韵〉支之脂微在闽南方言中的音韵层次》](https://cl.site.nthu.edu.tw/var/file/401/1401/img/637137521.pdf)，《清华中文学报》第29期，2023年6月，第11、15–16页。

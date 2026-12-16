@@ -449,6 +449,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 
 潮汕辅助汇编列 sui5、suê5，后者用于萎蔫、无精打采等义，未明确分配至澄海、汕头或府城，不能直接填入各地。潮州母语字条仍未成功取得；另据林贝珊（2023）表3（p.15），汕头、潮州均列 sui2（阳平），换成潮拼调类为 sui5。论文发表年不等于采音年，潮州点的具体年代和地点仍需核实。该论文p.16另列厦门 sui2/se2，表3列泉州 sui2/sə2、se2（部分词义）、漳州 sui2/sue2；支持现有福建韵母差异。论文调号体系见p.11脚注1，不可直接当潮拼或白话字调号。POJ sôe = 台罗 suê，韵母 [ue]；sêr 为 [sə] 音节，sê 为 [se]，是真实地区差异。注意维基词典的 tui2 属莆仙语栏，不是潮拼。
 
+另核[Fielde 1883·sui 在线转录](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/sui)，列垂 sûi（悬垂、滴落义），支持历史潮语 sui5 的音段与调类；[闽南语书写·潮州话同音字表（beta，2025-06-22）](https://hokkien-writing.github.io/teochew_homophone_list/)的 ui 韵亦列⑤ sûi 垂。两者均未给出本项目所需的澄城镇或府城单点证据，不补这两地格子。
+
 出处：[粤音资料集丛·垂](https://jyut.net/query?q=%E5%9E%82)（《广州话正音字典》p.15 #0146）；[维基词典·垂（辅助）](https://en.wiktionary.org/wiki/%E5%9E%82)；[林贝珊（2023），《论〈切韵〉支之脂微在闽南方言中的音韵层次》](https://cl.site.nthu.edu.tw/var/file/401/1401/img/637137521.pdf)，第11、15–16页。
 
 ### 雖
@@ -465,6 +467,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 漳州（辅助） | sui |
 
 潮州母语繁体入口列 sui1（文），未列各地分栏；不据通行读音补写澄海或历史府城。潮拼 sui 与 POJ/台罗 sui 基本音段对应 [sui]，声调独立比较。
+
+另核[Fielde 1883·sui 在线转录](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/sui)，列雖 sui（让步连词），支持历史潮语 sui1；[闽南语书写·潮州话同音字表（beta，2025-06-22）](https://hokkien-writing.github.io/teochew_homophone_list/)的 ui 韵亦列① sui 雖。历史辞书具体取音点及当代字表的数据来源仍待核，不分配至澄海或府城栏。
 
 出处：[粤音资料集丛·雖](https://jyut.net/query?q=%E9%9B%96)（《广州话正音字典》p.246 #3365）；[潮州母语·雖](https://www.mogher.com/雖)；[维基词典·雖（辅助）](https://en.wiktionary.org/wiki/%E9%9B%96)。
 
@@ -499,6 +503,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 漳州（辅助） | ò（文） |
 
 潮州母语港版简体字形入口列 o3（文），未给各地分栏；辅助汇编列潮州 o3，但具体府城调查点未确认，不填入现代府城栏。辅助汇编另列揭阳 on3，n 表鼻化 [õ]，不是鼻尾。厦门及晋江的 àu=[au]，与 ò=[o] 有实际韵母差别；广州 ou3 不等于 POJ o 或潮拼 o。
+
+另核[闽南语书写·潮州话同音字表（beta，2025-06-22）](https://hokkien-writing.github.io/teochew_homophone_list/)，o/oh 韵列③ ò 奧，支持通行 o3；该表为 beta 版，未说明该字具体调查点，不能据此补写澄海或现代府城。
 
 出处：[粤音资料集丛·奧](https://jyut.net/query?q=%E5%A5%A7)（《广州话正音字典》p.199 #2801）；[潮州母语·奧](https://www.mogher.com/hk/奥)；[维基词典·奧（辅助）](https://en.wiktionary.org/wiki/%E5%A5%A7)。
 
@@ -938,6 +944,8 @@ Fielde 1883 辞书 taⁿ 音节页明确列膽 táⁿ（胆囊、勇气义），
 | 漳州（辅助） | kiù |
 
 潮州母语简繁及港日入口未成功；辅助汇编列潮拼 giu6（通行音），另列汕头 IPA /kiu⁵³/，不强行将两者等同或分配到澄海。广州 gau2、dau2 的规范标签仅按《广州话正音字典》，并非所有字典的共同结论。普通话 jiū 与粤拼 g 的对应仅为个例，不能机械换算。
+
+另核[闽南语书写·潮州话同音字表（beta，2025-06-22）](https://hokkien-writing.github.io/teochew_homophone_list/)的 iu 韵列⑥ kiũ 糾，支持通行 giu6（k 是不送气音，此处波浪号标第六声而非鼻化）。[Fielde 1883·kiu 在线转录](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/kiu)列的是「紏」kíu（结党、牵缠等语境），字形及调类均与通行糾 giu6 记录不同；在原书字形和异体关系复核前，仅作为比较线索，不能把紏直接改成糾，也不据此给汕头补潮拼调号。
 
 出处：[粤音资料集丛·糾](https://jyut.net/query?q=%E7%B3%BE)（《广州话正音字典》p.314 #4339）；[维基词典·糾（辅助）](https://en.wiktionary.org/wiki/%E7%B3%BE)。
 
@@ -1805,6 +1813,8 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 另查[潮州母语·造](https://www.mogher.com/%E9%80%A0)的「听造化」词例，原注 têng3 zao6 huê3，支持 têng3 的记音及任凭义；未明确该词的地区，仍不填具体地区栏。
 
 Fielde 1883 原著转录在 thiaⁿ 音节页列聽 thiaⁿ（听闻义），在 theng 音节页列聽 thèng（任凭、等待义），音段及调类支持通行潮拼 tian1、têng3。原书未为这些字条分列现代澄海或汕头，也未明确标注文白；保留原记法与义项，不直接填现代或19世纪府城栏。
+
+另核[闽南语书写·潮州话同音字表（beta，2025-06-22）](https://hokkien-writing.github.io/teochew_homophone_list/)的 iaⁿ 韵列① thiaⁿ 聽，eng 韵列③ thèng 聽，支持通行 tian1、têng3 两音。该表未明确具体调查点或文白层次，仍不填澄海、汕头、现代府城栏。
 
 出处：[Fielde 1883·thiaⁿ](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/thia%E2%81%BF)；[Fielde 1883·theng](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/theng)；[粤音资料集丛·聽](https://jyut.net/query?q=%E8%81%BD)（《广州话正音字典》p.240 #3290）；[维基词典·聽（辅助）](https://en.wiktionary.org/wiki/%E8%81%BD)。
 
