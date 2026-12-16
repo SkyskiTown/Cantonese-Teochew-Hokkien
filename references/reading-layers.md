@@ -189,12 +189,15 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 广州 | sam1 |
 | 澄海 | sing1 |
 | 汕头 | sim1 |
-| 潮州 | sim1（维基词典明确列现代潮州；19世纪府城亦同） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | sim1（原记录） |
 | 厦门 | sim |
 | 泉州 | sim |
 | 漳州 | sim |
 
 -m=[m]，-ng=[ŋ]；澄海与其他各地韵尾确有差别，不是拼写不同。潮汕字条未标文白。
+
+原辅助字条另列现代潮州点 sim1，具体府城调查点仍待核。
 
 出处：[潮州母语·心](https://www.mogher.com/%E5%BF%83)；[维基词典·心（各地读音栏）](https://en.wiktionary.org/wiki/%E5%BF%83)。
 
@@ -205,7 +208,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 广州 | sing1 / seng1（相关读法） |
 | 澄海 | sêng1（文）；sian1（白） |
 | 汕头 | sêng1（文）；sian1（白） |
-| 潮州 | sêng1（文）；sian1（白）（19世纪府城记录；今府城待独立核实） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | sêng1（文）；sian1（白） |
 | 厦门 | seng（文）；siaⁿ（白） |
 | 泉州 | seng（文）；siaⁿ（白） |
 | 漳州 | seng（文）；siaⁿ（白） |
@@ -221,7 +225,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 广州 | ming4 / meng4（相关读法） |
 | 澄海 | mêng5（文）；mian5（白） |
 | 汕头 | mêng5（文）；mian5（白） |
-| 潮州 | mêng5（文）；mian5（白）（19世纪府城记录；今府城待独立核实） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | mêng5（文）；mian5（白） |
 | 厦门 | bêng（文）；miâ（白） |
 | 泉州 | bêng（文）；miâ（白） |
 | 漳州 | bêng（文）；miâ（白） |
@@ -237,7 +242,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 广州 | ming6 |
 | 澄海 | mêng6（文）；mian7（白） |
 | 汕头 | mêng6（文）；mian7（白） |
-| 潮州 | mêng6（文）；mian7（白）（19世纪府城记录；今府城待独立核实） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | mêng6（文）；mian7（白） |
 | 厦门 | bēng（文）；miā（白） |
 | 泉州 | bēng（文）；miā（白） |
 | 漳州 | bēng（文）；miā（白） |
@@ -435,7 +441,7 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 广州 | seoi4（建议读音）；coi4（1947年《The Student’s Cantonese-English Dictionary》p.731，义项待查） |
 | 澄海 | 待核 |
 | 汕头 | sui5（林贝珊2023表3，原记 sui2，阳平） |
-| 潮州（现代府城） | 论文潮州点 sui5（原记 sui2；调查年代及具体点待核） |
+| 潮州（现代府城） | 待独立核实 |
 | 19世纪府城 | 待核 |
 | 厦门（辅助） | sûi（文）；sê（白） |
 | 泉州（辅助） | sûi（文）；sêr（白） |
@@ -713,17 +719,19 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | daam2 |
-| 澄海 | 待核 |
-| 汕头 | 待核 |
+| 澄海 | dan2（《潮语十五音》电子字典地区栏，未标文白） |
+| 汕头 | dan2（同上） |
 | 潮州（现代府城） | 待核 |
 | 19世纪府城 | 待核 |
 | 厦门（辅助） | tám（文）；táⁿ（白） |
 | 泉州（辅助） | tám（文）；táⁿ（白） |
 | 漳州（辅助） | tám（文）；táⁿ（白） |
 
-辅助汇编列潮汕通行 dan2，但未定位澄海、汕头或府城，暂不分配。dan2 与 táⁿ 都标鼻化；广州 daam2 与福建 tám 为 -m 鼻尾。潮州母语单字页仍未成功读取；另在该站「場」字的释义内查得复音词「场胆」diên5 dan2，交叉支持 dan2 的记音，但该词例未明确标注膽的调查地区，不能据场字的地域栏推填膽的地区音。
+《潮语十五音》电子字典简、繁对应页面均明确列澄海、汕头、潮州 dan2，补入前两地。其潮州栏未说明具体城区及调查年代，不作为现代府城独立实测；原始采音来源及文白标签仍待核。dan2 与 táⁿ 都标鼻化；广州 daam2 与福建 tám 为 -m 鼻尾。潮州母语单字页仍未成功读取；另在该站「場」字的释义内查得复音词「场胆」diên5 dan2，交叉支持 dan2 的记音，但该词例未明确标注膽的调查地区，不能据场字的地域栏推填膽的地区音。
 
-出处：[粤音资料集丛·膽](https://jyut.net/query?q=%E8%86%BD)（《广州话正音字典》p.438 #6025，异读另见该字条所列辞书）；[维基词典·膽（辅助）](https://en.wiktionary.org/wiki/%E8%86%BD)；[潮州母语·場（场胆词例）](https://www.mogher.com/%E5%A0%B4)。
+Fielde 1883 辞书 taⁿ 音节页明确列膽 táⁿ（胆囊、勇气义），其 t 为不送气音，ⁿ 为鼻化，支持潮拼 dan2。该历史记录不直接等同现代地区实测，暂不据此填入19世纪府城栏，待核具体取音地。
+
+出处：[潮语十五音·膽](https://m.stjxl.com/detail/detail.aspx?id=16981)；[简体入口](https://m.stjxl.com/detail/detail.aspx?id=4182)；[Fielde 1883·taⁿ](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/ta%E2%81%BF)；[粤音资料集丛·膽](https://jyut.net/query?q=%E8%86%BD)（《广州话正音字典》p.438 #6025，异读另见该字条所列辞书）；[维基词典·膽（辅助）](https://en.wiktionary.org/wiki/%E8%86%BD)；[潮州母语·場（场胆词例）](https://www.mogher.com/%E5%A0%B4)。
 
 ### 百
 
@@ -1796,7 +1804,9 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 
 另查[潮州母语·造](https://www.mogher.com/%E9%80%A0)的「听造化」词例，原注 têng3 zao6 huê3，支持 têng3 的记音及任凭义；未明确该词的地区，仍不填具体地区栏。
 
-出处：[粤音资料集丛·聽](https://jyut.net/query?q=%E8%81%BD)（《广州话正音字典》p.240 #3290）；[维基词典·聽（辅助）](https://en.wiktionary.org/wiki/%E8%81%BD)。
+Fielde 1883 原著转录在 thiaⁿ 音节页列聽 thiaⁿ（听闻义），在 theng 音节页列聽 thèng（任凭、等待义），音段及调类支持通行潮拼 tian1、têng3。原书未为这些字条分列现代澄海或汕头，也未明确标注文白；保留原记法与义项，不直接填现代或19世纪府城栏。
+
+出处：[Fielde 1883·thiaⁿ](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/thia%E2%81%BF)；[Fielde 1883·theng](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/theng)；[粤音资料集丛·聽](https://jyut.net/query?q=%E8%81%BD)（《广州话正音字典》p.240 #3290）；[维基词典·聽（辅助）](https://en.wiktionary.org/wiki/%E8%81%BD)。
 
 ### 精
 

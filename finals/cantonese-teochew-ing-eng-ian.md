@@ -14,7 +14,8 @@
 | 广州 | sing1 / seng1（相关读法） |
 | 澄海 | sêng1（文）；sian1（白） |
 | 汕头 | sêng1（文）；sian1（白） |
-| 潮州 | sêng1（文）；sian1（白）（19世纪府城记录；今府城待独立核实） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | sêng1（文）；sian1（白） |
 | 厦门 | seng（文）；siaⁿ（白） |
 | 泉州 | seng（文）；siaⁿ（白） |
 | 漳州 | seng（文）；siaⁿ（白） |
@@ -33,7 +34,8 @@
 | 广州 | ming4 / meng4（相关读法） |
 | 澄海 | mêng5（文）；mian5（白） |
 | 汕头 | mêng5（文）；mian5（白） |
-| 潮州 | mêng5（文）；mian5（白）（19世纪府城记录；今府城待独立核实） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | mêng5（文）；mian5（白） |
 | 厦门 | bêng（文）；miâ（白） |
 | 泉州 | bêng（文）；miâ（白） |
 | 漳州 | bêng（文）；miâ（白） |
@@ -52,7 +54,8 @@
 | 广州 | ming6 |
 | 澄海 | mêng6（文）；mian7（白） |
 | 汕头 | mêng6（文）；mian7（白） |
-| 潮州 | mêng6（文）；mian7（白）（19世纪府城记录；今府城待独立核实） |
+| 潮州（现代府城） | 待独立核实 |
+| 19世纪府城 | mêng6（文）；mian7（白） |
 | 厦门 | bēng（文）；miā（白） |
 | 泉州 | bēng（文）；miā（白） |
 | 漳州 | bēng（文）；miā（白） |
@@ -301,7 +304,9 @@
 
 另查[潮州母语·造](https://www.mogher.com/%E9%80%A0)的「听造化」词例，原注 têng3 zao6 huê3，支持 têng3 的记音及任凭义；未明确该词的地区，仍不填具体地区栏。
 
-出处：[粤音资料集丛·聽](https://jyut.net/query?q=%E8%81%BD)（《广州话正音字典》p.240 #3290）；[维基词典·聽（辅助）](https://en.wiktionary.org/wiki/%E8%81%BD)。
+Fielde 1883 原著转录在 thiaⁿ 音节页列聽 thiaⁿ（听闻义），在 theng 音节页列聽 thèng（任凭、等待义），音段及调类支持通行潮拼 tian1、têng3。原书未为这些字条分列现代澄海或汕头，也未明确标注文白；保留原记法与义项，不直接填现代或19世纪府城栏。
+
+出处：[Fielde 1883·thiaⁿ](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/thia%E2%81%BF)；[Fielde 1883·theng](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/theng)；[粤音资料集丛·聽](https://jyut.net/query?q=%E8%81%BD)（《广州话正音字典》p.240 #3290）；[维基词典·聽（辅助）](https://en.wiktionary.org/wiki/%E8%81%BD)。
 
 </details>
 
