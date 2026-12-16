@@ -59,6 +59,7 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | zeoi1；deoi1（雕琢、冠名、钟纽；《粤语同音字典》p.27） |
+| 台山（台城，辅助） | zui1 [t͡sui³³]（原站台城记音） |
 | 澄海 | dui1 |
 | 汕头 | dui1 |
 | 潮州（现代府城） | 待独立核实 |
@@ -68,6 +69,8 @@
 | 漳州（辅助） | tui |
 
 常用追赶义：粤拼 z [ts] 与潮拼 d / POJ t [t] 有真实差异；潮拼 dui 与 POJ tui 音段对应。古义 deoi1 不替代常用推荐音。
+
+**莞城、台城复核（辅助）：** [维基词典·追（各地读音栏）](https://en.wiktionary.org/wiki/%E8%BF%BD#Pronunciation)明确列出台城的拼音和 IPA。台城 z 为不送气塞擦音，ui 与广州 eoi 不同。 原始地方辞书及文白标签待复核，不由相邻地区推填。
 
 出处：[粤音资料集丛·追](https://jyut.net/query?q=%E8%BF%BD)（《广州话正音字典》p.151 #2077）；[潮州母语·追](https://www.mogher.com/%E8%BF%BD)；[维基词典·追（辅助）](https://en.wiktionary.org/wiki/%E8%BF%BD)。
 
@@ -79,6 +82,7 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | seoi4 |
+| 台山（台城，辅助） | sui3 [sui²²]（原站台城记音） |
 | 澄海 | sui5 |
 | 汕头 | sui5 |
 | 潮州（现代府城） | 待独立核实 |
@@ -88,6 +92,8 @@
 | 漳州（辅助） | sûi（文）；choa̍h、chôa（疑问代词义，另列词源） |
 
 潮拼 sui 与 POJ sûi 音段对应；漳州疑问代词读法另列，不强定为白读或训读。辅助字典另列台湾 chûi，不能直接外推泉厦漳。
+
+**莞城、台城复核（辅助）：** [维基词典·誰（各地读音栏）](https://en.wiktionary.org/wiki/%E8%AA%B0#Pronunciation)明确列出台城的拼音和 IPA。台城调号3在此对应原站音高22；不是广州粤拼第三声。单字读音不等于当地日常疑问代词用法。 原始地方辞书及文白标签待复核，不由相邻地区推填。
 
 出处：[粤音资料集丛·誰](https://jyut.net/query?q=%E8%AA%B0)（《广州话正音字典》p.32 #0372）；[潮州母语·谁](https://www.mogher.com/%E8%B0%81)；[维基词典·誰（辅助）](https://en.wiktionary.org/wiki/%E8%AA%B0)。
 
@@ -209,6 +215,8 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | heoi3（建议音）；heoi2（距离，《广州话标准音字汇》p.19；舍弃，《粤语同音字典》增订本 p.139 #04852） |
+| 东莞（莞城，辅助） | hui3 [hui³²]（原站 Jyutping++） |
+| 台山（台城，辅助） | hui1 [hui³³]（原站台城记音） |
 | 南宁（白话） | hyu3 [hyː³³] |
 | 澄海 | ke3（文、白） |
 | 汕头 | ke3（文、白） |
@@ -221,6 +229,8 @@
 潮阳 ku3（文、白），特定前往语境另 ka3。粤拼 h 与潮拼 k 的声母不同，潮拼 ke 的 e 为 [ɯ]；泉州 khìr 为 [kʰɯ]，与澄海、汕头 ke3 音段相应，但调值独立比较。
 
 **其他粤语地方音：** [《南宁白话小册子》2.2 字音对比](https://leimaau.github.io/book/chapter2/section2.2.html)韵母对比第5项；y 为圆唇高前元音，不是 eoi。
+
+**莞城、台城复核（辅助）：** [维基词典·去（各地读音栏）](https://en.wiktionary.org/wiki/%E5%8E%BB#Pronunciation)明确列出莞城、台城的拼音和 IPA。莞城、台城均为 hui，南宁 hyu3 则是单元音 [y]；各地调号独立。 原始地方辞书及文白标签待复核，不由相邻地区推填。
 
 出处：[粤音资料集丛·去](https://jyut.net/query?q=%E5%8E%BB)（《广州话正音字典》p.76 #0965）；[潮州母语·去](https://www.mogher.com/%E5%8E%BB)；[维基词典·去（辅助）](https://en.wiktionary.org/wiki/%E5%8E%BB)。
 
@@ -252,6 +262,8 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | geoi2（建议音） |
+| 东莞（莞城，辅助） | gui2 [kui³⁵]（原站 Jyutping++） |
+| 台山（台城，辅助） | gui2 [kui⁵⁵]（原站台城记音） |
 | 南宁（白话） | gyu2 [kyː³⁵] |
 | 澄海 | ge2（文） |
 | 汕头 | ge2（文） |
@@ -265,6 +277,8 @@
 
 **其他粤语地方音：** [《南宁白话小册子》2.2 字音对比](https://leimaau.github.io/book/chapter2/section2.2.html)韵母对比第5项。
 
+**莞城、台城复核（辅助）：** [维基词典·舉（各地读音栏）](https://en.wiktionary.org/wiki/%E8%88%89#Pronunciation)明确列出莞城、台城的拼音和 IPA。莞城及台城均记 gui2，但原站调值分别为35和55；与南宁 gyu2 有实际韵母差异。 原始地方辞书及文白标签待复核，不由相邻地区推填。
+
 出处：[粤音资料集丛·舉](https://jyut.net/query?q=%E8%88%89)（《广州话正音字典》p.2 #0012）；[潮州母语·舉](https://www.mogher.com/%E4%B8%BE)；[维基词典·舉（辅助）](https://en.wiktionary.org/wiki/%E8%88%89)。
 
 </details>
@@ -275,6 +289,8 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | deoi3（建议音）；deoi2（楹联俗称，《粤语同音字典》增订本 p.70 #02393） |
+| 东莞（莞城，辅助） | dui3 [tui³²]（原站 Jyutping++） |
+| 台山（台城，辅助） | ui1 [ui³³]（原站台城记音） |
 | 南宁（白话） | dui3 [tuːi³³] |
 | 澄海 | dui3（未标层次） |
 | 汕头 | dui3（未标层次） |
@@ -288,6 +304,8 @@
 
 **其他粤语地方音：** [《南宁白话小册子》2.2 字音对比](https://leimaau.github.io/book/chapter2/section2.2.html)韵母对比第5项；与舉的 y 不同。
 
+**莞城、台城复核（辅助）：** [维基词典·對（各地读音栏）](https://en.wiktionary.org/wiki/%E5%B0%8D#Pronunciation)明确列出莞城、台城的拼音和 IPA。台城 ui1 为零声母，不据广州 d 或莞城 d 补写声母。 原始地方辞书及文白标签待复核，不由相邻地区推填。
+
 出处：[粤音资料集丛·對](https://jyut.net/query?q=%E5%B0%8D)（《广州话正音字典》p.200 #2819）；[潮州母语·對](https://www.mogher.com/jpn/%E5%AF%B9)；[维基词典·對（辅助）](https://en.wiktionary.org/wiki/%E5%B0%8D)。
 
 </details>
@@ -298,6 +316,8 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | teoi3（建议音） |
+| 东莞（莞城，辅助） | tui3 [tʰui³²]（原站 Jyutping++） |
+| 台山（台城，辅助） | hui1 [hui³³]（原站台城记音） |
 | 澄海 | to3（文） |
 | 汕头 | to3（文） |
 | 潮州（现代府城） | 待独立核实 |
@@ -307,6 +327,8 @@
 | 漳州（辅助） | thòe（文）；thè（白） |
 
 粤拼 eoi 与潮拼 o、POJ oe/e/er 不同。POJ thòe=台罗 thuè；泉州 thèr 的 er 为元音 [ə]，不是 r 韵尾。潮州母语仅列 to3 文读，不据福建白读补造。
+
+**莞城、台城复核（辅助）：** [维基词典·退（各地读音栏）](https://en.wiktionary.org/wiki/%E9%80%80#Pronunciation)明确列出莞城、台城的拼音和 IPA。台城 hui1 与本批去字所录音相同，莞城则有送气塞音 tʰ；不把不同声母视为拼写差异。 原始地方辞书及文白标签待复核，不由相邻地区推填。
 
 出处：[粤音资料集丛·退](https://jyut.net/query?q=%E9%80%80)（《广州话正音字典》p.151 #2081）；[潮州母语·退](https://www.mogher.com/%E9%80%80)；[维基词典·退（辅助）](https://en.wiktionary.org/wiki/%E9%80%80)。
 
@@ -318,6 +340,8 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | seoi3（建议音） |
+| 东莞（莞城，辅助） | sui3 [sui³²]（原站 Jyutping++） |
+| 台山（台城，辅助） | lhui1 [ɬui³³]；lhui4 [ɬui²¹]（原站台城记音） |
 | 南宁（白话） | slui3 [ɬuːi³³] |
 | 澄海 | cui3（未标层次） |
 | 汕头 | cui3（未标层次） |
@@ -331,6 +355,8 @@
 
 **其他粤语地方音：** [《南宁白话小册子》2.2 字音对比](https://leimaau.github.io/book/chapter2/section2.2.html)韵母对比第5项；sl 表清边擦音 [ɬ]，并非广州 s 的同一表记。
 
+**莞城、台城复核（辅助）：** [维基词典·碎（各地读音栏）](https://en.wiktionary.org/wiki/%E7%A2%8E#Pronunciation)明确列出莞城、台城的拼音和 IPA。台城 lh=[ɬ]，与南宁 sl 所表音段相应；台城两调异读的具体义项原表未详，不擅判文白。 原始地方辞书及文白标签待复核，不由相邻地区推填。
+
 出处：[粤音资料集丛·碎](https://jyut.net/query?q=%E7%A2%8E)（《广州话正音字典》p.478 #6599）；[潮州母语·碎](https://www.mogher.com/%E7%A2%8E)；[维基词典·碎（辅助）](https://en.wiktionary.org/wiki/%E7%A2%8E)。
 
 </details>
@@ -341,6 +367,8 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | zeoi6（建议音） |
+| 东莞（莞城，辅助） | zui3 [t͡sui³²]（原站 Jyutping++） |
+| 台山（台城，辅助） | dui5 [tui³²]（原站台城记音） |
 | 澄海 | zuê6（文） |
 | 汕头 | zuê6（文） |
 | 潮州（现代府城） | 待独立核实 |
@@ -350,6 +378,8 @@
 | 漳州（辅助） | chōe（文）；chē（白） |
 
 潮拼 zuê 与 POJ choe、台罗 tsue 音段 [tsue] 相应。辅助资料另列潮汕 zo6（得罪义），未定位地方，不补填。泉州 chěr 的 er 为 [ə]，与厦漳 chē [e] 有实际差异；保留泉州原调号。
+
+**莞城、台城复核（辅助）：** [维基词典·罪（各地读音栏）](https://en.wiktionary.org/wiki/%E7%BD%AA#Pronunciation)明确列出莞城、台城的拼音和 IPA。台城 dui5 与莞城 zui3 的声母为 [t] 与 [t͡s]，是真实音段差异；原站调号不同但调值均32。 原始地方辞书及文白标签待复核，不由相邻地区推填。
 
 出处：[粤音资料集丛·罪](https://jyut.net/query?q=%E7%BD%AA)（《广州话正音字典》p.494 #6829）；[潮州母语·罪](https://www.mogher.com/%E7%BD%AA)；[维基词典·罪（辅助）](https://en.wiktionary.org/wiki/%E7%BD%AA)。
 
