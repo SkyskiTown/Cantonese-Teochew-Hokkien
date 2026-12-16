@@ -79,6 +79,7 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | oi3（推荐）；ngoi3（《广州话标准音字汇》p.56 又读） |
+| 梧州（市区，辅助） | [ʔɔi]（调值未列） |
 | 东莞（莞城，辅助） | wi3 [vi³²]（原站 Jyutping++） |
 | 台山（台城，辅助） | oi1 [ᵘɔi³³]（原站台城记音） |
 | 南宁（白话） | oi3 [ɔːi³³] |
@@ -95,6 +96,8 @@
 **其他粤语地方音：** [《南宁白话小册子》2.2 字音对比](https://leimaau.github.io/book/chapter2/section2.2.html)声母对比第2项；南宁零声母。
 
 **地方粤音续查：** [维基词典·愛（辅助地区栏）](https://en.wiktionary.org/wiki/%E6%84%9B#Pronunciation)，明确列相应地区的原记音和 IPA，原始地方辞书仍待复核。莞城 w 的实际音值为 [v]，台城 oi 的原站 IPA 带 [ᵘ]；不把拼写当作相同音值。
+
+**广西粤语补证：** [百度百科·梧州话](https://bkso.baidu.com/item/%E6%A2%A7%E5%B7%9E%E8%AF%9D/15279262)「梧州粤语音系」声母比较②列爱与外对举。 梧州百科为二手音系汇编，未取得其所引原始地方辞书，不能当作独立实测。
 
 出处：[粤音资料集丛·愛](https://jyut.net/query?q=%E6%84%9B)（《广州话正音字典》p.434 #5971）；[潮州母语·爱](https://www.mogher.com/%E7%88%B1)；[维基词典·愛（辅助）](https://en.wiktionary.org/wiki/%E6%84%9B)。
 
@@ -186,6 +189,7 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | haai4 |
+| 北流（李芒2016） | [hai³²]（文字转录清晰；原图待核） |
 | 东莞（莞城，辅助） | haai4 [hai²¹]（原站 Jyutping++） |
 | 台山（台城，辅助） | hai3 [hai²²]（原站台城记音） |
 | 澄海 | oi5（未标层次） |
@@ -201,6 +205,8 @@
 另查[吳瑞文（2017），《從比較閩語的觀點論南朝江東方言蟹攝二等開口字的擬測》](https://www.ling.sinica.edu.tw/upload/researcher_manager_result/97e7ea5f3a7ab6c7e655cfcfd1449f1f.pdf#page=10)，《聲韻論叢》第19輯，p.72 表1、註12：论文表1列泉州 ue2、漳州 e2、汕头 oi2，支持原表白话字 ôe / ê 及潮拼 oi5 的音段对应。原表论文调号不直接转换为潮拼。
 
 **地方粤音续查：** [维基词典·鞋（辅助地区栏）](https://en.wiktionary.org/wiki/%E9%9E%8B#Pronunciation)，明确列相应地区的原记音和 IPA，原始地方辞书仍待复核。莞城与台城均为 [hai]，调值不同。
+
+**广西粤语补证：** [李芒（2016）《北流话和玉林话语音的主要差异》](https://wzfx.cbpt.cnki.net/portal/journal/portal/client/paper/81e2034740138fa17c46c535c446f1fa)，[在线文字转录](https://www.scribd.com/document/722112678/%E5%8C%97%E6%B5%81%E8%AF%9D%E5%92%8C%E7%8E%89%E6%9E%97%E8%AF%9D%E8%AF%AD%E9%9F%B3%E7%9A%84%E4%B8%BB%E8%A6%81%E5%B7%AE%E5%BC%82-%E6%9D%8E%E8%8A%92)第97页声母对比第2项及第98页韵母表第3行均列北流 hai32；玉林例字韵腹转录乱码，只在说明保留其零声母线索，不填完整音。 期刊官网已核实书目，正文来自在线文字转录，原页未复核。
 
 出处：[粤音资料集丛·鞋](https://jyut.net/query?q=%E9%9E%8B)（《广州话正音字典》p.628 #8618）；[潮州母语·鞋](https://www.mogher.com/%E9%9E%8B)；[维基词典·鞋（辅助）](https://en.wiktionary.org/wiki/%E9%9E%8B)。
 

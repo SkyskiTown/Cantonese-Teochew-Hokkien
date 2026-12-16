@@ -92,6 +92,7 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | sek6；daam3（旧计量单位又读） |
+| 南宁（白话） | sek6 [ʃɛːk̚²²] |
 | 澄海 | ziêh8（白）；dan3（容量单位）；siêh8（石榴） |
 | 汕头 | zioh8（白）；dan3（容量单位）；sioh8（石榴） |
 | 潮州（现代府城） | ziêh8（白）；sig8（文）；siêh8（石榴，均辅助汇编） |
@@ -101,6 +102,8 @@
 | 漳州（辅助） | se̍k（文）；chio̍h（白）；siā（限词） |
 
 潮拼 z=POJ ch=台罗 ts [ts]；-h=[ʔ]。潮拼 ziêh 与 zioh 的韵腹有别，汕头 zioh 与福建 chio̍h 基本音段相应。福建文读 se̍k=台罗 si̍k，泉州另有 si̍t、sia̍k；不可混作同音。辅助汇编另列揭阳 sêg8 文读；不据此补写澄海或汕头文读。
+
+**广西粤语补证：** [《南宁白话小册子》2.2](https://leimaau.github.io/book/chapter2/section2.2.html)韵母比较第8项的梗摄三四等表直接列石，原文称白读；保留 -k 韵尾。
 
 出处：[粤音资料集丛·石](https://jyut.net/query?q=%E7%9F%B3)（《广州话正音字典》p.474 #6527）；[潮州母语·石](https://www.mogher.com/%E7%9F%B3)；[维基词典·石（辅助）](https://en.wiktionary.org/wiki/%E7%9F%B3)。
 
