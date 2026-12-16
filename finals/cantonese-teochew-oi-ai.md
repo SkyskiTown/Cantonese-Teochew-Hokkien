@@ -79,6 +79,8 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | oi3（推荐）；ngoi3（《广州话标准音字汇》p.56 又读） |
+| 东莞（莞城，辅助） | wi3 [vi³²]（原站 Jyutping++） |
+| 台山（台城，辅助） | oi1 [ᵘɔi³³]（原站台城记音） |
 | 南宁（白话） | oi3 [ɔːi³³] |
 | 澄海 | ain3（白） |
 | 汕头 | ain3（白） |
@@ -91,6 +93,8 @@
 潮拼 ain 的 n 标鼻化，不是鼻尾；福建 ài 不鼻化。潮汕爱好与想要义均见 ain3，福建欲义用词须另查。
 
 **其他粤语地方音：** [《南宁白话小册子》2.2 字音对比](https://leimaau.github.io/book/chapter2/section2.2.html)声母对比第2项；南宁零声母。
+
+**地方粤音续查：** [维基词典·愛（辅助地区栏）](https://en.wiktionary.org/wiki/%E6%84%9B#Pronunciation)，明确列相应地区的原记音和 IPA，原始地方辞书仍待复核。莞城 w 的实际音值为 [v]，台城 oi 的原站 IPA 带 [ᵘ]；不把拼写当作相同音值。
 
 出处：[粤音资料集丛·愛](https://jyut.net/query?q=%E6%84%9B)（《广州话正音字典》p.434 #5971）；[潮州母语·爱](https://www.mogher.com/%E7%88%B1)；[维基词典·愛（辅助）](https://en.wiktionary.org/wiki/%E6%84%9B)。
 
@@ -182,6 +186,8 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | haai4 |
+| 东莞（莞城，辅助） | haai4 [hai²¹]（原站 Jyutping++） |
+| 台山（台城，辅助） | hai3 [hai²²]（原站台城记音） |
 | 澄海 | oi5（未标层次） |
 | 汕头 | oi5（未标层次） |
 | 潮州（现代府城） | 待独立核实 |
@@ -193,6 +199,8 @@
 粤拼 haai4 有 [h]，潮拼 oi5 无声母；厦泉 POJ ôe=台罗 uê [ue]，漳州 ê [e]。辅助汇编另列雷州 hai5，不当作潮汕文读。街与鞋均可支持广州 aai 对潮拼 oi 的对应观察，但不能推广至全部佳韵字。
 
 另查[吳瑞文（2017），《從比較閩語的觀點論南朝江東方言蟹攝二等開口字的擬測》](https://www.ling.sinica.edu.tw/upload/researcher_manager_result/97e7ea5f3a7ab6c7e655cfcfd1449f1f.pdf#page=10)，《聲韻論叢》第19輯，p.72 表1、註12：论文表1列泉州 ue2、漳州 e2、汕头 oi2，支持原表白话字 ôe / ê 及潮拼 oi5 的音段对应。原表论文调号不直接转换为潮拼。
+
+**地方粤音续查：** [维基词典·鞋（辅助地区栏）](https://en.wiktionary.org/wiki/%E9%9E%8B#Pronunciation)，明确列相应地区的原记音和 IPA，原始地方辞书仍待复核。莞城与台城均为 [hai]，调值不同。
 
 出处：[粤音资料集丛·鞋](https://jyut.net/query?q=%E9%9E%8B)（《广州话正音字典》p.628 #8618）；[潮州母语·鞋](https://www.mogher.com/%E9%9E%8B)；[维基词典·鞋（辅助）](https://en.wiktionary.org/wiki/%E9%9E%8B)。
 

@@ -213,6 +213,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | sing1 / seng1（相关读法） |
+| 东莞（莞城，辅助） | seang1 [səŋ²¹³]；soeng1 [søŋ²¹³]（原站 Jyutping++） |
+| 台山（台城，辅助） | sen1 [sen³³]；siang1 [siaŋ³³]（原站台城记音） |
 | 澄海 | sêng1（文）；sian1（白） |
 | 汕头 | sêng1（文）；sian1（白） |
 | 潮州（现代府城） | 待独立核实 |
@@ -223,6 +225,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 
 潮拼 sian 的 n 是鼻化标记，与 POJ siaⁿ、台罗 siann 对应；不是鼻尾 [n]。POJ seng=台罗 sing；潮拼 sêng 与 POJ seng 的实际韵腹可能不同，不能视为完全同音。
 
+**地方粤音续查：** [维基词典·聲（辅助地区栏）](https://en.wiktionary.org/wiki/%E8%81%B2#Pronunciation)，明确列相应地区的原记音和 IPA，原始地方辞书仍待复核。台城 siang1 与潮汕 ian 的区别是实际鼻尾 [ŋ] 与鼻化；另有 sen1。原站仅明确标广州 sing/seng 的文白，不将该标签套给台城或莞城。
+
 出处：[潮州母语·声](https://www.mogher.com/%E5%A3%B0)；[维基词典·聲（各地读音栏）](https://en.wiktionary.org/wiki/%E8%81%B2)。
 
 ### 名
@@ -230,6 +234,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | ming4 / meng4（相关读法） |
+| 中山（石岐） | [miaŋ⁵¹]（白） |
+| 珠海（前山） | [miaŋ²¹]（白） |
 | 澄海 | mêng5（文）；mian5（白） |
 | 汕头 | mêng5（文）；mian5（白） |
 | 潮州（现代府城） | 待独立核实 |
@@ -240,6 +246,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 
 潮拼 mian 与 POJ miâ 均为鼻化韵；POJ 在 m 后可隐含鼻化。文读 POJ bêng=台罗 bîng；b=[b] 与潮拼 m=[m] 为真实声母差异。
 
+**地方粤音续查：** [甘于恩《香山片粤语的分布、特点及其内部差异》](https://www.10100.com/article/38123492)，二（一）表7原表图（[表7](https://cdn.10100.com/content/20251130/adda9ac3-6c34-41ed-85e6-9f8b7ffe1884_900x_wm.png)）。表7明确标白读。原表 [ŋ] 是实在鼻尾，不等于潮拼 mian 的鼻化 n。
+
 出处：[潮州母语·名](https://www.mogher.com/%E5%90%8D)；[维基词典·名（各地读音栏）](https://en.wiktionary.org/wiki/%E5%90%8D)。
 
 ### 命
@@ -247,6 +255,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | ming6 |
+| 中山（石岐） | [miaŋ³³]（白） |
+| 珠海（前山） | [miaŋ³³]（白） |
 | 澄海 | mêng6（文）；mian7（白） |
 | 汕头 | mêng6（文）；mian7（白） |
 | 潮州（现代府城） | 待独立核实 |
@@ -256,6 +266,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 漳州 | bēng（文）；miā（白） |
 
 潮拼 mian 与 POJ miā 均为鼻化韵；POJ bēng=台罗 bīng，文读 b 与潮拼 m 是真实声母差别。文白调类分开。
+
+**地方粤音续查：** [甘于恩《香山片粤语的分布、特点及其内部差异》](https://www.10100.com/article/38123492)，二（一）表7原表图（[表7](https://cdn.10100.com/content/20251130/adda9ac3-6c34-41ed-85e6-9f8b7ffe1884_900x_wm.png)）。表7明确标白读，两地均为 iaŋ，与潮汕 mian 鼻化不同。
 
 出处：[潮州母语·命](https://www.mogher.com/%E5%91%BD)；[维基词典·命（各地读音栏）](https://en.wiktionary.org/wiki/%E5%91%BD)。
 
@@ -389,6 +401,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | oi3（推荐）；ngoi3（《广州话标准音字汇》p.56 又读） |
+| 东莞（莞城，辅助） | wi3 [vi³²]（原站 Jyutping++） |
+| 台山（台城，辅助） | oi1 [ᵘɔi³³]（原站台城记音） |
 | 南宁（白话） | oi3 [ɔːi³³] |
 | 澄海 | ain3（白） |
 | 汕头 | ain3（白） |
@@ -401,6 +415,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 潮拼 ain 的 n 标鼻化，不是鼻尾；福建 ài 不鼻化。潮汕爱好与想要义均见 ain3，福建欲义用词须另查。
 
 **其他粤语地方音：** [《南宁白话小册子》2.2 字音对比](https://leimaau.github.io/book/chapter2/section2.2.html)声母对比第2项；南宁零声母。
+
+**地方粤音续查：** [维基词典·愛（辅助地区栏）](https://en.wiktionary.org/wiki/%E6%84%9B#Pronunciation)，明确列相应地区的原记音和 IPA，原始地方辞书仍待复核。莞城 w 的实际音值为 [v]，台城 oi 的原站 IPA 带 [ᵘ]；不把拼写当作相同音值。
 
 出处：[粤音资料集丛·愛](https://jyut.net/query?q=%E6%84%9B)（《广州话正音字典》p.434 #5971）；[潮州母语·爱](https://www.mogher.com/%E7%88%B1)；[维基词典·愛（辅助）](https://en.wiktionary.org/wiki/%E6%84%9B)。
 
@@ -469,6 +485,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | seoi4（建议读音）；coi4（1947年《The Student’s Cantonese-English Dictionary》p.731，义项待查） |
+| 中山（石岐） | [sœy⁵¹] |
+| 珠海（前山） | [sœy²¹] |
 | 澄海 | 待核 |
 | 汕头 | sui5（林贝珊2023表3，原记 sui2，阳平） |
 | 潮州（现代府城） | 待独立核实 |
@@ -480,6 +498,8 @@ POJ góa=台罗 guá，音段 [ɡua]；POJ g=潮拼 gh=[ɡ]，不同于潮拼 g=
 潮汕辅助汇编列 sui5、suê5，后者用于萎蔫、无精打采等义，未明确分配至澄海、汕头或府城，不能直接填入各地。潮州母语字条仍未成功取得；另据林贝珊（2023）表3（p.15），汕头、潮州均列 sui2（阳平），换成潮拼调类为 sui5。论文发表年不等于采音年，潮州点的具体年代和地点仍需核实。该论文p.16另列厦门 sui2/se2，表3列泉州 sui2/sə2、se2（部分词义）、漳州 sui2/sue2；支持现有福建韵母差异。论文调号体系见p.11脚注1，不可直接当潮拼或白话字调号。POJ sôe = 台罗 suê，韵母 [ue]；sêr 为 [sə] 音节，sê 为 [se]，是真实地区差异。注意维基词典的 tui2 属莆仙语栏，不是潮拼。
 
 另核[Fielde 1883·sui 在线转录](https://en.wikisource.org/wiki/Dictionary_of_the_Swatow_dialect/sui)，列垂 sûi（悬垂、滴落义），支持历史潮语 sui5 的音段与调类；[闽南语书写·潮州话同音字表（beta，2025-06-22）](https://hokkien-writing.github.io/teochew_homophone_list/)的 ui 韵亦列⑤ sûi 垂。两者均未给出本项目所需的澄城镇或府城单点证据，不补这两地格子。
+
+**地方粤音续查：** [甘于恩《香山片粤语的分布、特点及其内部差异》](https://www.10100.com/article/38123492)，二（一）表5原表图（[表5](https://cdn.10100.com/content/20251130/031d8eb9-210d-4529-aa2f-5dd128febd76_900x_wm.png)）。表5两地均为 œy，韵母与退的 ui 不同。
 
 出处：[粤音资料集丛·垂](https://jyut.net/query?q=%E5%9E%82)（《广州话正音字典》p.15 #0146）；[维基词典·垂（辅助）](https://en.wiktionary.org/wiki/%E5%9E%82)；[林贝珊（2023），《论〈切韵〉支之脂微在闽南方言中的音韵层次》](https://cl.site.nthu.edu.tw/var/file/401/1401/img/637137521.pdf)，第11、15–16页。
 
@@ -1465,6 +1485,9 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | gou1 |
+| 东莞（莞城，辅助） | gou1 [kɔu²¹³]（原站 Jyutping++） |
+| 台山（台城，辅助） | gau1 [kau³³]；gau2 [kau⁵⁵]（上高）（原站台城记音） |
+| 阳江（江城，辅助） | gou1 [kou³³]（原站 Jyutping++） |
 | 澄海 | gao1（文）；go1（姓） |
 | 汕头 | gao1（文）；go1（姓） |
 | 潮州（现代府城） | 待独立核实 |
@@ -1474,6 +1497,8 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 | 漳州（辅助） | kau（白）；ko（文，含姓） |
 
 潮拼 g=POJ k=[k]，潮拼 ao 与 POJ au 表 [au]；粤拼 ou 与之不同。泉州 POJ ko͘=台罗 koo，[ɔ] 与 ko [o] 有别。原站 gao1 标文，福建 kau 标白；保留各来源标签。另有高写作悬的方言词，属于不同词源，暂不纳入此条同源文白对照。
+
+**地方粤音续查：** [维基词典·高（辅助地区栏）](https://en.wiktionary.org/wiki/%E9%AB%98#Pronunciation)，明确列相应地区的原记音和 IPA，原始地方辞书仍待复核。台城 gau2 限原站所举「上高」；阳江 [kou] 与莞城 [kɔu]、台城 [kau] 的韵腹不同。
 
 出处：[粤音资料集丛·高](https://jyut.net/query?q=%E9%AB%98)（《广州话正音字典》p.20 #0209）；[潮州母语·高](https://www.mogher.com/%E9%AB%98)；[维基词典·高（辅助）](https://en.wiktionary.org/wiki/%E9%AB%98)。
 
@@ -1486,6 +1511,8 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | mou4 |
+| 东莞（莞城，辅助） | mou4 [mɔu²¹]（原站 Jyutping++） |
+| 台山（台城，辅助） | mau3 [ᵐbau²²]；mau2 [ᵐbau⁵⁵]（霉菌义）（原站台城记音） |
 | 澄海 | mo5；mao5（原站未标文白） |
 | 汕头 | mo5；mao5（原站未标文白） |
 | 潮州（现代府城） | 待独立核实 |
@@ -1496,6 +1523,8 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 
 潮州母语六地均列 mo5、mao5，不区分文白；辅助汇编标 mo5 白、mao5 文，暂不替各地区添加标签。POJ mô͘=台罗 môo，辅助音标 [mɔ̃]；mâu 为鼻化双元音；mn̂g 为成音节鼻音类。漳浦另有 mn̂g，不据此补写漳州城区。粤拼 ou 与潮拼 o、ao 为不同韵母。
 
+**地方粤音续查：** [维基词典·毛（辅助地区栏）](https://en.wiktionary.org/wiki/%E6%AF%9B#Pronunciation)，明确列相应地区的原记音和 IPA，原始地方辞书仍待复核。原站台城 m 对应 IPA [ᵐb]，mau2 用于霉菌义。
+
 出处：[粤音资料集丛·毛](https://jyut.net/query?q=%E6%AF%9B)（《广州话正音字典》p.426 #5877）；[潮州母语·毛](https://www.mogher.com/%E6%AF%9B)；[维基词典·毛（辅助）](https://en.wiktionary.org/wiki/%E6%AF%9B)。
 
 ### 刀
@@ -1503,6 +1532,8 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | dou1 |
+| 东莞（莞城，辅助） | dou1 [tɔu²¹³]（原站 Jyutping++） |
+| 台山（台城，辅助） | au1* [au³³⁻³³⁵]；au1 [au³³]（原站台城记音） |
 | 澄海 | do1（文） |
 | 汕头 | do1（文） |
 | 潮州（现代府城） | 待独立核实 |
@@ -1513,6 +1544,8 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 
 粤拼 d、潮拼 d 与 POJ t 均为不送气 [t]；粤拼 ou 与潮拼 o、POJ o 不同。潮州母语标文，福建汇编未标层次。辅助汇编所列 dao1 属雷州栏，不纳入潮汕地域。简中入口失败，繁中及日语入口成功。
 
+**地方粤音续查：** [维基词典·刀（辅助地区栏）](https://en.wiktionary.org/wiki/%E5%88%80#Pronunciation)，明确列相应地区的原记音和 IPA，原始地方辞书仍待复核。台城零声母；星号及变调原样保留，不统一为广州调号。
+
 出处：[粤音资料集丛·刀](https://jyut.net/query?q=%E5%88%80)（《广州话正音字典》p.90 #1163）；[潮州母语·刀](https://www.mogher.com/hk/%E5%88%80)；[维基词典·刀（辅助）](https://en.wiktionary.org/wiki/%E5%88%80)。
 
 ### 到
@@ -1520,6 +1553,8 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | dou3 |
+| 东莞（莞城，辅助） | dou3 [tɔu³²]（原站 Jyutping++） |
+| 台山（台城，辅助） | au1 [au³³]（原站台城记音） |
 | 澄海 | gao3（未标层次） |
 | 汕头 | gao3（未标层次） |
 | 潮州（现代府城） | 待独立核实 |
@@ -1530,6 +1565,8 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 
 潮州母语明确六地 gao3，辅助汇编另列通行 dao3，但未给对应地区；保留来源分歧，不用 dao3 替换具体地域记录。gao3 的 [k] 与粤拼 d、POJ t 的 [t] 不同；是否同源须另作词源考证。POJ tò͘=台罗 tòo，tàu 白读限特定词（如到底）。
 
+**地方粤音续查：** [维基词典·到（辅助地区栏）](https://en.wiktionary.org/wiki/%E5%88%B0#Pronunciation)，明确列相应地区的原记音和 IPA，原始地方辞书仍待复核。台城 au1 与刀的本调记录相同，均零声母。
+
 出处：[粤音资料集丛·到](https://jyut.net/query?q=%E5%88%B0)（《广州话正音字典》p.45 #0534）；[潮州母语·到](https://www.mogher.com/%E5%88%B0)；[维基词典·到（辅助）](https://en.wiktionary.org/wiki/%E5%88%B0)。
 
 ### 鞋
@@ -1537,6 +1574,8 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | haai4 |
+| 东莞（莞城，辅助） | haai4 [hai²¹]（原站 Jyutping++） |
+| 台山（台城，辅助） | hai3 [hai²²]（原站台城记音） |
 | 澄海 | oi5（未标层次） |
 | 汕头 | oi5（未标层次） |
 | 潮州（现代府城） | 待独立核实 |
@@ -1548,6 +1587,8 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 粤拼 haai4 有 [h]，潮拼 oi5 无声母；厦泉 POJ ôe=台罗 uê [ue]，漳州 ê [e]。辅助汇编另列雷州 hai5，不当作潮汕文读。街与鞋均可支持广州 aai 对潮拼 oi 的对应观察，但不能推广至全部佳韵字。
 
 另查[吳瑞文（2017），《從比較閩語的觀點論南朝江東方言蟹攝二等開口字的擬測》](https://www.ling.sinica.edu.tw/upload/researcher_manager_result/97e7ea5f3a7ab6c7e655cfcfd1449f1f.pdf#page=10)，《聲韻論叢》第19輯，p.72 表1、註12：论文表1列泉州 ue2、漳州 e2、汕头 oi2，支持原表白话字 ôe / ê 及潮拼 oi5 的音段对应。原表论文调号不直接转换为潮拼。
+
+**地方粤音续查：** [维基词典·鞋（辅助地区栏）](https://en.wiktionary.org/wiki/%E9%9E%8B#Pronunciation)，明确列相应地区的原记音和 IPA，原始地方辞书仍待复核。莞城与台城均为 [hai]，调值不同。
 
 出处：[粤音资料集丛·鞋](https://jyut.net/query?q=%E9%9E%8B)（《广州话正音字典》p.628 #8618）；[潮州母语·鞋](https://www.mogher.com/%E9%9E%8B)；[维基词典·鞋（辅助）](https://en.wiktionary.org/wiki/%E9%9E%8B)。
 
@@ -1769,6 +1810,8 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | beng6（建议读音）；bing6（又读） |
+| 中山（石岐） | [piaŋ³³] |
+| 珠海（前山） | [piaŋ³³] |
 | 澄海 | bên7（未标文白） |
 | 汕头 | bên7（未标文白） |
 | 潮州（现代府城） | 待独立核实 |
@@ -1778,6 +1821,8 @@ POJ lêng=台罗 lîng；辅助音标厦泉漳 [liɪŋ] 与潮拼 lêng 的 [le�
 | 漳州（辅助） | pēng（文）；pēⁿ（白） |
 
 潮拼 b=POJ p，为不送气清塞音。厦泉白读 [pĩ]，漳州 [pɛ̃]；潮拼 bên 的辅助音标 [pẽ]，与 POJ pēng 的鼻尾韵不同。原站未标文白，不强行添加。
+
+**地方粤音续查：** [甘于恩《香山片粤语的分布、特点及其内部差异》](https://www.10100.com/article/38123492)，二（一）表7原表图（[表7](https://cdn.10100.com/content/20251130/adda9ac3-6c34-41ed-85e6-9f8b7ffe1884_900x_wm.png)）。表7未标白读，不另加文白层次。石岐与前山均列 iaŋ。
 
 出处：[粤音资料集丛·病](https://jyut.net/query?q=%E7%97%85)（《广州话正音字典》p.462 #6340）；[潮州母语·病](https://www.mogher.com/%E7%97%85)；[维基词典·病（辅助）](https://en.wiktionary.org/wiki/%E7%97%85)。
 
@@ -2065,6 +2110,8 @@ Fielde 1883 原著转录在 thiaⁿ 音节页列聽 thiaⁿ（听闻义），在
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | teoi3（建议音） |
+| 中山（石岐） | [tʰui³³] |
+| 珠海（前山） | [tʰui³³] |
 | 东莞（莞城，辅助） | tui3 [tʰui³²]（原站 Jyutping++） |
 | 台山（台城，辅助） | hui1 [hui³³]（原站台城记音） |
 | 澄海 | to3（文） |
@@ -2078,6 +2125,8 @@ Fielde 1883 原著转录在 thiaⁿ 音节页列聽 thiaⁿ（听闻义），在
 粤拼 eoi 与潮拼 o、POJ oe/e/er 不同。POJ thòe=台罗 thuè；泉州 thèr 的 er 为元音 [ə]，不是 r 韵尾。潮州母语仅列 to3 文读，不据福建白读补造。
 
 **莞城、台城复核（辅助）：** [维基词典·退（各地读音栏）](https://en.wiktionary.org/wiki/%E9%80%80#Pronunciation)明确列出莞城、台城的拼音和 IPA。台城 hui1 与本批去字所录音相同，莞城则有送气塞音 tʰ；不把不同声母视为拼写差异。 原始地方辞书及文白标签待复核，不由相邻地区推填。
+
+**地方粤音续查：** [甘于恩《香山片粤语的分布、特点及其内部差异》](https://www.10100.com/article/38123492)，二（一）表5原表图（[表5](https://cdn.10100.com/content/20251130/031d8eb9-210d-4529-aa2f-5dd128febd76_900x_wm.png)）。表5两地均为 ui，保留送气声母及调值。
 
 出处：[粤音资料集丛·退](https://jyut.net/query?q=%E9%80%80)（《广州话正音字典》p.151 #2081）；[潮州母语·退](https://www.mogher.com/%E9%80%80)；[维基词典·退（辅助）](https://en.wiktionary.org/wiki/%E9%80%80)。
 
