@@ -54,6 +54,7 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | ai2（推荐；零声母） |
+| 南宁（白话） | ai2 [ɐi³⁵] |
 | 澄海 | oi2（白） |
 | 汕头 | oi2（白） |
 | 潮州（现代府城） | 待独立核实 |
@@ -66,6 +67,8 @@
 
 [吳瑞文（2017），《從比較閩語的觀點論南朝江東方言蟹攝二等開口字的擬測》](https://www.ling.sinica.edu.tw/upload/researcher_manager_result/97e7ea5f3a7ab6c7e655cfcfd1449f1f.pdf#page=10)，《聲韻論叢》第19輯，p.72 表1、註12明确列泉州 ue3、漳州 e3、汕头 oi3，数字保留论文原调号，不是潮拼调号。泉州依据林连通（1993），漳州依据林宝卿（1992）、马重奇（2008）。辅助字条明确列厦泉 óe（台罗 ué，[ue]）、漳州 é（[e]）为白读，三地 ái 为文读；论文亦说明矮的文读在口语中罕见，不把辅助文读当成已获地方原始辞书验证的常用读音。厦门白读及三地文读仍待原始辞书复核。
 
+**其他粤语地方音：** [《南宁白话小册子》2.2 字音对比](https://leimaau.github.io/book/chapter2/section2.2.html)声母对比第2项；南宁零声母。
+
 出处：[吳瑞文（2017），《從比較閩語的觀點論南朝江東方言蟹攝二等開口字的擬測》](https://www.ling.sinica.edu.tw/upload/researcher_manager_result/97e7ea5f3a7ab6c7e655cfcfd1449f1f.pdf#page=10)，《聲韻論叢》第19輯，p.72 表1、註12；[维基词典·矮（辅助）](https://en.wiktionary.org/wiki/%E7%9F%AE#Pronunciation)；[潮州母语·矮](https://www.mogher.com/%E7%9F%AE)；[粤音资料集丛·矮](https://jyut.net/query?q=%E7%9F%AE)（《广州话正音字典》p.517 #7138）。
 
 </details>
@@ -76,6 +79,7 @@
 | 地区 | 读音 |
 | --- | --- |
 | 广州 | oi3（推荐）；ngoi3（《广州话标准音字汇》p.56 又读） |
+| 南宁（白话） | oi3 [ɔːi³³] |
 | 澄海 | ain3（白） |
 | 汕头 | ain3（白） |
 | 潮州（现代府城） | 待独立核实 |
@@ -85,6 +89,8 @@
 | 漳州（辅助） | ài |
 
 潮拼 ain 的 n 标鼻化，不是鼻尾；福建 ài 不鼻化。潮汕爱好与想要义均见 ain3，福建欲义用词须另查。
+
+**其他粤语地方音：** [《南宁白话小册子》2.2 字音对比](https://leimaau.github.io/book/chapter2/section2.2.html)声母对比第2项；南宁零声母。
 
 出处：[粤音资料集丛·愛](https://jyut.net/query?q=%E6%84%9B)（《广州话正音字典》p.434 #5971）；[潮州母语·爱](https://www.mogher.com/%E7%88%B1)；[维基词典·愛（辅助）](https://en.wiktionary.org/wiki/%E6%84%9B)。
 
