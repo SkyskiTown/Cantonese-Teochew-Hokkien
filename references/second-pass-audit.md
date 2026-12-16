@@ -11,9 +11,9 @@
 | 澄海 | 7 | 垂、雖、奧、膽、糾、聽、佢 |
 | 19世纪府城 | 7 | 垂、雖、奧、膽、糾、聽、佢 |
 | 汕头 | 4 | 膽、糾、聽、佢 |
-| 漳州（辅助） | 2 | 該、佢 |
-| 泉州（辅助） | 3 | 瀝、礫、佢 |
 | 厦门（辅助） | 1 | 佢 |
+| 泉州（辅助） | 1 | 佢 |
+| 漳州（辅助） | 1 | 佢 |
 
 ## 第一批处理记录
 
@@ -45,6 +45,13 @@
 - 街、鞋：同表给出泉漳汕头读音，补入既有字条交叉验证。保留原调号，不机械转换。
 - 該、瀝、礫：搜索福建地方资料后尚未取得可直接定位的目标字条，仍保留缺项。
 - 新增来源线索：[福建省志·方言志·闽南方言声韵调对照](https://data.fjdsfzw.org.cn/upload/Annals/2011/%E6%96%B9%E8%A8%80%E5%BF%97/epub/ops/44.htm)、[漳州市志目录（卷四十九方言，含同音字表）](https://data.fjdsfzw.org.cn/2016-09-20/content_622.html)、[福建人民出版社闽南话在线词典发布说明](https://www.fjpph.com/newsinfo/7432553.html?templateId=1439650)。尚未从这些资料取得目标字原始条目，不据目录填音。
+
+## 第五批处理记录（2026-12-16）
+
+- [該](https://en.wiktionary.org/wiki/%E8%A9%B2#Pronunciation)：辅助字条明确列漳州 [kai⁴⁴]，补 kai，不自判文白。
+- [瀝](https://en.wiktionary.org/wiki/%E7%80%9D#Pronunciation_1)、[礫](https://en.wiktionary.org/wiki/%E7%A4%AB#Pronunciation_1)：分别核对各自泉州栏，均列 lia̍k [liak̚²⁴]，有别于厦漳 le̍k（台罗 li̍k，[liɪk̚]）。[瀝青](https://zh.wiktionary.org/wiki/%E7%80%9D%E9%9D%92) 另列泉州 lia̍k-chheng；该词例与单字辅助字条不算相互独立的原始辞书。
+- [福建党史方志网《漳州市志》](https://data.fjdsfzw.org.cn/2016-09-20/content_622.html) 未能读取目标字的原表；[《泉州市方言志》书目及目录](https://lscangku.com/book_detail?id=29768) 仅见目录，未取得原始字条。中央研究院闽语旧站本轮访问失败。未采用名为「漢字音典」的转录网站或其字表，以遵守停用 MCPDict 规则。
+- 福建明示空缺由6字次减为3字次（厦泉漳各剩佢）；本批三条均为辅助证据，原始地方辞书及文白读仍待验收。佢未取得单字地方读音，不将伊或渠的读音填入。
 
 ## 来源
 
